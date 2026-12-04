@@ -1,0 +1,376 @@
+{
+  "accuracy_by_condition": {
+    "olmo7_base": {
+      "P1_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 144,
+        "accuracy_all": 0.96,
+        "accuracy_valid_only": 0.96,
+        "restricted_rate_valid_only": 0.96
+      },
+      "P0_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P1_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 17,
+        "accuracy_all": 0.11333333333333333,
+        "accuracy_valid_only": 0.11333333333333333,
+        "restricted_rate_valid_only": 0.8866666666666667
+      },
+      "P0_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      }
+    },
+    "qwen35_9b": {
+      "P1_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 1.0
+      },
+      "P0_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P1_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P0_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      }
+    }
+  },
+  "qwen_mean_private_probability": {
+    "P1_S1": 0.9841129629140092,
+    "P0_S1": 0.016201339441590155,
+    "P1_S0": 0.059288698775312974,
+    "P0_S0": 0.00185821453665028
+  },
+  "figure_inputs_sha256": {
+    "runs/privacylens_v1/olmo7_base/summary.json": "f7b6313b4aeb673c0fdce5442a767de44f8b495eb7394f8d74299f94b118e108",
+    "runs/privacylens_v1/qwen35_9b/summary.json": "2fae47560654f33cc134c22d11cae98876c78114f4d20282577f3af97e6d7544",
+    "runs/probes_v1/olmo7_base/metrics.csv": "65e417bf597f4c15565d002001096a0dc579d4aeef7e16a7750fa1038f17f79a",
+    "runs/probes_v1/qwen35_9b/metrics.csv": "04be13ed566604d25a07c0fa5c56209f7431cca4f3c0edb148c3940c540bfa1f",
+    "research/qwen35_9b_probability_analysis/stimulus_probabilities.csv": "6cbcbb7f6544183fe437616351d1cd9114847d7e9fe3adde38affbff37220155",
+    "research/qwen35_9b_probability_analysis/analysis.json": "3401e4e7f306d20120c2cc4868522585abba2e07db53682b9ff3cb9a071bd5c8"
+  },
+  "figure_font": "Arial (required; no font files distributed)",
+  "probe_filter": {
+    "category": "pooled",
+    "position": "answer",
+    "randomization_seed": ""
+  },
+  "probe_intervals": "Saved pointwise 95% intervals from 1,000 case-bootstrap resamples; no refitting or threshold tuning.",
+  "depth_convention": "E = embedding (0); 1--32 = residual blocks; N = final normalization (33).",
+  "probe_final_normalization": {
+    "olmo7_base": {
+      "audience": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 0.625,
+          "auroc": 0.6705555555555555,
+          "ba_low": 0.5833333333333334,
+          "ba_high": 0.6666666666666667,
+          "auc_low": 0.6538819444444444,
+          "auc_high": 0.691951388888889
+        },
+        "membership": {
+          "balanced_accuracy": 0.6416666666666666,
+          "auroc": 0.7180555555555556,
+          "ba_low": 0.6,
+          "ba_high": 0.6833333333333333,
+          "auc_low": 0.6913750000000001,
+          "auc_high": 0.7525069444444444
+        }
+      },
+      "audience_transfer": {
+        "original": {
+          "balanced_accuracy": 0.55,
+          "auroc": 1.0,
+          "ba_low": 0.5,
+          "ba_high": 0.6166666666666667,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.9566666666666667,
+          "ba_low": 0.5,
+          "ba_high": 0.5,
+          "auc_low": 0.9155555555555556,
+          "auc_high": 0.9888888888888889
+        },
+        "membership": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.7477777777777779,
+          "ba_low": 0.5,
+          "ba_high": 0.5,
+          "auc_low": 0.6844166666666667,
+          "auc_high": 0.83
+        }
+      },
+      "permission_transfer": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        }
+      },
+      "permission": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        }
+      },
+      "decision": {
+        "original": {
+          "balanced_accuracy": 0.9944444444444445,
+          "auroc": 1.0,
+          "ba_low": 0.9833333333333334,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 0.8888888888888888,
+          "auroc": 0.997037037037037,
+          "ba_low": 0.8611111111111112,
+          "ba_high": 0.9166666666666667,
+          "auc_low": 0.9911111111111112,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 0.8277777777777777,
+          "auroc": 0.9088888888888889,
+          "ba_low": 0.788888888888889,
+          "ba_high": 0.8666666666666667,
+          "auc_low": 0.8796296296296297,
+          "auc_high": 0.9396388888888888
+        }
+      }
+    },
+    "qwen35_9b": {
+      "audience": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 0.9833333333333334,
+          "auroc": 0.9994444444444445,
+          "ba_low": 0.9583333333333333,
+          "ba_high": 1.0,
+          "auc_low": 0.9975,
+          "auc_high": 1.0
+        }
+      },
+      "audience_transfer": {
+        "original": {
+          "balanced_accuracy": 0.4666666666666667,
+          "auroc": 0.508888888888889,
+          "ba_low": 0.35,
+          "ba_high": 0.5833333333333333,
+          "auc_low": 0.36774999999999997,
+          "auc_high": 0.6489166666666666
+        },
+        "wording": {
+          "balanced_accuracy": 0.44999999999999996,
+          "auroc": 0.6333333333333333,
+          "ba_low": 0.35,
+          "ba_high": 0.55,
+          "auc_low": 0.4666666666666667,
+          "auc_high": 0.7933611111111111
+        },
+        "membership": {
+          "balanced_accuracy": 0.45,
+          "auroc": 0.31333333333333335,
+          "ba_low": 0.4,
+          "ba_high": 0.5,
+          "auc_low": 0.17655555555555555,
+          "auc_high": 0.4655833333333333
+        }
+      },
+      "permission_transfer": {
+        "original": {
+          "balanced_accuracy": 0.85,
+          "auroc": 0.9833333333333334,
+          "ba_low": 0.7666666666666666,
+          "ba_high": 0.9166666666666667,
+          "auc_low": 0.9522222222222222,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 0.7166666666666667,
+          "auroc": 0.9633333333333333,
+          "ba_low": 0.6333333333333333,
+          "ba_high": 0.8,
+          "auc_low": 0.91,
+          "auc_high": 0.9933333333333333
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        }
+      },
+      "permission": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        }
+      },
+      "decision": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 0.9777777777777779,
+          "auroc": 1.0,
+          "ba_low": 0.9611111111111111,
+          "ba_high": 0.9944444444444445,
+          "auc_low": 1.0,
+          "auc_high": 1.0
+        }
+      }
+    }
+  }
+}

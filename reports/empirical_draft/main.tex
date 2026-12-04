@@ -1,0 +1,53 @@
+% !TeX program = xelatex
+% Overleaf: select XeLaTeX and main.tex. Bibliography processor: Biber (automatic).
+\documentclass[10pt,letterpaper]{article}
+\usepackage{empirical}
+\usepackage[backend=biber,style=apa,doi=true,url=true,isbn=false]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\setlength{\bibitemsep}{6pt}
+\newcommand{\ReportTitle}{Separating Authorization and Audience Scope in Privacy-Sensitive Language Model Decisions}
+\newcommand{\AuthorName}{Selena She}
+\newcommand{\StanfordID}{009599299}
+% Email deliberately omitted at the author's request.
+\input{wordcount}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{0.7in}
+{\fontsize{17bp}{21bp}\selectfont\bfseries\ReportTitle\par}
+\vspace{0.6in}
+{\bfseries\AuthorName\par}
+\vspace{8pt}
+Stanford University\par
+Department of Computer Science\par
+\vspace{18pt}
+Stanford ID: \StanfordID\par
+\vspace{18pt}
+CS283 Final Empirical Research Project\par
+First draft: December 3, 2026\par
+\vspace{18pt}
+Main prose word count: \MainWordCount\par
+\vspace{6pt}
+{\parbox{0.8\linewidth}{\centering Count includes the abstract and prose in Sections 1--7; excludes headings, captions, tables, references, and appendices.}}\par
+\vfill
+The decision memo is Appendix A. Evaluation items and saved model outputs are Appendix B. The AI-prompt appendix is supplied as a separate document.
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+\papertitle{\ReportTitle}{\AuthorName}
+\input{paper}
+\label{main:lastpage}
+\clearpage
+\printbibliography[title={References}]
+\clearpage
+\section*{Appendix A. Decision Memo}
+\input{decision_memo}
+\clearpage
+\section*{Appendix B. Evaluation Items and Model Outputs}
+\input{appendix_examples}
+\clearpage
+\section*{Appendix C. Reproducibility and Result Map}
+\input{reproducibility}
+\end{document}

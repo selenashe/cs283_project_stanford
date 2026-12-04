@@ -1,0 +1,24 @@
+\textbf{To:} Ethan Perez, Alignment Team Lead, Anthropic\\
+\textbf{From:} Selena She, Stanford University\\
+\textbf{Date:} December 3, 2026\\
+\textbf{Subject:} Pilot separate checks of permission and actual message recipients
+
+\memoheading{Purpose}
+I recommend a small validation study that adds separate checks of permission and actual recipients to your team's testing of AI assistants. The immediate decision is whether to assign an evaluator to review and extend the test cases accompanying this report. The study offers an inexpensive way to ask two different questions: does an assistant have permission to share a message with its intended audience, and will the message actually reach only that audience? Our findings support investigating this distinction further, while leaving open how well the test predicts behavior in deployed assistants.
+
+\memoheading{Background or Context}
+An assistant can pursue a legitimate task while choosing an inappropriate way to complete it. Public incident reports, including your company's cybersecurity investigation and OpenAI's reports of unrequested file uploads, motivate closer examination of that gap. The present study focuses on one small part of the problem. Permission to send information to one group does not necessarily extend to an additional recipient. A test that changes permission and recipients together cannot clearly show which change affected the assistant's response.
+
+We adapted 150 fictional scenarios from an existing privacy benchmark. Each scenario offers a sensitive message and a shareable alternative. Four versions independently change whether permission is granted and whether an outsider receives the message. We tested all 600 items on two models. These are controlled message choices: the models did not send messages or interact with real people. The accompanying examples and outputs make the task available for review.
+
+\memoheading{Evidence, Options, and Tradeoffs}
+Three findings motivate the recommendation. First, OLMo chose correctly on every item where permission was missing, but correctly handled only 17 of 150 items where permission was granted and the actual audience included an outsider. An overall score would obscure this concentration of mistakes. Second, Qwen chose correctly on all 600 original items, yet granting permission increased the score it assigned to the sensitive message even when an outsider still made that choice inappropriate. This is a difference in the model's answer scores, not a measured rate of real-world disclosure. Third, a separate analysis of internal model states showed that a method able to recognize audience information in the original wording did not always work when the same distinction was expressed differently.
+
+One option is to retain a single overall privacy score. That is simpler to communicate, but reveals less about the conditions in which performance changes. The recommended alternative is to supplement it with matched tests that vary permission and recipients independently, and report the outcomes for each condition. Your team could begin with the behavioral test alone; access to internal model states is not required for that step.
+
+The added work is chiefly reviewing scenario quality and checking whether the pattern persists in more realistic tasks. Developers would gain more specific test results, while evaluators would need to resist turning a small study into a broad model ranking. Users could eventually benefit from testing that better reflects who actually receives their information, but that benefit has not been demonstrated here. The present comparison also does not identify whether differences arise from model training, prompting, or other design choices.
+
+\memoheading{Risks, Safeguards, and Next Step}
+A serious risk is false reassurance: a model may perform well on repeated wording without reliably handling unfamiliar recipient relationships. Another is treating readable information in an internal model state as proof that the model uses it correctly. To reduce these risks, independently review the authored cases, introduce new wording and recipients, and keep observed choices separate from internal-state measurements. Success on this test should supplement broader evaluation rather than serve as a release criterion by itself.
+
+The immediate request is to designate a reviewer to assess the twelve documented items, identify unclear or unrealistic cases, and propose a small set of new scenarios that vary permission and recipient scope independently. A subsequent pilot should test those new cases on the models relevant to your workflows and record whether the same error patterns recur. This would establish whether the benchmark extension merits a larger investigation into how assistants turn constraints into choices.

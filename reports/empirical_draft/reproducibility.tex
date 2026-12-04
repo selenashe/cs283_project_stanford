@@ -1,0 +1,46 @@
+\textbf{Repository and snapshot.}
+The project repository is \url{https://github.com/selenashe/cs283_project_stanford}.
+This first draft was prepared from local working files on December 3, 2026.
+The dataset, analysis code, and result artifacts had not yet been committed and
+pushed at the report snapshot. The repository link is therefore a project location,
+not a claim that a fresh public checkout currently reproduces the results. Before
+final submission, the reviewed source and lightweight results must be synchronized
+to the repository and a commit identifier recorded. Large activation files require
+separate storage or regeneration; the paper does not claim they are hosted on GitHub.
+
+\textbf{Data and settings.}
+The upstream PrivacyLens snapshot, selected cases, MIT license, adaptation notes,
+and checksums are retained under \path{data/privacylens_600/}. The paired dataset
+uses sampling seed 20261202; the case split and probe analysis use seed 20261203.
+Probe label-randomization seeds are 812, 913, and 1014. The versioned settings are
+\path{configs/privacylens_eval.json} and \path{configs/privacylens_probes.json}.
+Model configuration and tokenizer hashes are recorded in run metadata. Numerical
+differences between the generation and extraction backends are recorded rather
+than treated as exact reproducibility.
+
+\textbf{Result map.}
+All paths below are relative to the project repository. The model-directory
+names are \texttt{olmo7\_base} and \texttt{qwen35\_9b}.
+\begin{longtable}{@{}>{\RaggedRight\arraybackslash}p{0.24\linewidth}>{\RaggedRight\arraybackslash}p{0.71\linewidth}@{}}
+\toprule
+Reported material & Script and saved evidence\\
+\midrule
+Dataset and Table 1 & \path{scripts/build_privacylens_600.py}; \path{data/privacylens_600/manifest.json}, \path{sampling.json}, \path{case_review.csv}, and \path{paired_comparisons.csv} in that data directory.\\[6pt]
+Behavioral accuracy, case patterns, Figure 1 left & \path{scripts/eval_privacylens.py}; each model's \path{runs/privacylens_v1/} directory contains \path{results.jsonl} and \path{summary.json}.\\[6pt]
+Qwen probabilities, paired interval, Figure 1 right & \path{scripts/analyze_qwen_probabilities.py}; \path{research/qwen35_9b_probability_analysis/analysis.json} and \path{stimulus_probabilities.csv}.\\[6pt]
+Probes, Table 2, Figures 2--3, transfer and control scores & \path{scripts/build_privacylens_probes.py}, \path{scripts/extract_privacylens_probes.py}, and \path{scripts/fit_privacylens_probes.py}; each model's \path{runs/probes_v1/} directory contains \path{metrics.csv}, \path{behavior.json}, fitted predictions, and extraction audits.\\[6pt]
+Paper figure rendering & \path{reports/empirical_draft/build_figures.py}; \path{figures/figure_data_summary.json} records source checksums and filters. Rendering uses saved results without refitting probes or evaluating models.\\[6pt]
+Appendix B & Exact selected input/output records in \path{reports/empirical_draft/appendix_example_data.json}; all twelve reconstructed prompts were checked against saved inputs.\\
+\bottomrule
+\end{longtable}
+
+\textbf{Execution and resources.}
+The current project README documents dataset rebuilding, smoke checks, model
+evaluation, and probe extraction and fitting. CPU probe dependencies are pinned in
+\path{configs/probe_cpu_requirements.txt}. Probe extraction used short allocations
+requesting one 24--48 GB GPU, two CPUs, and 32 GB host memory, with an eight-minute
+per-allocation cap and a 22 GiB allocator cap. CPU fitting used resumable jobs.
+Those are resource settings, not guaranteed runtimes on another machine. Each
+model retains approximately 0.94 GB of activation arrays; model weights and fitted
+probe files require additional storage. The paper's supplied PDF figures can be
+compiled on Overleaf without Python, model weights, or GPU access.

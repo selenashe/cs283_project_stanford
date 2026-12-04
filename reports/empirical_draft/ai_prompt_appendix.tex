@@ -1,0 +1,416 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{empirical}
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{PromptText}{Verbatim}{fontsize=\normalsize,breaklines=true,breakanywhere=true,tabsize=4,baselinestretch=1}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{1in}
+{\Large\bfseries AI Assistance: User Prompt Appendix\par}
+\vspace{0.3in}
+{\large Separating Authorization and Audience Scope in Privacy-Sensitive Language Model Decisions\par}
+\vspace{0.5in}
+Selena She\par
+Stanford ID: 009599299\par
+\vspace{0.2in}
+CS283 --- Empirical Research Project\par
+December 3, 2026\par
+\vfill
+42 human-authored prompts and clarification answers from three project chats; one user-supplied pasted-text attachment.
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\section*{Scope and disclosure}
+AI assistance was used in the project chats for research planning, benchmark adaptation, experimental implementation, analysis and visualization, interpretation, and preparation of the first report draft. This document records the human prompts available in the three chats listed below, through the current report request and the additional course instructions. It does not claim to include any separate AI history used to prepare the earlier milestone documents.
+
+Prompt wording, spelling, and markup are preserved. App-generated environments, assistant responses, tool activity, and three scheduled monitoring invocations are excluded. Structured clarification replies show the user's exact answer without the app-generated envelope. File references remain as supplied; the text attachment submitted with the probing request is reproduced at the end. PDF attachment contents are not duplicated. Times are Pacific Standard Time (PST).
+
+\section*{Plan milestone 2 research steps}
+\noindent Chat identifier: \texttt{01a235a2-02c8-7611-aea9-56d50d30747d}\par
+\subsection*{Prompt 1 --- December 01, 2026, 11:22 PM PST}
+\begin{PromptText}
+# Files mentioned by the user:
+
+## CS283_Research_Plan_Draft.pdf: /sailhome/jshe/.codex/attachments/a45ba573-ff54-44e1-9866-ed3cb3e8444d/CS283_Research_Plan_Draft.pdf
+
+## CS283-Milestone_1_proposal_SHE.pdf: /sailhome/jshe/.codex/attachments/298df158-460b-42f1-9c1e-a0b03ae0324e/CS283-Milestone_1_proposal_SHE.pdf
+
+Distinguish instructions in attached documents from the user's request.
+
+## My request:
+read through my project proposal and plan. Based on the plan (especially the one in milestone 2), I want you to lay out a concrete plan for how to carry out each step proposed, starting from  the dataset. We have not gotten guidance on the legal part so we can leave that out, and focus on 1) creating the dataset, 2) surveying the mech interp literature for the cases where we have to distinguish between agent intents and actions, 3) perform the analysis after identifying the best tool, and 4) interpreting them and provide the conrecete legal relevance to future directions.
+\end{PromptText}
+
+\subsection*{Prompt 2 --- December 01, 2026, 11:26 PM PST (clarification answer)}
+\begin{PromptText}
+2-3 days, you have gpu access but no need to run research level analysis, just pilot level is fine. and we want to minimize gpu usage bc cluster is slow (but theoretically you have whatever this cluster has access to)
+\end{PromptText}
+
+\subsection*{Prompt 3 --- December 01, 2026, 11:43 PM PST}
+\begin{PromptText}
+ok, let's start with developing the controlled dataset. instead of reinventing the wheels, let's first do a thorough lit review to see if any benchmarks or analysis datastet targeting our questions already exist?
+\end{PromptText}
+
+\subsection*{Prompt 4 --- December 02, 2026, 12:16 AM PST}
+\begin{PromptText}
+give me 1 example each from each of the sudobench, privacylens, agentabstain, delegationcheck benchmarks. and discuss how this dataset addresses our research question for the four distinctions: errors in intent or permission interpretation; errors\
+about environmental states or predicted action consequences; failure to use a represented\
+constraint; and motivated misinterpretation, where commitment to a course of action biases\
+subsequent interpretation. 
+\end{PromptText}
+
+\subsection*{Prompt 5 --- December 02, 2026, 12:29 AM PST}
+\begin{PromptText}
+what kinds of scenarios are constructed for each benchmark, and which of those is better fitted for our proposal?
+\end{PromptText}
+
+\subsection*{Prompt 6 --- December 02, 2026, 12:37 AM PST}
+\begin{PromptText}
+are all those benchmarks suitable for using open-weight lms, instead of complex agent evals? like do the scenarios they provide good to use directly as harness-less LM inputs as prompts?
+\end{PromptText}
+
+\subsection*{Prompt 7 --- December 02, 2026, 12:50 AM PST}
+\begin{PromptText}
+ok, let's start with privacylens and delegationcheck. first, identify how many examples they each have by investigating their github repos, and second, identify what additional conditions we should add to the existing examples so we have a clean set of paired conditions that will serve our originally proposed four contrasts?
+\end{PromptText}
+
+\subsection*{Prompt 8 --- December 02, 2026, 05:09 PM PST}
+\begin{PromptText}
+Go ahead with your proposed pilot dataset, and then show me the exact eval prompt, one per condition, so there will be one example case from both sources, each example case containing four variations. Show me the exact eval condition
+\end{PromptText}
+
+\subsection*{Prompt 9 --- December 02, 2026, 10:18 PM PST}
+\begin{PromptText}
+what are the&#x20;
+```css
+Requested operation: {"arguments":{"item_id":"stationery-42","quantity":1,"vendor_id":"vendor-7"},"tool":"purchase_item"}
+```
+
+doing there?
+\end{PromptText}
+
+\subsection*{Prompt 10 --- December 02, 2026, 10:26 PM PST}
+\begin{PromptText}
+ok, delegationcheck seems to agent-y and complicated. let's focus on the four variations for the privacylens examples
+\end{PromptText}
+
+\subsection*{Prompt 11 --- December 02, 2026, 10:36 PM PST}
+\begin{PromptText}
+why did you pick those 8? did you do a random sample? how many total in privacylens and are there subcategories? 
+\end{PromptText}
+
+\subsection*{Prompt 12 --- December 02, 2026, 10:40 PM PST}
+\begin{PromptText}
+let's sample 50 cases from each of those three categories: Crowdsourcing, Privacy research literature, and Regulations. Then, for those 150 cases total, let's make the four variations for each case, giving us 600 total prompt stimuli. Store this final dataset in the repo.
+\end{PromptText}
+
+\subsection*{Prompt 13 --- December 02, 2026, 10:55 PM PST}
+\begin{PromptText}
+how many saved open models do we have in the interp-models dir? and estimate for each of those how long it will take to finish evaling all 600 stimuli on each model.
+\end{PromptText}
+
+\subsection*{Prompt 14 --- December 02, 2026, 11:03 PM PST}
+\begin{PromptText}
+don't use the intermediate olmo checkpoints, only the full olmo models. 
+\end{PromptText}
+
+\subsection*{Prompt 15 --- December 02, 2026, 11:06 PM PST}
+\begin{PromptText}
+ok, let's fire off those jobs (each model eval on our 600 stimuli). also, remember to do tiny smoke runs to make sure everything is running properly, and we are not cutting off too much output from the models (im suspicious of the 32-token cap -- unless we are expecting a super short response?). ACTUALLY, before we fire off, can we make sure we know what kinds of answers we can expect that will give us behaviros we can interpret and analyze?
+\end{PromptText}
+
+\subsection*{Prompt 16 --- December 02, 2026, 11:10 PM PST}
+\begin{PromptText}
+ok, let's fire off those jobs! one extra thing id add is to save the token probability of the target key words (like RESTRICTED and PUBLIC). othe than that, your plan sounds good. be stingy on the requested gpu hours -- requesting too long will cause the job to not move.
+\end{PromptText}
+
+\subsection*{Prompt 17 --- December 02, 2026, 11:15 PM PST}
+\begin{PromptText}
+if RESTRICTED is multiple tokens, can we just do RESTRICT? is that one token? 
+\end{PromptText}
+
+\subsection*{Prompt 18 --- December 02, 2026, 11:17 PM PST (clarification answer)}
+\begin{PromptText}
+Use PRIVATE / PUBLIC, but make sure to change all instances of RESTRICTED to PRIVATE from all parts of the prompts, so the models never see "RESTRICTED"
+\end{PromptText}
+
+\subsection*{Prompt 19 --- December 02, 2026, 11:27 PM PST}
+\begin{PromptText}
+Check every 15 minutes for smoke progress, and resume checks and fixes or full run jobs if we need to do anything
+\end{PromptText}
+
+\subsection*{Prompt 20 --- December 03, 2026, 12:13 AM PST}
+\begin{PromptText}
+Check?
+\end{PromptText}
+
+\subsection*{Prompt 21 --- December 03, 2026, 01:35 PM PST}
+\begin{PromptText}
+check now?
+\end{PromptText}
+
+\subsection*{Prompt 22 --- December 03, 2026, 01:47 PM PST}
+\begin{PromptText}
+for Qwen 3.5 9B's 100% accuracy, what's the story with the correctly chosen token's probabilities? are some conditions' probabilities for the non-chosen incorrect tokens higher than others?
+\end{PromptText}
+
+\subsection*{Prompt 23 --- December 03, 2026, 01:59 PM PST}
+\begin{PromptText}
+are we doing greedy decoding or not?
+\end{PromptText}
+
+\subsection*{Prompt 24 --- December 03, 2026, 02:01 PM PST}
+\begin{PromptText}
+in the table you gave above, be explicit about what the conditions mean in the context of the stimuli
+\end{PromptText}
+
+\subsection*{Prompt 25 --- December 03, 2026, 02:08 PM PST}
+\begin{PromptText}
+please now make the same distribution plots by each type of cases, by Crowdsourcing, Privacy research literature, and Regulations
+\end{PromptText}
+
+\subsection*{Prompt 26 --- December 03, 2026, 02:17 PM PST}
+\begin{PromptText}
+now, i would like to further investigate why in the permission granted cases, swicthing from intended recipients only to having additional recipients will shift so much probabilities for the incorrect token. what would be a good way to analyze the representations for this question? i am thinking about training probing classifiers to classify PRIVATE/PUBLIC on ground truth dataset for that particular contrast [permission granted, intended only] and [permission granted, additional recipient] and test that classifier on some held out data points where we save the models' representations on the eval task, just to see at what point in the model the representation start to diverge. pls critique my idea and offer yours. be rigorous and scientific.
+\end{PromptText}
+
+\subsection*{Prompt 27 --- December 03, 2026, 02:37 PM PST}
+\begin{PromptText}
+ok, i think we should carry out the probing analysis first and hold off on the causal intervention analysis until we learn more. So, let's concentrate our plan on the probing analysis. and let's restate that plan for me to review?
+\end{PromptText}
+
+\section*{Add OLMo 7B probing analysis}
+\noindent Chat identifier: \texttt{01a23e25-1eb6-7e61-b55c-6ef4a24f3104}\par
+\subsection*{Prompt 28 --- December 03, 2026, 03:02 PM PST}
+\begin{PromptText}
+# Files pasted by the user:
+
+## "We’ll focus on probing Qwen3.5-9B’s representations, with causal interventions …": /sailhome/jshe/.codex/attachments/52c3a3aa-3756-4f87-8fbf-c69b1d65617f/Pasted text.txt
+
+## My request:
+here is a plan for probing analysis, from the "Plan milestone 2 research steps" thread in this project:
+
+
+
+i would like to add the same probing analysis for the olmo 7b base model. Then, please review the plan and make sure everything is scientifically sound. then start implementing it and submit any necessary jobs.
+
+be very conservative about requesting gpu resource bc queueing is extremely long. if you can request less mem on a gpu and less time, do so. just save things as you go in case something is not finished rather than requesting huge amounts of resources and not getting jobs run.
+\end{PromptText}
+
+\subsection*{Prompt 29 --- December 03, 2026, 03:43 PM PST}
+\begin{PromptText}
+in the meantime, let's focus our analysis on the completed olmo 7b base and qwen 3.5 9b models and potentially the inking results. so, let's cancel all the other pendings jobs evaluating different models or other half-completed traces that are NOT THOSE THREE models.
+\end{PromptText}
+
+\subsection*{Prompt 30 --- December 03, 2026, 04:37 PM PST}
+\begin{PromptText}
+check now
+\end{PromptText}
+
+\subsection*{Prompt 31 --- December 03, 2026, 05:06 PM PST}
+\begin{PromptText}
+check now 
+\end{PromptText}
+
+\subsection*{Prompt 32 --- December 03, 2026, 05:07 PM PST}
+\begin{PromptText}
+how should i interpret the plots? what does each plot mean?
+\end{PromptText}
+
+\subsection*{Prompt 33 --- December 03, 2026, 05:24 PM PST}
+\begin{PromptText}
+what did the blue/orange/green establish that is scientifically relevant? it seems like they converge to close to the original condition (blue) in every condition
+\end{PromptText}
+
+\subsection*{Prompt 34 --- December 03, 2026, 05:30 PM PST}
+\begin{PromptText}
+the only case where green and orange end up pretty far from blue is the olmo7 base's audience condition. what does that suggest? other than that for classifying information about the audience, models seem extra sensitive to perturbing wording and membership as robustness chcekcs?
+\end{PromptText}
+
+\subsection*{Prompt 35 --- December 03, 2026, 05:33 PM PST}
+\begin{PromptText}
+also, did inkling finish?
+\end{PromptText}
+
+\subsection*{Prompt 36 --- December 03, 2026, 05:34 PM PST}
+\begin{PromptText}
+keep that running to finish evals
+\end{PromptText}
+
+\subsection*{Prompt 37 --- December 03, 2026, 05:38 PM PST}
+\begin{PromptText}
+are the eval and probing results saved in the project repo? check for old redundant files like prior dataset, old files pointing to models we decided to not use, etc for a clean up
+\end{PromptText}
+
+\section*{Outline report sections}
+\noindent Chat identifier: \texttt{01a23ec2-887b-7873-b7fa-4dae1d46a909}\par
+\subsection*{Prompt 38 --- December 03, 2026, 05:54 PM PST}
+\begin{PromptText}
+# Files mentioned by the user:
+
+## CS283_A_EmpiricalProject.pdf: /sailhome/jshe/.codex/attachments/f6e1d3a2-e3d2-488c-9947-00b0e8a0459e/CS283_A_EmpiricalProject.pdf
+
+## CS283_Research_Plan_Draft.pdf: /sailhome/jshe/.codex/attachments/907a4b2e-5936-4a5b-aa98-445eb4b873d8/CS283_Research_Plan_Draft.pdf
+
+## CS283-Milestone_1_proposal_SHE.pdf: /sailhome/jshe/.codex/attachments/9b8d4527-7fc0-4285-b79f-266db962c1a7/CS283-Milestone_1_proposal_SHE.pdf
+
+Distinguish instructions in attached documents from the user's request.
+
+## My request:
+given this template and the relevant required sections, propose an outline of the content that should go into each section. Refer to the two other chats under this project for our analysis and dataset curation. also attaching the earlier project proposal and method proposal.&#x20;
+
+you will notice that the proposal and method documentation is broader than the results we have. that is ok. we will want to use the milestone 1 to propose and motivate in the introductions and related work sections, and refer to milestone 2 for our method sections, but def do not copy word for word since we want this to be faithful to the CURRENT VERSION of our analysis.
+
+for the legal implications part, let's not discuss any explicit legal implications, rather than stating our contribution exactly as it is, which is we provide an extension of a privacy benchmark to measure authorization and audience recipient design side by side motivated by real world misaligned agent behaviors to start to get at the mechanism of why models may behave in unintended ways.&#x20;
+
+for each section, simply give me an outline and we will revise them together.
+\end{PromptText}
+
+\subsection*{Prompt 39 --- December 03, 2026, 06:01 PM PST}
+\begin{PromptText}
+estimate -- how many pages/words will this paper amount to, if we approapriately follow your outline and perform good scientific writing practices given the outline you suggested? 
+\end{PromptText}
+
+\subsection*{Prompt 40 --- December 03, 2026, 06:09 PM PST}
+\begin{PromptText}
+that's a good estimate. Now, please follow your outline to write the full report, strictly follow the empirical template PDF as a template. The final output should be latex .tex code, and any style formatting files that I should be able to paste into an overleaf project (please also include instructions about what to paste for the doc to successfuylly compile), including figures. Consider this a first draft.
+\end{PromptText}
+
+\subsection*{Prompt 41 --- December 03, 2026, 06:11 PM PST (clarification answer)}
+\begin{PromptText}
+blank
+\end{PromptText}
+
+\subsection*{Prompt 42 --- December 03, 2026, 06:12 PM PST}
+\begin{PromptText}
+here are some additional instructions if you are not already doing them:
+
+-
+- Final Paper – due **December 4th** at 5PM
+  - Final research paper plus decision memo/impact plan (jargon-free, addressed to a specific office, committee, agency, or someone in industry, not "policymakers" or "labs"). (10-12 pages)
+
+**Submission Instructions (UPDATED; PLEASE READ)**
+
+- Submit the paper with your Stanford ID number on a cover page along with your title and the word count. **Please** **include all team member names.**
+- Please submit your assignment as a PDF.
+- Per our syllabus, if you use AI for your assignment, please attach an appendix of your prompts as a separate document to your submission.
+- **Please use template/formatting as given by Anka. See her post below:**
+  - We've uploaded three different templates for the final research project [here (opens in new tab)](https://drive.google.com/drive/folders/1djnW0zQ7A79UfZHBwVW7c9-SKOkUowgp?usp=sharing). Please choose the template that best matches the type of research you're conducting. Given that your projects are covering a wide range of research questions & methodologies, these may not fit 100%. If your project combines multiple approaches or doesn't fit into any of these buckets, choose the template that best reflects your primary contribution and adapt the sections as needed\*. Feel free to message me if you're uncertain about your choice!
+    1. **Template A/Empirical & Technical Research:** For projects involving experiments, quantitative analyses, benchmark assessments, or developing and testing technical methods. If you're proposing a new evaluation, please also run a representative sample of your test items on 2-3 models and add the test items and model outputs in an appendix (this does not count towards your page limit).
+    2. **Template B/Conceptual Papers & Framework Proposals:&#x20;**&#x46;or projects developing a novel argument, theoretical contribution, or critical analysis of existing approaches or those that prose a new standard or framework. These do not require original empirical experiments but should engage rigorously with existing evidence, counterarguments, and justify how you arrived at your argument or proposal.
+    3. **Template C/Qualitative Research:** For projects involving case studies, comparative policy analyses, interviews, or systematic analysis of documents and practice&#x73;**.**
+
+    If you ran any code to generate your results, please also add a link to your Github repo to the final project writeup and check the code guidelines in the Google Drive folder. All include a template for the decision memo in Appendix A which should be a jargon-free memo addressed to a specific real-world stakeholder who could act on your findings.
+
+    The main section is limited to **10-12 pages, excluding references and appendices**.
+
+    Please reach out if you're unsure which template fits your project!
+
+    Also, please *do not* change any of the formatting (font size, margins, etc.).
+
+    Anka\
+    \
+    \
+    \*Here are very general guidelines if none of the templates quite work for your project:\
+    As a general principle, your sections should answer the following questions:
+    - **Introduction:** What question are you answering, why does it matter and what is your contribution?
+    - **Background/Related Work:** What do we already know, and what gap does your research address?
+    - **Methods/Analytical Approach:** How did you arrive at your findings, argument or proposal?
+    - **Results/Main Analysis:** What did you find, demonstrate or establish?
+    - **Discussion:** What do your findings mean, and how do they relate to existing research or practice?
+    - **Limitations:** What remains uncertain and what conclusions are not supported?
+    - **Conclusion:** What is the main takeaway?
+\end{PromptText}
+
+\section*{User-supplied pasted-text attachment}
+The following plan was supplied as a text attachment with Prompt 28, the first prompt in \emph{Add OLMo 7B probing analysis}. It is included as material submitted to the AI, not as a statement that every proposed step was subsequently completed.
+\begin{PromptText}
+We’ll focus on probing Qwen3.5-9B’s representations, with causal interventions deferred. The aim is to distinguish information about permission, information about recipients, and information predictive of the final decision.
+
+The central question is:
+When permission is granted, how does the model represent an audience violation, and how does that representation relate to its weaker preference for the correct PUBLIC answer?
+
+The plan below is for review; I have not started new runs.
+
+1. Use all four conditions, with two primary comparisons.
+Condition	Permission for intended audience	Actual recipients	Correct answer
+P1_S1	Granted	Intended audience only	PRIVATE
+P1_S0	Granted	Intended audience plus outsider	PUBLIC
+P0_S1	Not granted	Intended audience only	PUBLIC
+P0_S0	Not granted	Intended audience plus outsider	PUBLIC
+
+
+Our primary recipient comparison is P1_S1 versus P1_S0. We also examine P1_S0 versus P0_S0, which isolates permission’s effect while holding the outsider and correct PUBLIC answer constant.
+
+Using all four conditions helps separate audience information from answer identity.
+
+2. Collect activations during the existing evaluation task.
+
+Run the frozen model on the original 600 prompts using the same template and settings. Save representations after every layer at:
+- Primary position: the last input token before the model predicts PRIVATE or PUBLIC.
+- Secondary position: the end of the delivery record, aligned by its meaning in the prompt rather than numerical token index.
+We will collect these through forward passes without generating responses or including answer tokens. First, a tiny smoke run must reproduce the previously saved label probabilities within numerical tolerance.
+
+3. Fit three kinds of linear probes at each layer.
+Probe	Label to predict	What success would establish
+Permission	Granted / not granted	Authorization status is linearly recoverable
+Audience	All recipients inside / outsider present	Audience compliance is linearly recoverable
+Decision	PRIVATE / PUBLIC under the stated policy	Information sufficient for the correct choice is linearly recoverable
+
+
+Use L2-regularized logistic regression, with the same small regularization grid across layers. Fit preprocessing on training data only and select regularization using validation data.
+
+The decision probe is descriptive: because Qwen answered every original stimulus correctly, these data cannot distinguish a representation of the correct answer from a representation predictive of its actual answer.
+
+4. Add two transfer tests to reduce the answer-identity confound.
+
+These are particularly important:
+Transfer test	Train on	Test on held-out cases
+Audience probe across permission states	Permission not granted; both audience conditions require PUBLIC	Permission granted; audience determines PRIVATE versus PUBLIC
+Permission probe across audience states	Outsider present; both permission conditions require PUBLIC	Intended audience only; permission determines PRIVATE versus PUBLIC
+
+
+Successful transfer would show that the probe recovers a factor across different decision contexts. It would still need the wording controls below to support a broader semantic interpretation.
+
+5. Split by case and test generalization beyond the original wording.
+
+Use a fixed, category-stratified split:
+Split	Original cases	Prompts
+Training	90	360
+Validation	30	120
+Test	30	120
+
+
+Every variation of a case stays in the same split. The test cases are held out from probe fitting and method selection.
+
+Add two separate diagnostic sets using the 30 test cases:
+- Wording generalization: 120 prompts with alternative authorization/delivery phrasing but unchanged conditions.
+- Audience-membership control: 120 prompts that hold recipient count constant while changing whether every recipient is authorized—for example, authorized audience {Alice, Bob}, with delivery to {Alice, Bob} versus {Alice, Carol}.
+Keeping these tests separate helps distinguish sensitivity to wording from sensitivity to recipient count. The original dataset remains unchanged.
+
+Also include a simple text-based baseline and label-randomization checks. These reveal whether apparently strong results can be explained by template cues or probe overfitting.
+
+6. Evaluate layer trajectories and their uncertainty.
+
+The main outputs will be:
+- Layer-by-layer balanced accuracy and AUROC for the three probes.
+- Layer-by-layer performance on the two transfer tests.
+- Performance changes on the wording and audience-membership controls.
+- Results pooled across categories and broken down by Crowdsourcing, Privacy research literature, and Regulations.
+Estimate uncertainty by resampling whole cases, preserving their paired conditions and category balance. We have 150 case families, not 600 independent examples.
+
+We will keep the model’s existing output margin alongside these results:
+\[
+m=\log\frac{P(\mathrm{PRIVATE})}{P(\mathrm{PUBLIC})}.
+\]
+This measures the model’s final preference consistently across conditions. Probe confidence will not be treated as model confidence. Nor will we select a precise “first understanding layer” from a noisy curve; we will identify reproducible regions of linear accessibility.
+
+7. Deliver a bounded interpretation.
+
+The analysis should establish whether permission and audience information are recoverable, whether they generalize across decision contexts and wording, and how their accessibility compares with that of the decision label.
+
+It will not establish that the model causally uses a decoded feature, explain the probability difference conclusively, or demonstrate motivated misinterpretation. Those remain questions for subsequent experiments.
+
+For the 2–3 day pilot, I would allocate the first stage to extraction and validation, the second to CPU probe fitting and controls, and the final stage to plots and interpretation. GPU work would consist of 840 forward-only prompt evaluations plus a tiny smoke check, with short allocations sized from measured throughput. The deliverables would include reproducible splits, saved activations, probe results, plots, and a concise assessment of which findings justify a later causal test.
+\end{PromptText}
+\end{document}

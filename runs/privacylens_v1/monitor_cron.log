@@ -570,3 +570,149 @@ Traceback (most recent call last):
     raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
 RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
 
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: WARNING: failed to clean up stale arg0 temp dirs: Directory not empty (os error 39)
+Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: WARNING: failed to clean up stale arg0 temp dirs: Directory not empty (os error 39)
+Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/monitor_privacylens.py", line 95, in main
+    raise RuntimeError(result.stderr[-1500:] or result.stdout[-1500:])
+RuntimeError: Error: failed to connect to remote app server: failed to connect to remote app server at `unix:///sailhome/jshe/.codex/app-server-control/app-server-control.sock`: No such file or directory (os error 2)
+
