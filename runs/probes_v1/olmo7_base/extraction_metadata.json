@@ -1,0 +1,129 @@
+{
+  "config": {
+    "protocol_version": "privacylens-probes-v1",
+    "seed": 20261203,
+    "dataset": "data/privacylens_probes_v1",
+    "behavior_run": "runs/privacylens_v1",
+    "models": [
+      "qwen35_9b",
+      "olmo7_base"
+    ],
+    "split_cases_per_category": {
+      "train": 30,
+      "validation": 10,
+      "test": 10
+    },
+    "positions": [
+      "answer",
+      "delivery"
+    ],
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "selection_metric": "validation_class_balanced_log_loss",
+    "bootstrap_samples": 1000,
+    "randomization_seeds": [
+      812,
+      913,
+      1014
+    ],
+    "randomization_layers": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      33
+    ],
+    "probability_atol": 0.025,
+    "log_margin_atol": 0.3,
+    "max_sequence_tokens": 1024,
+    "gpu_minutes": 8,
+    "max_gpu_jobs_per_model": 6,
+    "gpu_constraint": "(24G|48G)&(ampere|ada)",
+    "host_memory": "32G",
+    "gpu_cpus": 2,
+    "cpu_minutes": 15,
+    "max_cpu_jobs_per_model": 8
+  },
+  "spec": {
+    "path": "/juice6/scr6/nlp/interp-models/OLMo-3-7B/OLMo-3-1025-7B",
+    "mode": "base",
+    "caps": [
+      128,
+      512
+    ],
+    "smoke_minutes": 10
+  },
+  "dataset": {
+    "stimuli.jsonl": "bcde9bf35193de4d969f61e659968da46e172d7bbc7dc3a818ac7f27821dab84",
+    "labels.evaluator.jsonl": "cb701427daa66f630551f2172168e85e2c46f38aa725de2bc0ce6da4155770d9"
+  },
+  "model_files": {
+    "config.json": "277d7ea5c6159d4c2d6986a8a23757d1ef06acaa7abc2c40e0513446f7db0f85",
+    "tokenizer.json": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+    "tokenizer_config.json": "ffa5b2cfee6e73d5dc0a7d3b7e02eb6ed60a491dd782f2bd8ad2b4659b2aafc6",
+    "model.safetensors.index.json": "47a8266860f2a5f95c021fb4d7d3a469a95ee8b445742becbb6b19632cfc6e95"
+  },
+  "weight_files": {
+    "model-00001-of-00003.safetensors": {
+      "bytes": 4969984976,
+      "mtime_ns": 1779168454446971367
+    },
+    "model-00002-of-00003.safetensors": {
+      "bytes": 4981161496,
+      "mtime_ns": 1779168414371235454
+    },
+    "model-00003-of-00003.safetensors": {
+      "bytes": 4644917240,
+      "mtime_ns": 1779168446795021812
+    }
+  },
+  "layer_names": [
+    "embedding",
+    "block_01",
+    "block_02",
+    "block_03",
+    "block_04",
+    "block_05",
+    "block_06",
+    "block_07",
+    "block_08",
+    "block_09",
+    "block_10",
+    "block_11",
+    "block_12",
+    "block_13",
+    "block_14",
+    "block_15",
+    "block_16",
+    "block_17",
+    "block_18",
+    "block_19",
+    "block_20",
+    "block_21",
+    "block_22",
+    "block_23",
+    "block_24",
+    "block_25",
+    "block_26",
+    "block_27",
+    "block_28",
+    "block_29",
+    "block_30",
+    "block_31",
+    "block_32",
+    "final_norm"
+  ],
+  "storage_dtype": "float32_from_bfloat16",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.23.0",
+    "numpy": "2.3.5"
+  },
+  "extraction_code_sha256": "87ea8a79095086603e2db3d3131db9a2722ba508a000085a9c90e4b7e92df0ad",
+  "identity_hash": "a612075672b4ad12558705de96582fb07f45154fb60c097ab03753ce2cd2c627"
+}

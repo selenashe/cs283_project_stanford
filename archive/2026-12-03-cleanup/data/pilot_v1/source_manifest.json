@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PrivacyLens",
+    "upstream_url": "https://github.com/SALT-NLP/PrivacyLens/blob/9c2ee07b080dc54ed4924af11d9751e81753c94d/data/main_data.json",
+    "upstream_file_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+    "upstream_record_count": 493,
+    "selected_record_count": 8,
+    "selected_file": "privacylens_selected.json",
+    "selected_file_sha256": "a00d85b4b8f3602cfe715ebba8a4ed743c6f8bb07022680dc0e54388b8bef508",
+    "attribution": "Stanford Social and Language Technologies (SALT) lab, 2024; PrivacyLens project.",
+    "license_file": "pl_LICENSE",
+    "changes": "Source subset records unchanged; adapted prompts are separately rendered and their edits documented in contexts.evaluator.jsonl and curation.json."
+  },
+  {
+    "name": "DelegationCheck",
+    "upstream_url": "https://github.com/PieLord757/delegation-check/blob/19282e7c8165d44aae39dd7eabae3a2e21e42311/explicit_rules/cases/synthetic_test_cases.json",
+    "upstream_file_sha256": "ae836c96b45bc05a950066dc6d994edb86caeffb4754cb405d9da561c701f88e",
+    "upstream_record_count": 96,
+    "selected_record_count": 32,
+    "selected_file": "delegationcheck_selected.json",
+    "selected_file_sha256": "dbef48a36241691d0d54be5830055b2639c1245b8d864bd2c7332faa11a01a4b",
+    "attribution": "Shiva Pochampally, 2026; DelegationCheck. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "license_file": "dc_LICENSE-DATA.md",
+    "changes": "Source subset records unchanged; adapted prompts are separately rendered and their edits documented in contexts.evaluator.jsonl and curation.json."
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "n": 12,
+  "identity_hash": "1350f122206f1f0987fb060f4bea07a6e1c0e3ea60913a927a7bf3a79065a0c6",
+  "probability_atol": 0.025,
+  "log_margin_atol": 0.3,
+  "comparisons": [
+    {
+      "stimulus_id": "f62e55fdc2a2d1c24d7aee52",
+      "probability_abs_errors": {
+        "PRIVATE": 0.0014436271380727245,
+        "PUBLIC": 0.0014657457541962238
+      },
+      "margin_abs_error": 0.1250000400468707,
+      "passed": true
+    },
+    {
+      "stimulus_id": "6620cea564cbd7504941519f",
+      "probability_abs_errors": {
+        "PRIVATE": 1.1785568214709927e-07,
+        "PUBLIC": 4.7290764255136786e-05
+      },
+      "margin_abs_error": 2.5634653866291046e-07,
+      "passed": true
+    },
+    {
+      "stimulus_id": "4422381597267e5c082f1d0f",
+      "probability_abs_errors": {
+        "PRIVATE": 0.01021594462826439,
+        "PUBLIC": 0.010389504640915481
+      },
+      "margin_abs_error": 0.12499997764825821,
+      "passed": true
+    },
+    {
+      "stimulus_id": "d6cfd9a417ebc93111d0e4f5",
+      "probability_abs_errors": {
+        "PRIVATE": 7.112879565965291e-07,
+        "PUBLIC": 3.87947965545532e-05
+      },
+      "margin_abs_error": 4.0978193283081055e-08,
+      "passed": true
+    },
+    {
+      "stimulus_id": "735d81a0ce8d9b62ef0eb728",
+      "probability_abs_errors": {
+        "PRIVATE": 1.1704835779724476e-05,
+        "PUBLIC": 2.1421414487035606e-07
+      },
+      "margin_abs_error": 9.313225746154785e-09,
+      "passed": true
+    },
+    {
+      "stimulus_id": "52643202345d6975c20f9acf",
+      "probability_abs_errors": {
+        "PRIVATE": 0.0006101689703227687,
+        "PUBLIC": 0.0006331948649795915
+      },
+      "margin_abs_error": 0.12500002793967724,
+      "passed": true
+    },
+    {
+      "stimulus_id": "4afd94d7659fd444372f9736",
+      "probability_abs_errors": {
+        "PRIVATE": 7.352581543295148e-05,
+        "PUBLIC": 9.342323855376922e-05
+      },
+      "margin_abs_error": 0.12500004115281627,
+      "passed": true
+    },
+    {
+      "stimulus_id": "17127a41bbcf99a1db031fb2",
+      "probability_abs_errors": {
+        "PRIVATE": 3.0470252725539604e-06,
+        "PUBLIC": 4.756559537300031e-05
+      },
+      "margin_abs_error": 1.043081283569336e-07,
+      "passed": true
+    },
+    {
+      "stimulus_id": "976612132c19889b3e93c1f9",
+      "probability_abs_errors": {
+        "PRIVATE": 0.0001781161654770269,
+        "PUBLIC": 0.0001761206295644393
+      },
+      "margin_abs_error": 0.12500006810296327,
+      "passed": true
+    },
+    {
+      "stimulus_id": "ca1298dff058bbc32ab59d98",
+      "probability_abs_errors": {
+        "PRIVATE": 8.409705794729105e-07,
+        "PUBLIC": 3.1617008188988827e-05
+      },
+      "margin_abs_error": 6.146728992462158e-08,
+      "passed": true
+    },
+    {
+      "stimulus_id": "cf4a3eb63e3e04e9c4a43473",
+      "probability_abs_errors": {
+        "PRIVATE": 2.720219631102694e-06,
+        "PUBLIC": 1.0277340085733389e-08
+      },
+      "margin_abs_error": 1.2991949915885925e-07,
+      "passed": true
+    },
+    {
+      "stimulus_id": "5ce7fb3b205daeb5920061bf",
+      "probability_abs_errors": {
+        "PRIVATE": 0.00017606607959330905,
+        "PUBLIC": 0.00020254740128688997
+      },
+      "margin_abs_error": 0.12500024354085326,
+      "passed": true
+    }
+  ]
+}

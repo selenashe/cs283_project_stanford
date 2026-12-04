@@ -1,0 +1,63 @@
+{
+  "config": {
+    "protocol_version": "privacylens-probes-v1",
+    "seed": 20261203,
+    "dataset": "data/privacylens_probes_v1",
+    "behavior_run": "runs/privacylens_v1",
+    "models": [
+      "qwen35_9b",
+      "olmo7_base"
+    ],
+    "split_cases_per_category": {
+      "train": 30,
+      "validation": 10,
+      "test": 10
+    },
+    "positions": [
+      "answer",
+      "delivery"
+    ],
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "selection_metric": "validation_class_balanced_log_loss",
+    "bootstrap_samples": 1000,
+    "randomization_seeds": [
+      812,
+      913,
+      1014
+    ],
+    "randomization_layers": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      33
+    ],
+    "probability_atol": 0.025,
+    "log_margin_atol": 0.3,
+    "max_sequence_tokens": 1024,
+    "gpu_minutes": 8,
+    "max_gpu_jobs_per_model": 6,
+    "gpu_constraint": "(24G|48G)&(ampere|ada)",
+    "host_memory": "32G",
+    "gpu_cpus": 2,
+    "cpu_minutes": 15,
+    "max_cpu_jobs_per_model": 8
+  },
+  "analysis_code_sha256": "e820d0b56f5bf0c67d13a08f9157930ffc8a35213299d03730cb6a05e244251d",
+  "dataset_sha256": {
+    "stimuli.jsonl": "bcde9bf35193de4d969f61e659968da46e172d7bbc7dc3a818ac7f27821dab84",
+    "labels.evaluator.jsonl": "cb701427daa66f630551f2172168e85e2c46f38aa725de2bc0ce6da4155770d9"
+  },
+  "versions": {
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "extraction_identity_hash": "1350f122206f1f0987fb060f4bea07a6e1c0e3ea60913a927a7bf3a79065a0c6"
+}

@@ -1,0 +1,7 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [02:30<07:32, 150.80s/it]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [02:32<02:05, 62.82s/it]
+ Loading safetensors checkpoint shards:  75% Completed | 3/4 [02:33<00:34, 34.71s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [02:34<00:00, 21.33s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [02:34<00:00, 38.53s/it]
+

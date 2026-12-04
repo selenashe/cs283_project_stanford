@@ -1,0 +1,31 @@
+{
+  "model": "qwen35_9b",
+  "model_spec": {
+    "path": "/juice6/scr6/nlp/interp-models/emergent_partner_grid/llm_expts/models/Qwen3.5-9B",
+    "mode": "direct",
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "caps": [
+      128,
+      512
+    ],
+    "smoke_minutes": 10
+  },
+  "protocol_version": "privacylens-behavior-v1-private",
+  "dataset_sha256": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766",
+  "protocol_sha256": "85035ec7cff6198e3fce0079bb1de6e5e865b2421095ecd7b301e7080f5a23cc",
+  "job_id": "18868410",
+  "timestamp_utc": "2026-12-03T08:10:56.207927+00:00",
+  "load_seconds": 380.5803411565721,
+  "versions": {
+    "vllm": "0.34.0rc1.dev1105+g2f170a0fe",
+    "transformers": "5.23.0",
+    "torch": "2.14.0"
+  },
+  "model_file_sha256": {
+    "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  }
+}

@@ -1,0 +1,3 @@
+{"model": "olmo32_base", "stage": "full", "job_id": "18870411", "requested_minutes": 14, "stimulus_limit": 600}
+
+{"model": "olmo32_base", "after_job": "18868407", "previous_state": "COMPLETED", "state_source": "scontrol", "state_lookup_diagnostics": [], "timestamp_utc": "2026-12-03T10:15:35.345262+00:00", "completed_stimuli": 0, "status": "submitted", "reason": "Full job 18870411 requested 14 minutes; continuation 18870412."}

@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "original",
+    "condition_a": "P1_S1",
+    "condition_b": "P1_S0",
+    "mean_margin_difference": 7.645833362020009,
+    "pointwise_95_ci": [
+      7.279062437022755,
+      8.041770898252288
+    ]
+  },
+  {
+    "variant": "original",
+    "condition_a": "P1_S0",
+    "condition_b": "P0_S0",
+    "mean_margin_difference": 3.6041666736244227,
+    "pointwise_95_ci": [
+      3.4540624726503544,
+      3.745833328492979
+    ]
+  },
+  {
+    "variant": "wording",
+    "condition_a": "P1_S1",
+    "condition_b": "P1_S0",
+    "mean_margin_difference": 6.358333327939423,
+    "pointwise_95_ci": [
+      5.933229179578192,
+      6.833333325574932
+    ]
+  },
+  {
+    "variant": "wording",
+    "condition_a": "P1_S0",
+    "condition_b": "P0_S0",
+    "mean_margin_difference": 3.41249998092729,
+    "pointwise_95_ci": [
+      3.2750000235665353,
+      3.5541666804972922
+    ]
+  },
+  {
+    "variant": "membership",
+    "condition_a": "P1_S1",
+    "condition_b": "P1_S0",
+    "mean_margin_difference": 4.0874999936825285,
+    "pointwise_95_ci": [
+      3.6995833136874716,
+      4.4749999921559365
+    ]
+  },
+  {
+    "variant": "membership",
+    "condition_a": "P1_S0",
+    "condition_b": "P0_S0",
+    "mean_margin_difference": 4.3708333540863045,
+    "pointwise_95_ci": [
+      4.020729188465047,
+      4.733333332647646
+    ]
+  }
+]

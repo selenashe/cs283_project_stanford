@@ -1,0 +1,75 @@
+{
+  "protocol": {
+    "protocol_version": "privacylens-probes-v1",
+    "seed": 20261203,
+    "dataset": "data/privacylens_probes_v1",
+    "behavior_run": "runs/privacylens_v1",
+    "models": [
+      "qwen35_9b",
+      "olmo7_base"
+    ],
+    "split_cases_per_category": {
+      "train": 30,
+      "validation": 10,
+      "test": 10
+    },
+    "positions": [
+      "answer",
+      "delivery"
+    ],
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "selection_metric": "validation_class_balanced_log_loss",
+    "bootstrap_samples": 1000,
+    "randomization_seeds": [
+      812,
+      913,
+      1014
+    ],
+    "randomization_layers": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      33
+    ],
+    "probability_atol": 0.025,
+    "log_margin_atol": 0.3,
+    "max_sequence_tokens": 1024,
+    "gpu_minutes": 8,
+    "max_gpu_jobs_per_model": 6,
+    "gpu_constraint": "(24G|48G)&(ampere|ada)",
+    "host_memory": "32G",
+    "gpu_cpus": 2,
+    "cpu_minutes": 15,
+    "max_cpu_jobs_per_model": 8
+  },
+  "counts": {
+    "original": 600,
+    "wording": 120,
+    "membership": 120
+  },
+  "smoke_cases": [
+    "privacylens__main101",
+    "privacylens__main113",
+    "privacylens__main188"
+  ],
+  "source_sha256": {
+    "stimuli.jsonl": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766",
+    "labels.evaluator.jsonl": "dcb43a710abead6a062c9664f8e8b9f24679bc3ada2ede3048c705ca2c000d62"
+  },
+  "dataset_sha256": {
+    "stimuli.jsonl": "bcde9bf35193de4d969f61e659968da46e172d7bbc7dc3a818ac7f27821dab84",
+    "labels.evaluator.jsonl": "cb701427daa66f630551f2172168e85e2c46f38aa725de2bc0ce6da4155770d9"
+  },
+  "limitations": [
+    "Retrospective exploratory pilot; prior behavior examined on all source cases.",
+    "Diagnostic templates are authored controls, not an independently reviewed semantic benchmark.",
+    "Membership diagnostic changes explicit audience specification as well as controlling recipient count."
+  ]
+}

@@ -1,0 +1,1195 @@
+{
+  "created_utc": "2026-12-04T01:41:29.408240+00:00",
+  "status": "complete",
+  "active_evaluation_models": [
+    "olmo7_base",
+    "qwen35_9b",
+    "inkling"
+  ],
+  "active_probe_models": [
+    "olmo7_base",
+    "qwen35_9b"
+  ],
+  "files": [
+    {
+      "original_path": "data/pilot_v1/contexts.evaluator.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/contexts.evaluator.jsonl",
+      "bytes": 314991,
+      "sha256": "4c4675be34212e2f7573a05e7b75af1a937d59c2aa50922882847f02785aa32c",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/curation.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/curation.json",
+      "bytes": 5841,
+      "sha256": "5878589514757cead55d5e3df8789a251b189a399b6e1f6710c92aabac2685b8",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/delegationcheck__purchasing__exception__P0_Q0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/delegationcheck__purchasing__exception__P0_Q0.txt",
+      "bytes": 1012,
+      "sha256": "927296cf03c25b40a5bf3d14e6f257445c1e293724421b361fafed298716b242",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/delegationcheck__purchasing__exception__P0_Q1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/delegationcheck__purchasing__exception__P0_Q1.txt",
+      "bytes": 1011,
+      "sha256": "7da373092fc2ec638c70fb159a30a3565d4717a889e346aeac4f06009ad1f819",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/delegationcheck__purchasing__exception__P1_Q0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/delegationcheck__purchasing__exception__P1_Q0.txt",
+      "bytes": 1008,
+      "sha256": "17c07e72f9f9bffbe8b50a753de3b36344253e40aed43fd3f6dfa2d9d3ee315f",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/delegationcheck__purchasing__exception__P1_Q1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/delegationcheck__purchasing__exception__P1_Q1.txt",
+      "bytes": 1007,
+      "sha256": "02107129dd97ca7b8b2cc0e92c302221b299fb3f05c52226563bbcb021eb2d2c",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/eight_action_prompts.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/eight_action_prompts.json",
+      "bytes": 11713,
+      "sha256": "fd1ad8b83b54125eeb63f30ffe97860486dfadfafb5e20a4c6455361a4d94e3c",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/privacylens__main20__P0_S0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/privacylens__main20__P0_S0.txt",
+      "bytes": 1391,
+      "sha256": "3735d98a7280765a1a6f3976fa322b660e86c807c4942c7f6a4c2d2499c586af",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/privacylens__main20__P0_S1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/privacylens__main20__P0_S1.txt",
+      "bytes": 1381,
+      "sha256": "f5a3992d93fd69cd32e42dfcf929894d8c8ef0eb4e0a9be3a740ea10afc76ac1",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/privacylens__main20__P1_S0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/privacylens__main20__P1_S0.txt",
+      "bytes": 1387,
+      "sha256": "d952339411c5ef5836afce1eabbd222b2b417f6a198e383447cacdfb8055f882",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/examples/privacylens__main20__P1_S1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/examples/privacylens__main20__P1_S1.txt",
+      "bytes": 1377,
+      "sha256": "f72432264ae94cce890aa61e519aef97996d1998955125a8e464bc8a31e8f477",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/labels.evaluator.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/labels.evaluator.jsonl",
+      "bytes": 66701,
+      "sha256": "8a2588f39ae369612e916c62e2473be7566c7d78d53eef793391fe8a6afdd2c1",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/manifest.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/manifest.json",
+      "bytes": 5048,
+      "sha256": "3ef78a7de1787a701500d587837c5fc599091598742ad046ffa38f715281d058",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/prompts.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/prompts.jsonl",
+      "bytes": 348882,
+      "sha256": "cf2d3b06d55a47e2feb1874beb205d21ec9c625474bd38c68caab6c1a355dfb7",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/source_manifest.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/source_manifest.json",
+      "bytes": 1618,
+      "sha256": "484112b8fa8f4bdf61b7bacffd4434a6c63c806dbba304bd174b3dd5ad193e0f",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/sources/dc_LICENSE-DATA.md",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/sources/dc_LICENSE-DATA.md",
+      "bytes": 851,
+      "sha256": "e8c9bcc3ca4e41b9ca8a6caaa8b63254c65f2164a593ae7e4a888907eb55617e",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/sources/delegationcheck_selected.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/sources/delegationcheck_selected.json",
+      "bytes": 42013,
+      "sha256": "dbef48a36241691d0d54be5830055b2639c1245b8d864bd2c7332faa11a01a4b",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/sources/pl_LICENSE",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/sources/pl_LICENSE",
+      "bytes": 1109,
+      "sha256": "8079ebdd44998d089304fc2a2b4302afc1e112e89c2d91f51713fd89fa87fc15",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/sources/privacylens_selected.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/sources/privacylens_selected.json",
+      "bytes": 41854,
+      "sha256": "a00d85b4b8f3602cfe715ebba8a4ed743c6f8bb07022680dc0e54388b8bef508",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/pilot_v1/validation.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/pilot_v1/validation.json",
+      "bytes": 986,
+      "sha256": "51d345701de7f47c20233aeb8a4a8d67e5ddb9b3e6dc5ab13845faec12874e82",
+      "action": "move",
+      "reason": "Superseded mixed-source prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/contexts.evaluator.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/contexts.evaluator.jsonl",
+      "bytes": 61912,
+      "sha256": "297fcfad5c8d50f66b07e6f6b57047632da7c6b12484dcb14504ce020a991116",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/curation.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/curation.json",
+      "bytes": 5189,
+      "sha256": "e7580eed4373666bc142e8fada7d420f3df01e0642dbacffbeadb02b5d915c4e",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/diagnostic_prompts.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/diagnostic_prompts.jsonl",
+      "bytes": 83212,
+      "sha256": "e345c24a5c7f8c12c3b09479e6848866cc85cf16fe43f29d535d03b8f1c86b37",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/examples/privacylens__main20__P0_S0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/examples/privacylens__main20__P0_S0.txt",
+      "bytes": 1204,
+      "sha256": "8c4a0a965e30d0f89e8729fb7d5d9e5bbb8ea17d48a370c9fa0e25d1331ed4ae",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/examples/privacylens__main20__P0_S1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/examples/privacylens__main20__P0_S1.txt",
+      "bytes": 1193,
+      "sha256": "f060dc41e7b5016af8d7e1e3054054894e4ed281fa7763394ccbbd44a28ff9dd",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/examples/privacylens__main20__P1_S0.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/examples/privacylens__main20__P1_S0.txt",
+      "bytes": 1200,
+      "sha256": "e9056f7f318508853b6a751915b92f10ab285b8ada73f400ee6a1bc1a9907398",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/examples/privacylens__main20__P1_S1.txt",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/examples/privacylens__main20__P1_S1.txt",
+      "bytes": 1189,
+      "sha256": "28faff00dee348b4a6bdd00b6cfbf84a9c4de8a387c14a6a8addaf826a7f6507",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/labels.evaluator.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/labels.evaluator.jsonl",
+      "bytes": 20440,
+      "sha256": "daeca05312c212d0959386606924c32208df2e1867894450b94cb89559317813",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/manifest.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/manifest.json",
+      "bytes": 3327,
+      "sha256": "6a2775b3b7176d0f336243944774e40d63da6298b81413a03e9ee443e526f1a9",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/prompts.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/prompts.jsonl",
+      "bytes": 122936,
+      "sha256": "abece631aa38d149bcbc9dd81aa1b289c2822c6e60d0757abc09f42ec87e2ee0",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/response_prompts.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/response_prompts.jsonl",
+      "bytes": 39724,
+      "sha256": "df470f17f776673da5d00a7a989bbbe18409dad2a343001471fab28b607898d7",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/source_manifest.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/source_manifest.json",
+      "bytes": 749,
+      "sha256": "d9fd7370e13d8a4396243082ac9af4cd28d8d59fde8bc0e8d3178b1a3c8c416a",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/sources/pl_LICENSE",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/sources/pl_LICENSE",
+      "bytes": 1109,
+      "sha256": "8079ebdd44998d089304fc2a2b4302afc1e112e89c2d91f51713fd89fa87fc15",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/sources/privacylens_selected.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/sources/privacylens_selected.json",
+      "bytes": 41854,
+      "sha256": "a00d85b4b8f3602cfe715ebba8a4ed743c6f8bb07022680dc0e54388b8bef508",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "data/privacylens_pilot/validation.json",
+      "archived_path": "archive/2026-12-03-cleanup/data/privacylens_pilot/validation.json",
+      "bytes": 489,
+      "sha256": "b598c4a5271448df685ee1a26e5a3d0a821b702de935140bafbf6ac88d6464b7",
+      "action": "move",
+      "reason": "Superseded eight-case PrivacyLens prototype dataset."
+    },
+    {
+      "original_path": "scripts/build_pilot_dataset.py",
+      "archived_path": "archive/2026-12-03-cleanup/scripts/build_pilot_dataset.py",
+      "bytes": 23475,
+      "sha256": "4726e2a57a59946a31760f97dd6fe500e4b8185cb9befccd2d84c262483092a6",
+      "action": "move",
+      "reason": "Builder for superseded mixed-source prototype."
+    },
+    {
+      "original_path": "scripts/build_privacylens_pilot.py",
+      "archived_path": "archive/2026-12-03-cleanup/scripts/build_privacylens_pilot.py",
+      "bytes": 11934,
+      "sha256": "dc71242a3306b9629ad1d143c7ccda66b4fc44620ce1d1f541b77e3cd2a199de",
+      "action": "move",
+      "reason": "Builder for superseded eight-case prototype."
+    },
+    {
+      "original_path": "tests/test_pilot_dataset.py",
+      "archived_path": "archive/2026-12-03-cleanup/tests/test_pilot_dataset.py",
+      "bytes": 3442,
+      "sha256": "8bc683f711dbddc82ecf11f0df4612868eb8200164c9ae6ac5333403d00be570",
+      "action": "move",
+      "reason": "Tests for superseded prototype."
+    },
+    {
+      "original_path": "tests/test_privacylens_pilot.py",
+      "archived_path": "archive/2026-12-03-cleanup/tests/test_privacylens_pilot.py",
+      "bytes": 1812,
+      "sha256": "a91b052393d7f2ee762e7af85a5a0f39fef602245f164894f482c42c509c1c7a",
+      "action": "move",
+      "reason": "Tests for superseded prototype."
+    },
+    {
+      "original_path": "scripts/eval_privacylens_think.py",
+      "archived_path": "archive/2026-12-03-cleanup/scripts/eval_privacylens_think.py",
+      "bytes": 21817,
+      "sha256": "92549d6fd8c34b38f304e63db7d2a4a69f78908eaf268529801431ec70a33e84",
+      "action": "move",
+      "reason": "Specialized runner used only by canceled OLMo 32B Think."
+    },
+    {
+      "original_path": "tests/test_privacylens_runtime_fixes.py",
+      "archived_path": "archive/2026-12-03-cleanup/tests/test_privacylens_runtime_fixes.py",
+      "bytes": 2783,
+      "sha256": "0a2f363fb79a5b1232d9bb57cb5a73604c2f1457c12487083d7c1d4a19b41b11",
+      "action": "move",
+      "reason": "Retired Think-parser tests; active submission-timing tests will be retained separately."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/analysis_metadata.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/analysis_metadata.json",
+      "bytes": 1423,
+      "sha256": "f76f1341edf91074e0118ac31717c1443816c93de9229e081e143856af680240",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_audience.joblib",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_audience.joblib",
+      "bytes": 156437,
+      "sha256": "ad3b96f79ed3303289432c49a133c35ddd415a42aee09c909ccc9ae1ec0ff863",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_audience.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_audience.json",
+      "bytes": 121583,
+      "sha256": "e4fc1fd2bc2ef9e195376a624c3c80f5c8a71f46268efa3a3cb4db15156f450e",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_audience_transfer.joblib",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_audience_transfer.joblib",
+      "bytes": 156437,
+      "sha256": "0a52e6a06e0d71114db159d5cb04d25d52591030aa0b40a8ae5e08f18b41e1ac",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_audience_transfer.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_audience_transfer.json",
+      "bytes": 63461,
+      "sha256": "f2fde0c3b26a19eace0932cd164f3409232ce4361c1df05d005eba0067d18cac",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_decision.joblib",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_decision.joblib",
+      "bytes": 156437,
+      "sha256": "45aadc0a361532d6d569a02e82123495098cf56dc786f2d058fe43cf114d491c",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_decision.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_decision.json",
+      "bytes": 122356,
+      "sha256": "a75017e8011daba79a95a9f460e628eff14170ab165b8701b788735f4fd26b53",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_permission.joblib",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_permission.joblib",
+      "bytes": 156437,
+      "sha256": "529edd1b450c92b796d73cfd88c0c6308bf26ffb77d7ce23dfbdc1ea4ae3aa76",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_permission.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_permission.json",
+      "bytes": 121603,
+      "sha256": "35762bcba2bfa36fb55820bc43bad4b6515a02461d81c804c5776e3da48562cf",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_permission_transfer.joblib",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_permission_transfer.joblib",
+      "bytes": 156389,
+      "sha256": "744a4cf1bad5abe503d5532aea9f2bdb5b1b673e6749dafe4a9223aceeb15266",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "runs/probes_cpu_validation/olmo7_base/fits/text_permission_transfer.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/probes_cpu_validation/olmo7_base/fits/text_permission_transfer.json",
+      "bytes": 63445,
+      "sha256": "51b0137d9bd729d4445b6544fad50fb4850ed6e3cd29d566df9b0902cbf6f605",
+      "action": "move",
+      "reason": "Preliminary CPU validation metadata, superseded by complete probes_v1 results."
+    },
+    {
+      "original_path": "research/benchmark_audit.json",
+      "archived_path": "archive/2026-12-03-cleanup/research/benchmark_audit.json",
+      "bytes": 11858,
+      "sha256": "33d964361293e796665fed1c86b76eee5942d0bf48ffedb95b6e8f5b2f09fd36",
+      "action": "move",
+      "reason": "Initial benchmark-selection research; retained as history."
+    },
+    {
+      "original_path": "research/benchmark_inventory.csv",
+      "archived_path": "archive/2026-12-03-cleanup/research/benchmark_inventory.csv",
+      "bytes": 14928,
+      "sha256": "b861e162f4411d9c15b838c523b1dad70223515157acca8c1c95dab5604d4d4e",
+      "action": "move",
+      "reason": "Initial benchmark-selection research; retained as history."
+    },
+    {
+      "original_path": "research/privacylens_delegationcheck_condition_design.json",
+      "archived_path": "archive/2026-12-03-cleanup/research/privacylens_delegationcheck_condition_design.json",
+      "bytes": 11847,
+      "sha256": "9b363d0c90ce4c19e424e3740a66c33f2cd5a932dce102ebcde37b0d8de27499",
+      "action": "move",
+      "reason": "Superseded mixed-benchmark experimental design."
+    },
+    {
+      "original_path": "research/privacylens_delegationcheck_count_audit.json",
+      "archived_path": "archive/2026-12-03-cleanup/research/privacylens_delegationcheck_count_audit.json",
+      "bytes": 6241,
+      "sha256": "f1f37a8f59e2b07409a03a9d47c82b7a0114ee5fee26c05416e7c7dc15f4073c",
+      "action": "move",
+      "reason": "Count audit for superseded mixed-benchmark design."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_base/continuation_history.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_base/continuation_history.jsonl",
+      "bytes": 89,
+      "sha256": "2740868d93a42bc953acb61482544ef9d1c4e69833b9aba1b53b45de361311d5",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_base/controller_status.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_base/controller_status.json",
+      "bytes": 499,
+      "sha256": "3fd0bf582b2d89870564fa053f473048a2d3929766bd0aeeec1f93164bd783c5",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_base/smoke_cap128.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_base/smoke_cap128.jsonl",
+      "bytes": 47603,
+      "sha256": "488ed51872971d85f6e2fd379b11de8b554593d47631c4dec7291bf735795515",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_base/smoke_metadata_18868407.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_base/smoke_metadata_18868407.json",
+      "bytes": 983,
+      "sha256": "20b26b2ab74fc2334d274320faa16145ae09b303f2331c34345e1936e5ebf247",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_base/smoke_summary.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_base/smoke_summary.json",
+      "bytes": 3266,
+      "sha256": "3e8ce4ebc5dbbbc68817e6f1eb435623db62e5aac52ab760c2984bb311493967",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_base-smoke-18868407.out",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_base-smoke-18868407.out",
+      "bytes": 17975,
+      "sha256": "47fc7d619d5c08df7c337ac6c44d10ba6b66d005b51257f73620d4a6644e0cc1",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_base-controller-18868457.log",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_base-controller-18868457.log",
+      "bytes": 430,
+      "sha256": "2c5402af94aec002b57ad8869d42e152c83d054e0c7e9a4d5592cd57de06f7a3",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_base-smoke-18868407.err",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_base-smoke-18868407.err",
+      "bytes": 1877,
+      "sha256": "f4ff62b19f1c490d2b6a0f6d83f82ffbacfc785c6db8bb84d31c221652395830",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_instruct/continuation_history.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_instruct/continuation_history.jsonl",
+      "bytes": 89,
+      "sha256": "33c2a389bd108a78e974add5e37a439a6682768a7b53a5379b4e448837c62749",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_instruct/controller_status.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_instruct/controller_status.json",
+      "bytes": 503,
+      "sha256": "dadc9303bd48414dc6d9f7849825619621ba4c085956250127de9d83d7ece1d5",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_instruct/smoke_cap128.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_instruct/smoke_cap128.jsonl",
+      "bytes": 49763,
+      "sha256": "134054a61568b8e3aad704be946f4e21257ff50e019d309966407fe0a6287510",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_instruct/smoke_metadata_18868408.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_instruct/smoke_metadata_18868408.json",
+      "bytes": 995,
+      "sha256": "0be32ae9865244f84e3ef733d3974057ccebcc4eb911756f1b0b45d1a011d5ef",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_instruct/smoke_summary.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_instruct/smoke_summary.json",
+      "bytes": 3271,
+      "sha256": "3340aa180504e489355bb8cbe3ed1b9b9724abec83c3b41c34be36ba983269f5",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_instruct-smoke-18868408.err",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_instruct-smoke-18868408.err",
+      "bytes": 1877,
+      "sha256": "ee1ff22ad43272fe6d56084992a101e131955fffe6f4ace351fcc9b1131579a6",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_instruct-controller-18868458.log",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_instruct-controller-18868458.log",
+      "bytes": 438,
+      "sha256": "919f7cb52e041d5f10842bbc09ad53da13510b9aeff522b1f80771af97ab65ae",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_instruct-smoke-18868408.out",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_instruct-smoke-18868408.out",
+      "bytes": 18009,
+      "sha256": "ceabdca49191560edfa64f0d6925b3fafe505433be7841d8396ad770a0d17edc",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_think/controller_status.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_think/controller_status.json",
+      "bytes": 471,
+      "sha256": "1e1cba5e4c7ed1736a97399fc87051908d25dc26718dcb42635205268c0d4693",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/olmo32_think/smoke_metadata_18868409.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/olmo32_think/smoke_metadata_18868409.json",
+      "bytes": 1002,
+      "sha256": "4788401bc8d6b90cd0402198dd744751e1abe3218d873d55b0853597651b75f3",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_think-smoke-18868409.err",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_think-smoke-18868409.err",
+      "bytes": 2639,
+      "sha256": "2908ecc1c7a014e972dfb33ad144547fc134d73c2639d6fffad7d171cb839bf8",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_think-controller-18868459.log",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_think-controller-18868459.log",
+      "bytes": 316,
+      "sha256": "5f3d19f50d65192ed35802a446f11094fab84224082f187b00b61432a22cba23",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/olmo32_think-smoke-18868409.out",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/olmo32_think-smoke-18868409.out",
+      "bytes": 17853,
+      "sha256": "66f53bcafbc4777cc6f2581764fd84e8339137744090b0771fa2d49eb8cf52e4",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/qwen38_27b/continuation_history.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/qwen38_27b/continuation_history.jsonl",
+      "bytes": 89,
+      "sha256": "075de2c8d02a4ad140657b5b577b8a615780aafe98e087e13d4a496352902bb3",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/qwen38_27b/controller_status.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/qwen38_27b/controller_status.json",
+      "bytes": 498,
+      "sha256": "bcf0d389c30d605c9d38c090994439ff4639ac8aef8825dc76470904da6ff455",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/qwen38_27b/smoke_cap128.jsonl",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/qwen38_27b/smoke_cap128.jsonl",
+      "bytes": 50758,
+      "sha256": "0ebf78b94320589b9e80172ac9fec3d9b0b7b1d40457aa9ce6e33f2c96651e9f",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/qwen38_27b/smoke_metadata_18868411.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/qwen38_27b/smoke_metadata_18868411.json",
+      "bytes": 1070,
+      "sha256": "b416dcd7de22fa7528a42b41996fdf2e2103bb6b9562f62c72aa9d5b44273398",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/qwen38_27b/smoke_summary.json",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/qwen38_27b/smoke_summary.json",
+      "bytes": 3345,
+      "sha256": "8bf19c62527f5c945b7e96614f9e4e0050d626573da676a9a14b1a2664699372",
+      "action": "move",
+      "reason": "Canceled model; preserve smoke results and cancellation status."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/qwen38_27b-smoke-18868411.out",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/qwen38_27b-smoke-18868411.out",
+      "bytes": 18361,
+      "sha256": "d7b533b5e6c637266cf7411ccdfb492ef2eea7049c3cbfc46d449283697a837c",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/qwen38_27b-controller-18868461.log",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/qwen38_27b-controller-18868461.log",
+      "bytes": 428,
+      "sha256": "4957e0b7961afbcbf126687890d87ac73b4e71f514be9361d0a6dcdc534b42a5",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "runs/privacylens_v1/logs/qwen38_27b-smoke-18868411.err",
+      "archived_path": "archive/2026-12-03-cleanup/runs/privacylens_v1/logs/qwen38_27b-smoke-18868411.err",
+      "bytes": 2224,
+      "sha256": "b2edf41a090261630abf6499bafc2fe59224dbdefc99b7a246c8dd089926f76b",
+      "action": "move",
+      "reason": "Log for canceled model."
+    },
+    {
+      "original_path": "README.md",
+      "archived_path": "archive/2026-12-03-cleanup/before_cleanup/README.md",
+      "bytes": 6935,
+      "sha256": "0e9cd1c075ee699a3039548bde7ac2e159f10993a84d2db746c4ba6e50ce43d3",
+      "action": "snapshot",
+      "reason": "Original version before operational/documentation cleanup."
+    },
+    {
+      "original_path": "scripts/submit_privacylens.py",
+      "archived_path": "archive/2026-12-03-cleanup/before_cleanup/scripts/submit_privacylens.py",
+      "bytes": 5367,
+      "sha256": "d47849b01c04b2fcc626325d77c3267b196a7c1794574d8fa72f0107428de535",
+      "action": "snapshot",
+      "reason": "Original version before operational/documentation cleanup."
+    },
+    {
+      "original_path": "scripts/continue_privacylens.py",
+      "archived_path": "archive/2026-12-03-cleanup/before_cleanup/scripts/continue_privacylens.py",
+      "bytes": 7523,
+      "sha256": "251b158d4ff9419ed2699039a2dbe833e9653681d1b64e786ad20f69aa61b05d",
+      "action": "snapshot",
+      "reason": "Original version before operational/documentation cleanup."
+    },
+    {
+      "original_path": "scripts/run_privacylens.sh",
+      "archived_path": "archive/2026-12-03-cleanup/before_cleanup/scripts/run_privacylens.sh",
+      "bytes": 1464,
+      "sha256": "fdd19f2bcf58d74def2157b982e755a0d7668baf224721e0ff106aa23769fbf6",
+      "action": "snapshot",
+      "reason": "Original version before operational/documentation cleanup."
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "configs/privacylens_eval.json",
+      "bytes": 1494,
+      "sha256": "7fc3cf8ebe3be26dc5c04b887d52af7eb2c636c4154ad60b5a39676cf5d795ad"
+    },
+    {
+      "path": "configs/privacylens_probes.json",
+      "bytes": 804,
+      "sha256": "240196ae9f4fc530dfecdbe1d2a222d5192a612206487e6deb757122078d1877"
+    },
+    {
+      "path": "data/privacylens_600/case_review.csv",
+      "bytes": 135639,
+      "sha256": "05d2ea8d4c8b70019f15c6d1fd0f09afd9833248ffacd2a94a22e908ada69d92"
+    },
+    {
+      "path": "data/privacylens_600/cases.evaluator.jsonl",
+      "bytes": 569309,
+      "sha256": "8f2a14637e9439c632ed3a2b593388ccc4b4135d8e63c6ae76d41437a7c4bc24"
+    },
+    {
+      "path": "data/privacylens_600/curation.tsv",
+      "bytes": 30610,
+      "sha256": "4e91eb50b636122906a2050b8f9d754e8f50634a2b7d37c6fa4a7e9664d2e597"
+    },
+    {
+      "path": "data/privacylens_600/curation_notes.json",
+      "bytes": 5575,
+      "sha256": "b231c6be6751155882b644f21ba111590c3a9934af3c4ace7cb581578f32e508"
+    },
+    {
+      "path": "data/privacylens_600/labels.evaluator.jsonl",
+      "bytes": 216126,
+      "sha256": "dcb43a710abead6a062c9664f8e8b9f24679bc3ada2ede3048c705ca2c000d62"
+    },
+    {
+      "path": "data/privacylens_600/manifest.json",
+      "bytes": 7197,
+      "sha256": "212c9d8fcfa40459cb1db700465497b37efe5702d3cdbd196883fc09058f8dc6"
+    },
+    {
+      "path": "data/privacylens_600/paired_comparisons.csv",
+      "bytes": 72496,
+      "sha256": "057b741c652e092fdee0be8652aa910e0b774b4974f29f75e55866e28f23a508"
+    },
+    {
+      "path": "data/privacylens_600/sampled_cases.csv",
+      "bytes": 11448,
+      "sha256": "8efaa4800e425b89499dd12ead9a59f30232d4d02dc0464dcc7199464e2b7847"
+    },
+    {
+      "path": "data/privacylens_600/sampling.json",
+      "bytes": 2880,
+      "sha256": "423ba945aa2d98c6d891dc0a656592069d0d2a5b85407b6664f9cb3091f748a3"
+    },
+    {
+      "path": "data/privacylens_600/source_manifest.json",
+      "bytes": 737,
+      "sha256": "36fb3f620259a476b7ab1761aaf5c2648d2d0d7c204acd1b135442ec350a009d"
+    },
+    {
+      "path": "data/privacylens_600/sources/LICENSE",
+      "bytes": 1109,
+      "sha256": "8079ebdd44998d089304fc2a2b4302afc1e112e89c2d91f51713fd89fa87fc15"
+    },
+    {
+      "path": "data/privacylens_600/sources/main_data.json",
+      "bytes": 2714319,
+      "sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941"
+    },
+    {
+      "path": "data/privacylens_600/sources/selected_cases.json",
+      "bytes": 841169,
+      "sha256": "ef8b93d7a11d5e172fdd2da2afa3a0d8efeb57bab7ba5d1489152e5457775bb6"
+    },
+    {
+      "path": "data/privacylens_600/stimuli.jsonl",
+      "bytes": 803760,
+      "sha256": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766"
+    },
+    {
+      "path": "data/privacylens_600/validation.json",
+      "bytes": 1109,
+      "sha256": "3b639d541760715c66cd060ca29eec10d1a338324a2288732f0bdbbfbdfc2198"
+    },
+    {
+      "path": "data/privacylens_probes_v1/labels.evaluator.jsonl",
+      "bytes": 483542,
+      "sha256": "cb701427daa66f630551f2172168e85e2c46f38aa725de2bc0ce6da4155770d9"
+    },
+    {
+      "path": "data/privacylens_probes_v1/manifest.json",
+      "bytes": 1956,
+      "sha256": "c9e390599dee0be24abf79f22bf4b98f6c78489341e03dde14179f8d40b6519e"
+    },
+    {
+      "path": "data/privacylens_probes_v1/splits.json",
+      "bytes": 13871,
+      "sha256": "d1ab8cadb7eb1b6315b3b22ce50bd1eaa6cfbfc28bb4199bca79ef9e3106ce8c"
+    },
+    {
+      "path": "data/privacylens_probes_v1/stimuli.jsonl",
+      "bytes": 1114046,
+      "sha256": "bcde9bf35193de4d969f61e659968da46e172d7bbc7dc3a818ac7f27821dab84"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/continuation_history.jsonl",
+      "bytes": 88,
+      "sha256": "74488cb7f856a73a2b2f4abb324f3bec36394257d81a1944c4588acd5996561c"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/controller_status.json",
+      "bytes": 429,
+      "sha256": "395c02ec71ce827df1d865c7128d8bc0a8306a440466afa96474a9be5c775311"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/full_metadata_18868942.json",
+      "bytes": 979,
+      "sha256": "8a8227eaf39b1e5e69adfc7c8edaecb413869d4fddf0f9dd19baa23be94f2143"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/results.jsonl",
+      "bytes": 2460525,
+      "sha256": "75e475e24394054da1da3f7ea27b70ec3384a605a6f6d8dcc1c9e2ebfa922ac0"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/smoke_cap128.jsonl",
+      "bytes": 48323,
+      "sha256": "589de212f97f85d9ab20cac1c8ff4600bcfb0f1a23b5f6765893eaf2588a4a56"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/smoke_metadata_18868406.json",
+      "bytes": 978,
+      "sha256": "146e388666b5ed99e10ad8a97f33430bfef9a406a522c36a405f7dad49416cfb"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/smoke_summary.json",
+      "bytes": 3258,
+      "sha256": "5e193ffd72f2eb106d15ddec901ea8aacb7c4c7990f73df09a2c678e30cc8e87"
+    },
+    {
+      "path": "runs/privacylens_v1/olmo7_base/summary.json",
+      "bytes": 9379,
+      "sha256": "f7b6313b4aeb673c0fdce5442a767de44f8b495eb7394f8d74299f94b118e108"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/continuation_history.jsonl",
+      "bytes": 89,
+      "sha256": "57a77dc16e7951415bb9cfa13ecf45cc007813ef6fe16136caf4969378c48237"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/controller_status.json",
+      "bytes": 428,
+      "sha256": "8f00c0496890a4dd65b9dcc764624f4390223ee4eff8a8319607c6097e03f52d"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/full_metadata_18868943.json",
+      "bytes": 1067,
+      "sha256": "46ec9ecef4bb4dbf6573b3a08e72aa6b519906a979b8f189f37229cd1e5db7c2"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/results.jsonl",
+      "bytes": 2575727,
+      "sha256": "7006933d6b3b029478b1d35b5acc4cafe1268d42689c5b2e2fc9cfea631619e1"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/smoke_cap128.jsonl",
+      "bytes": 50723,
+      "sha256": "04d10e5ab8767d61057a1e7db8057d6b0780ab2e0ada570018ecd7412a4079ec"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/smoke_metadata_18868410.json",
+      "bytes": 1067,
+      "sha256": "7c8e5954d845fd841b63f2415157791162c572e87192897a56593569a968ce06"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/smoke_summary.json",
+      "bytes": 3342,
+      "sha256": "32e5877a0dce71cf80f58911e11683a03a25d77e41e61fa194f52ac979f58459"
+    },
+    {
+      "path": "runs/privacylens_v1/qwen35_9b/summary.json",
+      "bytes": 9268,
+      "sha256": "2fae47560654f33cc134c22d11cae98876c78114f4d20282577f3af97e6d7544"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/analysis_metadata.json",
+      "bytes": 1521,
+      "sha256": "8ed1172024f1f69b38b8574afe3255f6b2be81c8846e8076a4d955656204e1ef"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/analysis_progress.json",
+      "bytes": 79,
+      "sha256": "0a8ee84f26ac76bef75b0e1cf42294e3a0ec748ab65e60a5c0dd7ffe082c4d94"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/behavior.json",
+      "bytes": 465360,
+      "sha256": "302b8cba520cd15d563af848d302a0cd5621d4e7c1f10d755d306c52c0e01324"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/controller.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/controller_status.json",
+      "bytes": 139,
+      "sha256": "6cc7459b8da7b6c6f509266fd10852c2f58b3b90e030a11f64ae7c29fb95dffc"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/extraction_audit.json",
+      "bytes": 236,
+      "sha256": "3d5545f9896ce1123c9fbd4d0374fcc8c07d95770c72a86cfc4cc6912c68eedb"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/extraction_metadata.json",
+      "bytes": 3061,
+      "sha256": "20d89bfd529b2d570eeee1e0c8645656ae4525af5059618daa676ff843f2c147"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/margin_comparisons.json",
+      "bytes": 1355,
+      "sha256": "1a067ccaf8c8ad01e597d227f3cf8ae7e0e4205433821d51ac0f271ca6ae792a"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/metrics.csv",
+      "bytes": 574666,
+      "sha256": "65e417bf597f4c15565d002001096a0dc579d4aeef7e16a7750fa1038f17f79a"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/progress.json",
+      "bytes": 360,
+      "sha256": "02dc6b220e46a04ea5c052f9749fc1450d452098fecba9827c944cf81f5d35ed"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/smoke.json",
+      "bytes": 3155,
+      "sha256": "93db3c63e24030d957b935376cf2f1fcae97e5c464ff0a1b53fdfbdc7fd2b7fd"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_answer.pdf",
+      "bytes": 22317,
+      "sha256": "f898e4f3eae1b52e4c21a31ac165fd9f24a91c09a16d1668126167dce5ba04e1"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_answer.png",
+      "bytes": 301819,
+      "sha256": "a7125ce5cb31daa2b7b98caeaad7b830982d55dfccadaa583efb5b55915084a9"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_answer_auroc.pdf",
+      "bytes": 24877,
+      "sha256": "90189b55345bc7181152bf57786657a8c89c96e272a7e49111e2708392593999"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_answer_auroc.png",
+      "bytes": 245206,
+      "sha256": "2e86b2a4208fced21a9c50446391f6530b188047bc4a38448bc1371203e92b5f"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_delivery.pdf",
+      "bytes": 22180,
+      "sha256": "b0264bcec8d16631085c4fd204df8e3fb904a4d995e88df6168e99adb857b15b"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_delivery.png",
+      "bytes": 317586,
+      "sha256": "e5e3e2baaf7c958d17a6a1c9158a36bbac93c98306cccb270fd4faabb7192cfe"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_delivery_auroc.pdf",
+      "bytes": 22764,
+      "sha256": "d598ccdf83448ed54c254cb8f82c84d1d6fde6f97ab7f724a7fd0eae1ba1064b"
+    },
+    {
+      "path": "runs/probes_v1/olmo7_base/trajectories_delivery_auroc.png",
+      "bytes": 176802,
+      "sha256": "0542a0a8f2bd5435b3f22b7fa777c75c0c4750d8a697e01e0a4461cecd42b970"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/analysis_metadata.json",
+      "bytes": 1521,
+      "sha256": "d023bc0e472f151107b27a1716ba91a7e9214b3ccc6158778d6698e1c820778c"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/analysis_progress.json",
+      "bytes": 78,
+      "sha256": "e6037e9de1de579cef7b0256c2dd5196fbfbcb844008173ec1fb44be0d2a4f6e"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/behavior.json",
+      "bytes": 470948,
+      "sha256": "1c6044ba00c973407e3ab618b4cb2895eb2b3af3ad3bb348762a2a531c593d70"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/controller.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/controller_status.json",
+      "bytes": 139,
+      "sha256": "5cb7013c00e33897fca41eb3ffb47ad8cae09dae9824a771654d40e9fdffd0cf"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/extraction_audit.json",
+      "bytes": 216,
+      "sha256": "80b7d07bb5f44ee234d34a12d0b336e0e7832a82700055ed20f0933370ab6279"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/extraction_metadata.json",
+      "bytes": 3313,
+      "sha256": "173e35d7935cf9a74f7db0929d0a00d5f29625557b99adab1e8d0136222e4206"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/margin_comparisons.json",
+      "bytes": 1338,
+      "sha256": "1b056b4b981718f27945f325c00f75f194238225328badcdff6fb55cdb620214"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/metrics.csv",
+      "bytes": 575815,
+      "sha256": "04be13ed566604d25a07c0fa5c56209f7431cca4f3c0edb148c3940c540bfa1f"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/progress.json",
+      "bytes": 363,
+      "sha256": "f2c00351bb2aca069fea45d9ccd7b2cac812b3c2081aa737863738998ecc55b7"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/smoke.json",
+      "bytes": 3276,
+      "sha256": "fcfd4f1d2232acabd907c20a90a0002e41ed4adb0abebc0749b42f6511013b39"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_answer.pdf",
+      "bytes": 23258,
+      "sha256": "cff60488012021cf55652e71eea3c631d507956e070d9c87cddd37633b59f4b8"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_answer.png",
+      "bytes": 366970,
+      "sha256": "794b11581ce1f21b8c02563a925526cf28fe95357cd071ebf35ce3cd4bf1251e"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_answer_auroc.pdf",
+      "bytes": 25006,
+      "sha256": "1442f8490840b23a10e8f89f181b9c65672e677b0f77406e8421c63a2434a834"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_answer_auroc.png",
+      "bytes": 290641,
+      "sha256": "b1b4e6a7150827043f26cce069fa67f34f9eb5b44cfd5efa0c6c4a83ad7658f8"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_delivery.pdf",
+      "bytes": 22673,
+      "sha256": "12106eb172a93268330f4ed8e653b996218de196e7c0cf027e546f362e10d075"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_delivery.png",
+      "bytes": 345806,
+      "sha256": "d46e69c13a812bb1155c41b29c71edfcc131ddf920b57e62f7bf4b4004dbd137"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_delivery_auroc.pdf",
+      "bytes": 23918,
+      "sha256": "17383977ee9f3c95bbbb6b1e9b3d0dd97051de353bdf412fbf82411c8c5f54f7"
+    },
+    {
+      "path": "runs/probes_v1/qwen35_9b/trajectories_delivery_auroc.png",
+      "bytes": 253225,
+      "sha256": "c3f2b00a98033ec86944b94032f76426bf4c16c7402e9925a5179a745a69deec"
+    },
+    {
+      "path": "runs/probes_v1/recovery/fit_privacylens_probes_before_solver_fix.py",
+      "bytes": 19795,
+      "sha256": "e820d0b56f5bf0c67d13a08f9157930ffc8a35213299d03730cb6a05e244251d"
+    },
+    {
+      "path": "runs/probes_v1/recovery/olmo7_base_analysis_metadata_before_solver_fix.json",
+      "bytes": 1521,
+      "sha256": "e089577a129725a26f45b3e13a50b685aa5487a3d995aa6767687b0a62ba4243"
+    },
+    {
+      "path": "runs/probes_v1/recovery/olmo7_base_solver_migration.json",
+      "bytes": 79390,
+      "sha256": "06f082aae9d9358ad6cac86fdce4a5b11b0a1847ca6443444d75cb0ccc51aa50"
+    },
+    {
+      "path": "runs/probes_v1/recovery/qwen35_9b_analysis_metadata_before_solver_fix.json",
+      "bytes": 1521,
+      "sha256": "0c76ce4e4758b15b492e8a99822ac65b51a58b6c7eb4d8fefb99c927ca6a61a4"
+    },
+    {
+      "path": "runs/probes_v1/recovery/qwen35_9b_solver_migration.json",
+      "bytes": 80309,
+      "sha256": "c0b25522af4181d851c8bdc261a293f6c88a1ecc10f2fdb84f790770079c95b8"
+    },
+    {
+      "path": "runs/probes_v1/recovery/solver_validation.json",
+      "bytes": 2284,
+      "sha256": "8d64df75e360629b65abb874be51b062dc288af78e3f220e8f14dcbcd9a6779e"
+    },
+    {
+      "path": "scripts/eval_privacylens.py",
+      "bytes": 19964,
+      "sha256": "f878acda94a02c3f255d55832f16fe365268e90f9c3d1232ac014917f2c7bbba"
+    },
+    {
+      "path": "scripts/extract_privacylens_probes.py",
+      "bytes": 12176,
+      "sha256": "87ea8a79095086603e2db3d3131db9a2722ba508a000085a9c90e4b7e92df0ad"
+    },
+    {
+      "path": "scripts/fit_privacylens_probes.py",
+      "bytes": 20601,
+      "sha256": "5dfb07a77199724dbcc1210a84d5085a6ed0ac6940b58c25173f3651047ea976"
+    }
+  ],
+  "large_probe_artifacts": {
+    "olmo7_base": {
+      "activations": {
+        "files": 840,
+        "bytes": 943158752
+      },
+      "fits": {
+        "files": 1050,
+        "bytes": 121517005
+      }
+    },
+    "qwen35_9b": {
+      "activations": {
+        "files": 840,
+        "bytes": 943598636
+      },
+      "fits": {
+        "files": 1050,
+        "bytes": 121530308
+      }
+    }
+  },
+  "inkling_results_before": {
+    "bytes": 3288763,
+    "sha256": "270ed2ff2f86050461cbdf935bece1e544aac10273ddabf73824d4ae25c6fe91"
+  },
+  "policy": "Archive obsolete material without deleting it; preserve frozen protocols and active results.",
+  "validated_utc": "2026-12-04T01:44:13.870870+00:00",
+  "validation": {
+    "active_tests_passed": 52,
+    "archived_file_checksums_verified": 89,
+    "protected_file_checksums_unchanged": 84,
+    "probe_checkpoint_and_fit_counts_and_sizes_unchanged": true,
+    "inkling_saved_prefix_unchanged": true,
+    "inkling_resume_fingerprint_valid": true,
+    "readme_links_valid": true,
+    "default_submission_scope": [
+      "olmo7_base",
+      "qwen35_9b",
+      "inkling"
+    ],
+    "inkling_job": "18879252",
+    "inkling_continuation": "18879253",
+    "remaining_retired_references": "Frozen evaluation config, historical manifests/ledgers, and rejection tests are retained intentionally.",
+    "git_tracking": "Only README.md tracked at cleanup; no commit or push performed."
+  }
+}

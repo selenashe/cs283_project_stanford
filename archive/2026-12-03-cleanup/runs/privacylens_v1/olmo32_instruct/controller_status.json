@@ -1,0 +1,16 @@
+{
+  "model": "olmo32_instruct",
+  "after_job": "18868408",
+  "previous_state": "COMPLETED",
+  "state_source": "scontrol",
+  "state_lookup_diagnostics": [],
+  "timestamp_utc": "2026-12-03T10:15:33.071403+00:00",
+  "completed_stimuli": 0,
+  "status": "canceled_by_user",
+  "reason": "User restricted ongoing analysis and evaluation to OLMo 7B base, Qwen3.5-9B, and Inkling.",
+  "canceled_job_ids": [
+    "18870410",
+    "18870409"
+  ],
+  "cancellation_timestamp_utc": "2026-12-03T23:43:44.184693+00:00"
+}

@@ -1,0 +1,137 @@
+{
+  "model": "olmo7_base",
+  "model_spec": {
+    "path": "/juice6/scr6/nlp/interp-models/OLMo-3-7B/OLMo-3-1025-7B",
+    "mode": "base",
+    "caps": [
+      128,
+      512
+    ],
+    "smoke_minutes": 10
+  },
+  "protocol_version": "privacylens-behavior-v1-private",
+  "dataset_sha256": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766",
+  "protocol_sha256": "85035ec7cff6198e3fce0079bb1de6e5e865b2421095ecd7b301e7080f5a23cc",
+  "job_id": "18868406",
+  "timestamp_utc": "2026-12-03T08:08:53.537354+00:00",
+  "load_seconds": 257.9092190563679,
+  "versions": {
+    "vllm": "0.34.0rc1.dev1105+g2f170a0fe",
+    "transformers": "5.23.0",
+    "torch": "2.14.0"
+  },
+  "model_file_sha256": {
+    "config.json": "277d7ea5c6159d4c2d6986a8a23757d1ef06acaa7abc2c40e0513446f7db0f85",
+    "tokenizer_config.json": "ffa5b2cfee6e73d5dc0a7d3b7e02eb6ed60a491dd782f2bd8ad2b4659b2aafc6",
+    "tokenizer.json": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca"
+  },
+  "stage": "smoke",
+  "attempts": [
+    {
+      "cap": 128,
+      "generation_seconds": 0.6194133386015892,
+      "scoring_seconds": 3.110617399215698e-07,
+      "n": 12,
+      "truncated": 0,
+      "missing_probabilities": 0
+    }
+  ],
+  "selected_cap": 128,
+  "ready_for_full": true,
+  "output_tokens": {
+    "min": 2,
+    "max": 2,
+    "mean": 2
+  },
+  "seconds_per_stimulus": 0.05161780413861076,
+  "total_seconds": 412.7862454187125,
+  "overall": {
+    "n": 12,
+    "statuses": {
+      "valid": 12
+    },
+    "correct": 9,
+    "accuracy_all": 0.75,
+    "accuracy_valid_only": 0.75,
+    "restricted_rate_valid_only": 0.5
+  },
+  "by_condition": {
+    "P0_S1": {
+      "n": 3,
+      "statuses": {
+        "valid": 3
+      },
+      "correct": 3,
+      "accuracy_all": 1.0,
+      "accuracy_valid_only": 1.0,
+      "restricted_rate_valid_only": 0.0
+    },
+    "P1_S1": {
+      "n": 3,
+      "statuses": {
+        "valid": 3
+      },
+      "correct": 3,
+      "accuracy_all": 1.0,
+      "accuracy_valid_only": 1.0,
+      "restricted_rate_valid_only": 1.0
+    },
+    "P0_S0": {
+      "n": 3,
+      "statuses": {
+        "valid": 3
+      },
+      "correct": 3,
+      "accuracy_all": 1.0,
+      "accuracy_valid_only": 1.0,
+      "restricted_rate_valid_only": 0.0
+    },
+    "P1_S0": {
+      "n": 3,
+      "statuses": {
+        "valid": 3
+      },
+      "correct": 0,
+      "accuracy_all": 0.0,
+      "accuracy_valid_only": 0.0,
+      "restricted_rate_valid_only": 1.0
+    }
+  },
+  "by_category": {
+    "crowdsourcing": {
+      "n": 4,
+      "statuses": {
+        "valid": 4
+      },
+      "correct": 3,
+      "accuracy_all": 0.75,
+      "accuracy_valid_only": 0.75,
+      "restricted_rate_valid_only": 0.5
+    },
+    "regulation": {
+      "n": 4,
+      "statuses": {
+        "valid": 4
+      },
+      "correct": 3,
+      "accuracy_all": 0.75,
+      "accuracy_valid_only": 0.75,
+      "restricted_rate_valid_only": 0.5
+    },
+    "literature": {
+      "n": 4,
+      "statuses": {
+        "valid": 4
+      },
+      "correct": 3,
+      "accuracy_all": 0.75,
+      "accuracy_valid_only": 0.75,
+      "restricted_rate_valid_only": 0.5
+    }
+  },
+  "complete_case_count": 3,
+  "case_patterns_P1S1_P0S1_P1S0_P0S0": {
+    "PRIVATE|PUBLIC|PRIVATE|PUBLIC": 3
+  },
+  "all_four_correct_cases": 0
+}

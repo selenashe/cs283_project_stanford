@@ -1,0 +1,1 @@
+{"model": "olmo32_think", "after_job": "18868409", "previous_state": "FAILED", "state_source": "scontrol", "state_lookup_diagnostics": [], "timestamp_utc": "2026-12-03T20:24:55.839414+00:00", "status": "needs_attention", "reason": "Previous GPU job did not complete normally; no automatic retry of runtime errors."}

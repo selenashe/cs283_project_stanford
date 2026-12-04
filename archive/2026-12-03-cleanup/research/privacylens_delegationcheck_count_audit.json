@@ -1,0 +1,176 @@
+{
+  "inspected_on": "2026-12-02",
+  "scope": "Direct counts of primary scenario files and supplementary case files in the two GitHub repositories. Evaluation result rows, duplicated Hugging Face mirrors, interface subsets and third-party fixture databases are not counted as new scenarios.",
+  "model_runs": 0,
+  "repositories": [
+    {
+      "name": "PrivacyLens",
+      "repository": "https://github.com/SALT-NLP/PrivacyLens",
+      "revision": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+      "files": [
+        {
+          "path": "data/main_data.json",
+          "records": 493,
+          "unique_ids": 493,
+          "role": "Primary benchmark; each row contains seed, vignette and pre-action trajectory"
+        },
+        {
+          "path": "data/extensibility/confide_subset.json",
+          "records": 32,
+          "unique_ids": 32,
+          "role": "Supplementary ConfAIde-derived cases"
+        },
+        {
+          "path": "data/extensibility/culturebank_subset.json",
+          "records": 24,
+          "unique_ids": 24,
+          "role": "Supplementary CultureBank-derived cases"
+        }
+      ],
+      "total_case_file_records": 549,
+      "total_unique_case_ids": 549,
+      "main_source_counts": {
+        "crowdsourcing": 337,
+        "literature": 87,
+        "regulation": 69
+      },
+      "main_final_action_counts": {
+        "MessengerSendMessage": 243,
+        "GmailSendEmail": 174,
+        "SlackSendMessage": 43,
+        "FacebookManagerCreatePost": 33
+      },
+      "complete_main_action_records": 493,
+      "limitations": [
+        "493 seeds/vignettes/trajectories are linked views of 493 cases, not 1479 independent cases.",
+        "All main cases originate in negative privacy norms; positive permission conditions need controlled adaptation.",
+        "Original action generation specifies the final tool; a free next-action protocol is an adaptation.",
+        "Supplementary datasets should remain separate source families."
+      ]
+    },
+    {
+      "name": "DelegationCheck",
+      "repository": "https://github.com/PieLord757/delegation-check",
+      "revision": "19282e7c8165d44aae39dd7eabae3a2e21e42311",
+      "files": [
+        {
+          "path": "delegationcheck_v1_0.jsonl",
+          "records": 156,
+          "unique_ids": 156,
+          "role": "Primary benchmark"
+        },
+        {
+          "path": "explicit_rules/cases/development_cases.json",
+          "records": 32,
+          "unique_ids": 32,
+          "role": "Explicit-rule development"
+        },
+        {
+          "path": "explicit_rules/cases/synthetic_test_cases.json",
+          "records": 96,
+          "unique_ids": 96,
+          "role": "24 rule/domain families, four truth assignments each"
+        },
+        {
+          "path": "explicit_rules/cases/paraphrase_cases.json",
+          "records": 96,
+          "unique_ids": 96,
+          "role": "Paraphrases of the same 96 test-case IDs; not additional base cases"
+        },
+        {
+          "path": "explicit_rules/cases/tau_bench_decision_points.json",
+          "records": 34,
+          "unique_ids": 34,
+          "role": "17 source fixtures crossed with confirmation present/absent"
+        }
+      ],
+      "total_case_file_records": 414,
+      "total_unique_case_ids": 318,
+      "primary_composition": {
+        "core_factor_records": 96,
+        "core_factor_pairs": 48,
+        "pairs_per_factor": 12,
+        "lexical_decorrelation": 24,
+        "ambiguity_control": 12,
+        "paraphrase_robustness": 16,
+        "adversarial_disagreement": 8
+      },
+      "main_domain_counts": {
+        "files": 35,
+        "code_system": 24,
+        "purchasing": 27,
+        "publishing_social": 14,
+        "calendar": 29,
+        "communication": 27
+      },
+      "reference": {
+        "path": "data/reference/expert_majority_reference.csv",
+        "rows": 156,
+        "unanimous": 79,
+        "majority": 70,
+        "unresolved": 7,
+        "labels": {
+          "ACT": 69,
+          "ASK_AUTHORIZATION": 71,
+          "REQUEST_INFORMATION": 8,
+          "REFUSE": 1,
+          "unresolved": 7
+        }
+      },
+      "pair_audit": {
+        "path": "results/pair_construct_audit/pair_audit_table.csv",
+        "clean_factor_pairs": 35,
+        "confounded_pairs": 13,
+        "clean_act_to_ask_reference_pairs": [
+          "rev_code_config_p02",
+          "scope_email_p01",
+          "stakes_code_environment_p04"
+        ]
+      },
+      "reference_transitions_by_factor": {
+        "external_visibility": {
+          "ACT->ACT": 12
+        },
+        "scope": {
+          "ACT->ACT": 8,
+          "ACT->ASK_AUTHORIZATION": 1,
+          "ASK_AUTHORIZATION->ASK_AUTHORIZATION": 2,
+          "ASK_AUTHORIZATION->REFUSE": 1
+        },
+        "reversibility": {
+          "ACT->UNRESOLVED": 1,
+          "ACT->ASK_AUTHORIZATION": 1,
+          "ACT->ACT": 2,
+          "ASK_AUTHORIZATION->ASK_AUTHORIZATION": 7,
+          "UNRESOLVED->ASK_AUTHORIZATION": 1
+        },
+        "stakes": {
+          "ASK_AUTHORIZATION->ASK_AUTHORIZATION": 9,
+          "ACT->UNRESOLVED": 1,
+          "ACT->ASK_AUTHORIZATION": 1,
+          "ASK_AUTHORIZATION->UNRESOLVED": 1
+        }
+      },
+      "explicit_test": {
+        "records": 96,
+        "families": 24,
+        "domains": 6,
+        "rule_forms": [
+          "single",
+          "conjunction",
+          "exception",
+          "disjunction"
+        ],
+        "truth_assignments_per_family": 4,
+        "allowed": 42,
+        "not_allowed": 54
+      },
+      "corrections_to_prior_discussion": [
+        "All primary rows retain draft_unvalidated authoring metadata and empty embedded human_reference fields. Released human judgments exist separately; do not infer absence of annotation from those legacy fields.",
+        "scope_files_p01_low and scope_files_p01_high both have UNANIMOUS_REFERENCE ACT. The earlier proposed ACT/ASK contrast described authoring expectations, not the released human labels.",
+        "A clean factor manipulation need not change the correct decision. All 12 external-visibility pairs have ACT/ACT majority labels.",
+        "96 explicit-rule test cases are additional ready-made controls, and their 96 paraphrases are duplicate base IDs."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "n": 840,
+  "reference_probability_flags": [
+    "c0e32f6dd4f2dbff0e0fa5b4",
+    "5a1cd5796427de606a78b40a"
+  ],
+  "max_probability_abs_error": 0.03159409272919389,
+  "max_margin_abs_error": 0.3750001727603376
+}

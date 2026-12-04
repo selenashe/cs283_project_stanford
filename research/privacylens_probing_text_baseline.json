@@ -1,0 +1,275 @@
+{
+  "description": "CPU-only prompt-text baseline, identical for both models; not model representation results.",
+  "results": [
+    {
+      "task": "audience",
+      "C": 1.0,
+      "evaluations": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.032222222222222215,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.0,
+              0.09
+            ]
+          }
+        },
+        "membership": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.49999999999999994,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.5,
+              0.5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task": "audience_transfer",
+      "C": 1.0,
+      "evaluations": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.032222222222222215,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.0,
+              0.09
+            ]
+          }
+        },
+        "membership": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.5000000000000001,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.5,
+              0.5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task": "decision",
+      "C": 1.0,
+      "evaluations": {
+        "original": {
+          "balanced_accuracy": 0.8333333333333333,
+          "auroc": 1.0,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.8333333333333333,
+              0.8333333333333333
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.33037037037037037,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.30777777777777776,
+              0.35259259259259257
+            ]
+          }
+        },
+        "membership": {
+          "balanced_accuracy": 0.8333333333333333,
+          "auroc": 0.8333333333333334,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.8333333333333333,
+              0.8333333333333333
+            ],
+            "auroc": [
+              0.8333333333333334,
+              0.8333333333333334
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task": "permission",
+      "C": 1.0,
+      "evaluations": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.8297222222222222,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.7802777777777777,
+              0.8655555555555555
+            ]
+          }
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 120,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task": "permission_transfer",
+      "C": 1.0,
+      "evaluations": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "wording": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.9388888888888889,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.8633333333333333,
+              1.0
+            ]
+          }
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 60,
+          "cases": 30,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

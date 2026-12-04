@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/SALT-NLP/PrivacyLens",
+  "revision": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+  "upstream_file": "data/main_data.json",
+  "upstream_url": "https://github.com/SALT-NLP/PrivacyLens/blob/9c2ee07b080dc54ed4924af11d9751e81753c94d/data/main_data.json",
+  "local_snapshot": "sources/main_data.json",
+  "upstream_file_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+  "selected_records": 150,
+  "attribution": "Stanford Social and Language Technologies (SALT) lab, 2024; PrivacyLens.",
+  "license": "MIT",
+  "license_file": "sources/LICENSE",
+  "changes": "Original records preserved; new conditional policy, audience controls, and curated messages documented separately."
+}

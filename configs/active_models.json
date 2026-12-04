@@ -1,0 +1,3 @@
+{
+  "models": ["olmo7_base", "qwen35_9b", "inkling"]
+}

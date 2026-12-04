@@ -1,0 +1,32 @@
+Loading safetensors checkpoint shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   7% Completed | 1/14 [02:19<30:07, 139.02s/it]
+Loading safetensors checkpoint shards:  14% Completed | 2/14 [02:20<11:35, 57.96s/it]
+ Loading safetensors checkpoint shards:  21% Completed | 3/14 [02:21<05:52, 32.04s/it]
+Loading safetensors checkpoint shards:  29% Completed | 4/14 [02:22<03:18, 19.86s/it]
+Loading safetensors checkpoint shards:  36% Completed | 5/14 [02:23<01:58, 13.13s/it]
+Loading safetensors checkpoint shards:  43% Completed | 6/14 [02:25<01:12,  9.07s/it]
+Loading safetensors checkpoint shards:  50% Completed | 7/14 [02:26<00:45,  6.50s/it]
+Loading safetensors checkpoint shards:  57% Completed | 8/14 [02:27<00:28,  4.82s/it]
+Loading safetensors checkpoint shards:  64% Completed | 9/14 [03:44<02:17, 27.51s/it]
+Loading safetensors checkpoint shards:  71% Completed | 10/14 [03:46<01:17, 19.38s/it]
+Loading safetensors checkpoint shards:  79% Completed | 11/14 [03:47<00:41, 13.80s/it]
+Loading safetensors checkpoint shards:  86% Completed | 12/14 [03:48<00:19,  9.95s/it]
+Loading safetensors checkpoint shards:  93% Completed | 13/14 [03:49<00:07,  7.27s/it]
+Loading safetensors checkpoint shards: 100% Completed | 14/14 [03:49<00:00,  5.13s/it]
+Loading safetensors checkpoint shards: 100% Completed | 14/14 [03:49<00:00, 16.40s/it]
+
+2026-12-03 12:18:57,652 - INFO - autotuner.py:1148 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-12-03 12:19:05,559 - INFO - autotune_cache.py:585 - flashinfer.jit: [Autotuner]: Managed autotune cache attached for this process: ManagedAutotuneCache(env_dir='/afs/cs.stanford.edu/u/jshe/.cache/flashinfer/autotune/v2/d3b39a1ed0a7f363', hits=0, misses=0)
+2026-12-03 12:19:11,155 - INFO - autotuner.py:1173 - flashinfer.jit: [Autotuner]: Autotuning process ends
+Traceback (most recent call last):
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/eval_privacylens.py", line 356, in <module>
+    main()
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/eval_privacylens.py", line 311, in main
+    records, timing = runner.batch(work, cap)
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/eval_privacylens.py", line 211, in batch
+    ans_start, ans_end, final = answer_span(ids, tokenizer, mode)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/juice6/u/jshe/cs283_project_stanford/scripts/eval_privacylens.py", line 85, in answer_span
+    raise ValueError("Thinking delimiter must be one token")
+ValueError: Thinking delimiter must be one token

@@ -1,0 +1,28 @@
+{
+  "model": "olmo7_base",
+  "model_spec": {
+    "path": "/juice6/scr6/nlp/interp-models/OLMo-3-7B/OLMo-3-1025-7B",
+    "mode": "base",
+    "caps": [
+      128,
+      512
+    ],
+    "smoke_minutes": 10
+  },
+  "protocol_version": "privacylens-behavior-v1-private",
+  "dataset_sha256": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766",
+  "protocol_sha256": "85035ec7cff6198e3fce0079bb1de6e5e865b2421095ecd7b301e7080f5a23cc",
+  "job_id": "18868942",
+  "timestamp_utc": "2026-12-03T08:21:09.766758+00:00",
+  "load_seconds": 151.97699321992695,
+  "versions": {
+    "vllm": "0.34.0rc1.dev1105+g2f170a0fe",
+    "transformers": "5.23.0",
+    "torch": "2.14.0"
+  },
+  "model_file_sha256": {
+    "config.json": "277d7ea5c6159d4c2d6986a8a23757d1ef06acaa7abc2c40e0513446f7db0f85",
+    "tokenizer_config.json": "ffa5b2cfee6e73d5dc0a7d3b7e02eb6ed60a491dd782f2bd8ad2b4659b2aafc6",
+    "tokenizer.json": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca"
+  }
+}

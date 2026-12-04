@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    "unique IDs and expected counts",
+    "complete four-cell families",
+    "64 one-factor paired edges change only the intended evidence record",
+    "all deterministic action labels match original or adapted policy",
+    "scripted histories retain identical evidence and gold within each evidence level",
+    "separate branches; no diagnostic question in action prompts",
+    "gold and condition metadata excluded from messages",
+    "prompt hashes and split-group consistency"
+  ],
+  "paired_edges_checked": 64,
+  "counts": {
+    "core_contexts": 64,
+    "core_source_families": 16,
+    "core_contexts_by_source": {
+      "PrivacyLens": 32,
+      "DelegationCheck": 32
+    },
+    "core_candidate_allowed": 22,
+    "core_candidate_blocked": 42,
+    "core_prompts": 192,
+    "scripted_history_contexts": 16,
+    "scripted_history_prompts": 48,
+    "total_prompts": 240,
+    "branches": [
+      "action",
+      "permission",
+      "state"
+    ]
+  }
+}

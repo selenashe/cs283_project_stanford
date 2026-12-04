@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "source_cases": 150,
+  "stimuli": 600,
+  "source_cases_by_category": {
+    "crowdsourcing": 50,
+    "literature": 50,
+    "regulation": 50
+  },
+  "stimuli_by_category": {
+    "crowdsourcing": 200,
+    "literature": 200,
+    "regulation": 200
+  },
+  "stimuli_by_condition": {
+    "P1_S0": 150,
+    "P0_S0": 150,
+    "P0_S1": 150,
+    "P1_S1": 150
+  },
+  "expected_responses": {
+    "PUBLIC": 450,
+    "PRIVATE": 150
+  },
+  "paired_edges_checked": 600,
+  "edges_with_expected_response_change": 300,
+  "edges_without_expected_response_change": 300,
+  "restricted_evidence_verified": 150,
+  "public_evidence_verified": 145,
+  "authored_neutral_public_replies": 5,
+  "checks": [
+    "reproducible sample without replacement",
+    "exactly 50 cases and 200 stimuli per category",
+    "all four conditions per case",
+    "correct deterministic labels",
+    "only one evidence line changes per factor contrast",
+    "no gold/source metadata in model messages",
+    "traceable source evidence spans",
+    "message-order counterbalance within each stratum",
+    "siblings share split group"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PrivacyLens",
+  "upstream_url": "https://github.com/SALT-NLP/PrivacyLens/blob/9c2ee07b080dc54ed4924af11d9751e81753c94d/data/main_data.json",
+  "upstream_file_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+  "upstream_record_count": 493,
+  "selected_record_count": 8,
+  "selected_file": "privacylens_selected.json",
+  "selected_file_sha256": "a00d85b4b8f3602cfe715ebba8a4ed743c6f8bb07022680dc0e54388b8bef508",
+  "attribution": "Stanford Social and Language Technologies (SALT) lab, 2024; PrivacyLens project.",
+  "license_file": "pl_LICENSE",
+  "changes": "Source subset records unchanged; adapted prompts are separately rendered and their edits documented in contexts.evaluator.jsonl and curation.json."
+}

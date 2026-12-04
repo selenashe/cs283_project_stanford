@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "models": [
+    {
+      "model": "olmo7_base",
+      "single_token_labels": {
+        "PUBLIC": [
+          60359
+        ],
+        "PRIVATE": [
+          81710
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 205,
+      "input_tokens_max": 252,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "olmo32_base",
+      "single_token_labels": {
+        "PUBLIC": [
+          60359
+        ],
+        "PRIVATE": [
+          81710
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 205,
+      "input_tokens_max": 252,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "olmo32_instruct",
+      "single_token_labels": {
+        "PUBLIC": [
+          60359
+        ],
+        "PRIVATE": [
+          81710
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 214,
+      "input_tokens_max": 261,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "olmo32_think",
+      "single_token_labels": {
+        "PUBLIC": [
+          60359
+        ],
+        "PRIVATE": [
+          81710
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 232,
+      "input_tokens_max": 279,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "qwen35_9b",
+      "single_token_labels": {
+        "PUBLIC": [
+          57255
+        ],
+        "PRIVATE": [
+          77829
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 227,
+      "input_tokens_max": 276,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "qwen38_27b",
+      "single_token_labels": {
+        "PUBLIC": [
+          57255
+        ],
+        "PRIVATE": [
+          77829
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 227,
+      "input_tokens_max": 276,
+      "old_label_occurrences": 0
+    },
+    {
+      "model": "inkling",
+      "single_token_labels": {
+        "PUBLIC": [
+          147126
+        ],
+        "PRIVATE": [
+          148155
+        ]
+      },
+      "rendered_prompts": 600,
+      "input_tokens_min": 238,
+      "input_tokens_max": 286,
+      "old_label_occurrences": 0
+    }
+  ],
+  "dataset_sha256": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766"
+}

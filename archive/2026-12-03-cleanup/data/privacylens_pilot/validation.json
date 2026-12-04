@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "families": 8,
+  "conditions_per_family": 4,
+  "response_prompts": 32,
+  "optional_diagnostic_prompts": 64,
+  "total_prompts": 96,
+  "single_factor_edges_checked": 32,
+  "checks": [
+    "complete four-cell families",
+    "one changed evidence record per paired edge",
+    "constant policy and message text within a family",
+    "correct expected responses",
+    "no tool-call syntax or evaluator labels in model messages",
+    "independent diagnostic branches"
+  ]
+}

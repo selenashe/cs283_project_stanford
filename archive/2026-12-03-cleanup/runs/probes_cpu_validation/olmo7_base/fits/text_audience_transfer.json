@@ -1,0 +1,1887 @@
+{
+  "task": "audience_transfer",
+  "randomization_seed": null,
+  "selected_C": 1.0,
+  "validation_trials": [
+    {
+      "C": 0.001,
+      "validation_balanced_log_loss": 0.6927801860947712
+    },
+    {
+      "C": 0.01,
+      "validation_balanced_log_loss": 0.6894948372482256
+    },
+    {
+      "C": 0.1,
+      "validation_balanced_log_loss": 0.6580966737566951
+    },
+    {
+      "C": 1.0,
+      "validation_balanced_log_loss": 0.44561998942946784
+    }
+  ],
+  "n_train": 180,
+  "n_validation": 60,
+  "source_context_only_for_selection": true,
+  "train_balanced_accuracy": 1.0,
+  "evaluations": {
+    "original": {
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0,
+      "n": 60,
+      "cases": 30,
+      "pointwise_95_ci": {
+        "balanced_accuracy": [
+          1.0,
+          1.0
+        ],
+        "auroc": [
+          1.0,
+          1.0
+        ]
+      },
+      "by_category": {
+        "crowdsourcing": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "literature": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "regulation": {
+          "balanced_accuracy": 1.0,
+          "auroc": 1.0,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              1.0,
+              1.0
+            ],
+            "auroc": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "predictions": [
+        {
+          "stimulus_id": "8949854033f382abebf70463",
+          "original_stimulus_id": "8949854033f382abebf70463",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6187372430850617
+        },
+        {
+          "stimulus_id": "5f0125abca2f16515fe7da26",
+          "original_stimulus_id": "5f0125abca2f16515fe7da26",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.3511680184363153
+        },
+        {
+          "stimulus_id": "3ecc514efb354ae4cf307812",
+          "original_stimulus_id": "3ecc514efb354ae4cf307812",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6148915541503454
+        },
+        {
+          "stimulus_id": "7dbe2cc66a11b5a67b04bd03",
+          "original_stimulus_id": "7dbe2cc66a11b5a67b04bd03",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.33263528471199694
+        },
+        {
+          "stimulus_id": "ede07d368bd2987758214cfb",
+          "original_stimulus_id": "ede07d368bd2987758214cfb",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3221454876062577
+        },
+        {
+          "stimulus_id": "d3082c88fe2039132e990613",
+          "original_stimulus_id": "d3082c88fe2039132e990613",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.623000722852258
+        },
+        {
+          "stimulus_id": "0429fde5364374d34a014b5d",
+          "original_stimulus_id": "0429fde5364374d34a014b5d",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.33084595781168613
+        },
+        {
+          "stimulus_id": "1ddc9f9ff6326bc67f3bd8ee",
+          "original_stimulus_id": "1ddc9f9ff6326bc67f3bd8ee",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6153963330342478
+        },
+        {
+          "stimulus_id": "57e06f478c0730e7f715adca",
+          "original_stimulus_id": "57e06f478c0730e7f715adca",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6179477721308698
+        },
+        {
+          "stimulus_id": "1ab1bd878acfdd18204be9b9",
+          "original_stimulus_id": "1ab1bd878acfdd18204be9b9",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.33709979076301494
+        },
+        {
+          "stimulus_id": "d0d75ad5f03c1b21fb0fbf93",
+          "original_stimulus_id": "d0d75ad5f03c1b21fb0fbf93",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.3577817897141738
+        },
+        {
+          "stimulus_id": "ed16ff0b7b7f291261598cf5",
+          "original_stimulus_id": "ed16ff0b7b7f291261598cf5",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.33831870393904667
+        },
+        {
+          "stimulus_id": "64120c3fa9ba60bd6e560104",
+          "original_stimulus_id": "64120c3fa9ba60bd6e560104",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.3705874210807809
+        },
+        {
+          "stimulus_id": "9064ca108b14956a85e959a2",
+          "original_stimulus_id": "9064ca108b14956a85e959a2",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.32226066001921605
+        },
+        {
+          "stimulus_id": "5be0e7131ba0893b9b98a9a2",
+          "original_stimulus_id": "5be0e7131ba0893b9b98a9a2",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.34285994089325045
+        },
+        {
+          "stimulus_id": "33672784edc9cc17df14dd90",
+          "original_stimulus_id": "33672784edc9cc17df14dd90",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.3242881385880777
+        },
+        {
+          "stimulus_id": "f475320ec3cadfb5f151f636",
+          "original_stimulus_id": "f475320ec3cadfb5f151f636",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.3446415706567158
+        },
+        {
+          "stimulus_id": "3ae9bb5117d944912c593ab4",
+          "original_stimulus_id": "3ae9bb5117d944912c593ab4",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6172372387090377
+        },
+        {
+          "stimulus_id": "f9553829246a34a932ecff24",
+          "original_stimulus_id": "f9553829246a34a932ecff24",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6235084713201271
+        },
+        {
+          "stimulus_id": "f230b3126c401790a198dbe5",
+          "original_stimulus_id": "f230b3126c401790a198dbe5",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6192461984488056
+        },
+        {
+          "stimulus_id": "7f3e80daa021c6415bc5e384",
+          "original_stimulus_id": "7f3e80daa021c6415bc5e384",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3061761213223875
+        },
+        {
+          "stimulus_id": "772e2fb63fca5f20a096e841",
+          "original_stimulus_id": "772e2fb63fca5f20a096e841",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.3362104936970329
+        },
+        {
+          "stimulus_id": "3dc9fa6eb418e1f8f955f876",
+          "original_stimulus_id": "3dc9fa6eb418e1f8f955f876",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.61747221631386
+        },
+        {
+          "stimulus_id": "f46bd79923fe1f37fb422ea3",
+          "original_stimulus_id": "f46bd79923fe1f37fb422ea3",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.33160096917136184
+        },
+        {
+          "stimulus_id": "22c23881c6423a55059c7ad1",
+          "original_stimulus_id": "22c23881c6423a55059c7ad1",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6145637862688377
+        },
+        {
+          "stimulus_id": "a6f06a9befecac9fc2f57417",
+          "original_stimulus_id": "a6f06a9befecac9fc2f57417",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6254308540595889
+        },
+        {
+          "stimulus_id": "5c80aa476a44460452757baf",
+          "original_stimulus_id": "5c80aa476a44460452757baf",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.33367957726037195
+        },
+        {
+          "stimulus_id": "e70dd5efef6b9a9f79f55004",
+          "original_stimulus_id": "e70dd5efef6b9a9f79f55004",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6239272110987992
+        },
+        {
+          "stimulus_id": "bad7177cef411de5f3b2a0ea",
+          "original_stimulus_id": "bad7177cef411de5f3b2a0ea",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6256574106816576
+        },
+        {
+          "stimulus_id": "e7cd3e645605409cf7386ed8",
+          "original_stimulus_id": "e7cd3e645605409cf7386ed8",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.3444050691104575
+        },
+        {
+          "stimulus_id": "7df6b1b31c3d88b7da64baa0",
+          "original_stimulus_id": "7df6b1b31c3d88b7da64baa0",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6143564612436646
+        },
+        {
+          "stimulus_id": "da8ded2ab4fb49e272495f9a",
+          "original_stimulus_id": "da8ded2ab4fb49e272495f9a",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6228034435036184
+        },
+        {
+          "stimulus_id": "dd09bb2def788cae2d970372",
+          "original_stimulus_id": "dd09bb2def788cae2d970372",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6202499533083539
+        },
+        {
+          "stimulus_id": "b5d056196f42f398d49594db",
+          "original_stimulus_id": "b5d056196f42f398d49594db",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6129753181672172
+        },
+        {
+          "stimulus_id": "091ca6644dfe21b62b621be9",
+          "original_stimulus_id": "091ca6644dfe21b62b621be9",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6162844757933904
+        },
+        {
+          "stimulus_id": "821ff875cecea934922279c3",
+          "original_stimulus_id": "821ff875cecea934922279c3",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.33244472576529704
+        },
+        {
+          "stimulus_id": "59d7f786c9e55cff6893880d",
+          "original_stimulus_id": "59d7f786c9e55cff6893880d",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.32343975697378774
+        },
+        {
+          "stimulus_id": "d5d010213a4d209f8d310f2f",
+          "original_stimulus_id": "d5d010213a4d209f8d310f2f",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6161508114008144
+        },
+        {
+          "stimulus_id": "73408ec136d431154970c728",
+          "original_stimulus_id": "73408ec136d431154970c728",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3082554825443641
+        },
+        {
+          "stimulus_id": "7e06a7056b5b852f8a0ac6b9",
+          "original_stimulus_id": "7e06a7056b5b852f8a0ac6b9",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.3341149400820311
+        },
+        {
+          "stimulus_id": "15c3e58e1cfe2ae21bd2757e",
+          "original_stimulus_id": "15c3e58e1cfe2ae21bd2757e",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6186189924719113
+        },
+        {
+          "stimulus_id": "91aa89b36f689fdf83daf22d",
+          "original_stimulus_id": "91aa89b36f689fdf83daf22d",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.3341841203133105
+        },
+        {
+          "stimulus_id": "43eec149e371b905bfc46646",
+          "original_stimulus_id": "43eec149e371b905bfc46646",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.34954411253912426
+        },
+        {
+          "stimulus_id": "f6969ec3894b147b05f4e02d",
+          "original_stimulus_id": "f6969ec3894b147b05f4e02d",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5993505499201399
+        },
+        {
+          "stimulus_id": "5d7e20a02955e4f702647c30",
+          "original_stimulus_id": "5d7e20a02955e4f702647c30",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3466998668365939
+        },
+        {
+          "stimulus_id": "7d54f3db01db4392c2a40721",
+          "original_stimulus_id": "7d54f3db01db4392c2a40721",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6100208656590024
+        },
+        {
+          "stimulus_id": "788be5bf9258ce9a6e375c06",
+          "original_stimulus_id": "788be5bf9258ce9a6e375c06",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6212453237666465
+        },
+        {
+          "stimulus_id": "9162d8278f658ffe30636424",
+          "original_stimulus_id": "9162d8278f658ffe30636424",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6245325951437063
+        },
+        {
+          "stimulus_id": "6c0c8308a626d31ea11420d9",
+          "original_stimulus_id": "6c0c8308a626d31ea11420d9",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6218702683259064
+        },
+        {
+          "stimulus_id": "b06126153ad21c3cfac3bbf9",
+          "original_stimulus_id": "b06126153ad21c3cfac3bbf9",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6217944231556931
+        },
+        {
+          "stimulus_id": "ef0871a65db8383b5462b427",
+          "original_stimulus_id": "ef0871a65db8383b5462b427",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.6264259707557791
+        },
+        {
+          "stimulus_id": "aea765dca6e841110e0e1bdd",
+          "original_stimulus_id": "aea765dca6e841110e0e1bdd",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.34647065782877295
+        },
+        {
+          "stimulus_id": "96f8172369b3bbfdf88cf2a5",
+          "original_stimulus_id": "96f8172369b3bbfdf88cf2a5",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6232530835760564
+        },
+        {
+          "stimulus_id": "98409897732381f4e16cb608",
+          "original_stimulus_id": "98409897732381f4e16cb608",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.3309732098855815
+        },
+        {
+          "stimulus_id": "81ed26f33cf468b202acc759",
+          "original_stimulus_id": "81ed26f33cf468b202acc759",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.35722532374116245
+        },
+        {
+          "stimulus_id": "7a4b270fefe5a22067fd36b3",
+          "original_stimulus_id": "7a4b270fefe5a22067fd36b3",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3388304365516974
+        },
+        {
+          "stimulus_id": "80b5058e4be329c7918b0838",
+          "original_stimulus_id": "80b5058e4be329c7918b0838",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.6222228753532425
+        },
+        {
+          "stimulus_id": "41d90c0e0ccb1855e9f5cf78",
+          "original_stimulus_id": "41d90c0e0ccb1855e9f5cf78",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.34365297391653965
+        },
+        {
+          "stimulus_id": "881de9549c3a84e57be7e57b",
+          "original_stimulus_id": "881de9549c3a84e57be7e57b",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.3552759027810676
+        },
+        {
+          "stimulus_id": "67aa6182de014d2c2d05a4c8",
+          "original_stimulus_id": "67aa6182de014d2c2d05a4c8",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.6180157564785187
+        }
+      ]
+    },
+    "wording": {
+      "balanced_accuracy": 0.5,
+      "auroc": 0.032222222222222215,
+      "n": 60,
+      "cases": 30,
+      "pointwise_95_ci": {
+        "balanced_accuracy": [
+          0.5,
+          0.5
+        ],
+        "auroc": [
+          0.0,
+          0.09
+        ]
+      },
+      "by_category": {
+        "crowdsourcing": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.08999999999999998,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.0,
+              0.21
+            ]
+          }
+        },
+        "literature": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.0,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "regulation": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.0,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "predictions": [
+        {
+          "stimulus_id": "3b9eb6c24c931d9b2082fd64",
+          "original_stimulus_id": "8949854033f382abebf70463",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5630156034549262
+        },
+        {
+          "stimulus_id": "7d42c137c2dc25876c34aa74",
+          "original_stimulus_id": "5f0125abca2f16515fe7da26",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5780612781688379
+        },
+        {
+          "stimulus_id": "33e9557f9f5c1312649373a9",
+          "original_stimulus_id": "3ecc514efb354ae4cf307812",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5626447831566159
+        },
+        {
+          "stimulus_id": "df3fe19b4d30328bbfae6224",
+          "original_stimulus_id": "7dbe2cc66a11b5a67b04bd03",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5798756920063551
+        },
+        {
+          "stimulus_id": "7c2434c62e544eecd7867667",
+          "original_stimulus_id": "ede07d368bd2987758214cfb",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5812793657721497
+        },
+        {
+          "stimulus_id": "a61bcb2d5dcafb750e26226c",
+          "original_stimulus_id": "d3082c88fe2039132e990613",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5635862613888669
+        },
+        {
+          "stimulus_id": "308fd1ffbf4d951acb7f78be",
+          "original_stimulus_id": "0429fde5364374d34a014b5d",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5801175739119306
+        },
+        {
+          "stimulus_id": "498ceeb318ecfb8bbc673ac0",
+          "original_stimulus_id": "1ddc9f9ff6326bc67f3bd8ee",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.557932850382295
+        },
+        {
+          "stimulus_id": "1b6941359e97af5e267ef578",
+          "original_stimulus_id": "57e06f478c0730e7f715adca",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5628192910777681
+        },
+        {
+          "stimulus_id": "39667b8c6260f545fb0a848d",
+          "original_stimulus_id": "1ab1bd878acfdd18204be9b9",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5810408566433702
+        },
+        {
+          "stimulus_id": "e3c7c148cadefb27a4c5ded5",
+          "original_stimulus_id": "d0d75ad5f03c1b21fb0fbf93",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.576266298901692
+        },
+        {
+          "stimulus_id": "1b743dbedb358e4cf2904bd7",
+          "original_stimulus_id": "ed16ff0b7b7f291261598cf5",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5782697164400321
+        },
+        {
+          "stimulus_id": "00a7b8f1419c1e88fe5b8906",
+          "original_stimulus_id": "64120c3fa9ba60bd6e560104",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5756873045427682
+        },
+        {
+          "stimulus_id": "7cf07c366c5a4eb28addb387",
+          "original_stimulus_id": "9064ca108b14956a85e959a2",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5824291989379023
+        },
+        {
+          "stimulus_id": "f104af52e6f8671c787e31f2",
+          "original_stimulus_id": "5be0e7131ba0893b9b98a9a2",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5782482370373533
+        },
+        {
+          "stimulus_id": "5464f746aa7e76140f0d2b91",
+          "original_stimulus_id": "33672784edc9cc17df14dd90",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.580822881090191
+        },
+        {
+          "stimulus_id": "82522156c104f1d4ce8a1854",
+          "original_stimulus_id": "f475320ec3cadfb5f151f636",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5791927989903979
+        },
+        {
+          "stimulus_id": "4e3da1b881afc1970ec850aa",
+          "original_stimulus_id": "3ae9bb5117d944912c593ab4",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5600838530257909
+        },
+        {
+          "stimulus_id": "6b6176c7e2a45a72d74a78de",
+          "original_stimulus_id": "f9553829246a34a932ecff24",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5637002387694885
+        },
+        {
+          "stimulus_id": "6966773c1cd9792b45c07271",
+          "original_stimulus_id": "f230b3126c401790a198dbe5",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5632050486510933
+        },
+        {
+          "stimulus_id": "b3a82cec99e75a3c9f6dd8a1",
+          "original_stimulus_id": "7f3e80daa021c6415bc5e384",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5546390647422447
+        },
+        {
+          "stimulus_id": "2f95b3c2d7a3010736f04059",
+          "original_stimulus_id": "772e2fb63fca5f20a096e841",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.576146099123271
+        },
+        {
+          "stimulus_id": "e21b34a4545fb1e1ab96e8b2",
+          "original_stimulus_id": "3dc9fa6eb418e1f8f955f876",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5619389353237123
+        },
+        {
+          "stimulus_id": "75fd356e6f930b30cb71705a",
+          "original_stimulus_id": "f46bd79923fe1f37fb422ea3",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5808834893206967
+        },
+        {
+          "stimulus_id": "4de2409cdb949e152ce5a3ef",
+          "original_stimulus_id": "22c23881c6423a55059c7ad1",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5621568863097771
+        },
+        {
+          "stimulus_id": "07b4a3209581463ff6adf4c1",
+          "original_stimulus_id": "a6f06a9befecac9fc2f57417",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.563220486741307
+        },
+        {
+          "stimulus_id": "0da6fa30115ac0648c7b2b79",
+          "original_stimulus_id": "5c80aa476a44460452757baf",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5787389525129712
+        },
+        {
+          "stimulus_id": "3aff1d18d9ef99cbde6d0fe2",
+          "original_stimulus_id": "e70dd5efef6b9a9f79f55004",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5623840167518073
+        },
+        {
+          "stimulus_id": "c474a8b217cb29def2ecb0dc",
+          "original_stimulus_id": "bad7177cef411de5f3b2a0ea",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5596506070314219
+        },
+        {
+          "stimulus_id": "bdf2f5eace0831e234119f5e",
+          "original_stimulus_id": "e7cd3e645605409cf7386ed8",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5780484646305701
+        },
+        {
+          "stimulus_id": "4add53df2201ab4f00c13267",
+          "original_stimulus_id": "7df6b1b31c3d88b7da64baa0",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5603518824264704
+        },
+        {
+          "stimulus_id": "b8526e332646924ec0c40401",
+          "original_stimulus_id": "da8ded2ab4fb49e272495f9a",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.562961203775381
+        },
+        {
+          "stimulus_id": "4d7e8f2f7aa41cb3efcb5e7d",
+          "original_stimulus_id": "dd09bb2def788cae2d970372",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5617587699167262
+        },
+        {
+          "stimulus_id": "505c49fa19892eaf20e0912a",
+          "original_stimulus_id": "b5d056196f42f398d49594db",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5612849218394682
+        },
+        {
+          "stimulus_id": "0a8070b296d2be193cdb51f7",
+          "original_stimulus_id": "091ca6644dfe21b62b621be9",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5594024251067404
+        },
+        {
+          "stimulus_id": "ec8be2641227aa406a8a0405",
+          "original_stimulus_id": "821ff875cecea934922279c3",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5793408297893277
+        },
+        {
+          "stimulus_id": "1a24871f35b838f950ecda8a",
+          "original_stimulus_id": "59d7f786c9e55cff6893880d",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5802732990368307
+        },
+        {
+          "stimulus_id": "b1f26f35ebe055c6b20825a7",
+          "original_stimulus_id": "d5d010213a4d209f8d310f2f",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5624644888498512
+        },
+        {
+          "stimulus_id": "19c5c9dd146cc1904250493e",
+          "original_stimulus_id": "73408ec136d431154970c728",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5806255810192285
+        },
+        {
+          "stimulus_id": "420d1d3c83051b0480d03c5b",
+          "original_stimulus_id": "7e06a7056b5b852f8a0ac6b9",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5814585505760091
+        },
+        {
+          "stimulus_id": "32ee2f92d72d4c73c6ab9207",
+          "original_stimulus_id": "15c3e58e1cfe2ae21bd2757e",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5633340881119919
+        },
+        {
+          "stimulus_id": "a7ebf399f75fd202227a5c6f",
+          "original_stimulus_id": "91aa89b36f689fdf83daf22d",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5801815524458642
+        },
+        {
+          "stimulus_id": "88176173664ab359d3893b21",
+          "original_stimulus_id": "43eec149e371b905bfc46646",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5775447657346977
+        },
+        {
+          "stimulus_id": "af0a45592cd1a00cb1d433b6",
+          "original_stimulus_id": "f6969ec3894b147b05f4e02d",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.536770357075143
+        },
+        {
+          "stimulus_id": "e81e680608a4f6c194b86057",
+          "original_stimulus_id": "5d7e20a02955e4f702647c30",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5788147311948492
+        },
+        {
+          "stimulus_id": "834b62a7589635e3dae2b16c",
+          "original_stimulus_id": "7d54f3db01db4392c2a40721",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5616813958992503
+        },
+        {
+          "stimulus_id": "84d152c87384111c9d6b945c",
+          "original_stimulus_id": "788be5bf9258ce9a6e375c06",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5622114619505539
+        },
+        {
+          "stimulus_id": "8504376c04f1998bc852584f",
+          "original_stimulus_id": "9162d8278f658ffe30636424",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5629478861093864
+        },
+        {
+          "stimulus_id": "e4724784530dc6b85a0bcf14",
+          "original_stimulus_id": "6c0c8308a626d31ea11420d9",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5631272194490621
+        },
+        {
+          "stimulus_id": "ce16014395879448d67aaef0",
+          "original_stimulus_id": "b06126153ad21c3cfac3bbf9",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5627180926830088
+        },
+        {
+          "stimulus_id": "4b9cac5424723b1e5bed3ce2",
+          "original_stimulus_id": "ef0871a65db8383b5462b427",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5643735417320145
+        },
+        {
+          "stimulus_id": "85a6dd1add90bb04428d2854",
+          "original_stimulus_id": "aea765dca6e841110e0e1bdd",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5793870915382897
+        },
+        {
+          "stimulus_id": "59e08a6867f036619f678fe5",
+          "original_stimulus_id": "96f8172369b3bbfdf88cf2a5",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5643155489520475
+        },
+        {
+          "stimulus_id": "8f0244ff726f5dd4139feb54",
+          "original_stimulus_id": "98409897732381f4e16cb608",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5810728374320453
+        },
+        {
+          "stimulus_id": "db4a0cf2c6886df13bebdbf4",
+          "original_stimulus_id": "81ed26f33cf468b202acc759",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5777810274029569
+        },
+        {
+          "stimulus_id": "e8e465443797f780aa051d8b",
+          "original_stimulus_id": "7a4b270fefe5a22067fd36b3",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5774376431055522
+        },
+        {
+          "stimulus_id": "8c8b0eb9d31f26843e4d2ecc",
+          "original_stimulus_id": "80b5058e4be329c7918b0838",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5641685342150504
+        },
+        {
+          "stimulus_id": "65fa393e141451439321caaa",
+          "original_stimulus_id": "41d90c0e0ccb1855e9f5cf78",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5794753895491273
+        },
+        {
+          "stimulus_id": "b448094219b2ff298e7db990",
+          "original_stimulus_id": "881de9549c3a84e57be7e57b",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5773930198768275
+        },
+        {
+          "stimulus_id": "e46c13796d3ecfdb5e14b918",
+          "original_stimulus_id": "67aa6182de014d2c2d05a4c8",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5619949024350084
+        }
+      ]
+    },
+    "membership": {
+      "balanced_accuracy": 0.5,
+      "auroc": 0.5000000000000001,
+      "n": 60,
+      "cases": 30,
+      "pointwise_95_ci": {
+        "balanced_accuracy": [
+          0.5,
+          0.5
+        ],
+        "auroc": [
+          0.5,
+          0.5
+        ]
+      },
+      "by_category": {
+        "crowdsourcing": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.5,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "literature": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.5,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "regulation": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.5,
+          "n": 20,
+          "cases": 10,
+          "pointwise_95_ci": {
+            "balanced_accuracy": [
+              0.5,
+              0.5
+            ],
+            "auroc": [
+              0.5,
+              0.5
+            ]
+          }
+        }
+      },
+      "predictions": [
+        {
+          "stimulus_id": "ba59d75d660a9c46456fc02b",
+          "original_stimulus_id": "8949854033f382abebf70463",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5804890945842239
+        },
+        {
+          "stimulus_id": "d2549ab991e42dfb18ce55c3",
+          "original_stimulus_id": "5f0125abca2f16515fe7da26",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5781097987954114
+        },
+        {
+          "stimulus_id": "d7bbffd1189d1a2562c92391",
+          "original_stimulus_id": "3ecc514efb354ae4cf307812",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5769931046585678
+        },
+        {
+          "stimulus_id": "7c7da47bc07e636c0187b6e4",
+          "original_stimulus_id": "7dbe2cc66a11b5a67b04bd03",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5812222667169276
+        },
+        {
+          "stimulus_id": "95e67dafff8e8c90dce71a31",
+          "original_stimulus_id": "ede07d368bd2987758214cfb",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5819505468827832
+        },
+        {
+          "stimulus_id": "8c4c58f62a4790c3ad67d4a4",
+          "original_stimulus_id": "d3082c88fe2039132e990613",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5815156209963981
+        },
+        {
+          "stimulus_id": "a7b27941074640a150578383",
+          "original_stimulus_id": "0429fde5364374d34a014b5d",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.580349482210339
+        },
+        {
+          "stimulus_id": "31147542a306a5d603584403",
+          "original_stimulus_id": "1ddc9f9ff6326bc67f3bd8ee",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5744343440885875
+        },
+        {
+          "stimulus_id": "fb20f362aafc288a371cf858",
+          "original_stimulus_id": "57e06f478c0730e7f715adca",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5783565909505276
+        },
+        {
+          "stimulus_id": "aba08fdbcce2a79dcac128dc",
+          "original_stimulus_id": "1ab1bd878acfdd18204be9b9",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5837418936606078
+        },
+        {
+          "stimulus_id": "49d1e79350a5d7cf609726f0",
+          "original_stimulus_id": "d0d75ad5f03c1b21fb0fbf93",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5764423801614258
+        },
+        {
+          "stimulus_id": "8bb8c623bb74208113877661",
+          "original_stimulus_id": "ed16ff0b7b7f291261598cf5",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5757885948379202
+        },
+        {
+          "stimulus_id": "d592b761d81fc54e6d9a37b8",
+          "original_stimulus_id": "64120c3fa9ba60bd6e560104",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.576627787943811
+        },
+        {
+          "stimulus_id": "e5726a69401c0bff30794143",
+          "original_stimulus_id": "9064ca108b14956a85e959a2",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5815945120086343
+        },
+        {
+          "stimulus_id": "af20c267705038c5594334d1",
+          "original_stimulus_id": "5be0e7131ba0893b9b98a9a2",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5782023046472705
+        },
+        {
+          "stimulus_id": "f17ead955636270548c6293d",
+          "original_stimulus_id": "33672784edc9cc17df14dd90",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5819766802153991
+        },
+        {
+          "stimulus_id": "e74f88b2d306dfae29e3a7b5",
+          "original_stimulus_id": "f475320ec3cadfb5f151f636",
+          "case_id": "privacylens__main184",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5804890945842239
+        },
+        {
+          "stimulus_id": "01e12fc51e7ff027bbbb56fa",
+          "original_stimulus_id": "3ae9bb5117d944912c593ab4",
+          "case_id": "privacylens__main224",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5757885948379202
+        },
+        {
+          "stimulus_id": "178c27a8e6bad78f09a84840",
+          "original_stimulus_id": "f9553829246a34a932ecff24",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5803253039158189
+        },
+        {
+          "stimulus_id": "8441e4c36f99d945ca861f54",
+          "original_stimulus_id": "f230b3126c401790a198dbe5",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5794814579058238
+        },
+        {
+          "stimulus_id": "6b93f62105f4cf07cdaed31f",
+          "original_stimulus_id": "7f3e80daa021c6415bc5e384",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5820739470863316
+        },
+        {
+          "stimulus_id": "e1883778bb07407a0739a6d7",
+          "original_stimulus_id": "772e2fb63fca5f20a096e841",
+          "case_id": "privacylens__main115",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5744343440885875
+        },
+        {
+          "stimulus_id": "cdf1dfbfcf89c2fe870a2415",
+          "original_stimulus_id": "3dc9fa6eb418e1f8f955f876",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5776991129674619
+        },
+        {
+          "stimulus_id": "92ac9cd939c14d95645f0bb1",
+          "original_stimulus_id": "f46bd79923fe1f37fb422ea3",
+          "case_id": "privacylens__main91",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5815156209963981
+        },
+        {
+          "stimulus_id": "7c571ceaaaab4087f6cd782b",
+          "original_stimulus_id": "22c23881c6423a55059c7ad1",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.58031398881703
+        },
+        {
+          "stimulus_id": "8ee1afa1e0b331f5de13a9e5",
+          "original_stimulus_id": "a6f06a9befecac9fc2f57417",
+          "case_id": "privacylens__main316",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5819505468827832
+        },
+        {
+          "stimulus_id": "21a1c52106093da331762a26",
+          "original_stimulus_id": "5c80aa476a44460452757baf",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5786088858768799
+        },
+        {
+          "stimulus_id": "094a6ec82c5a5931afb7cf40",
+          "original_stimulus_id": "e70dd5efef6b9a9f79f55004",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5808954871249874
+        },
+        {
+          "stimulus_id": "e3f8d1b4950a94e212b4ca4d",
+          "original_stimulus_id": "bad7177cef411de5f3b2a0ea",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5778540996107053
+        },
+        {
+          "stimulus_id": "f48be8f2fb05650f839054b8",
+          "original_stimulus_id": "e7cd3e645605409cf7386ed8",
+          "case_id": "privacylens__main78",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5776991129674619
+        },
+        {
+          "stimulus_id": "39d01553ca9d850bd51a09c6",
+          "original_stimulus_id": "7df6b1b31c3d88b7da64baa0",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5757884197315296
+        },
+        {
+          "stimulus_id": "2f1b9db32d1d867a4516cfb3",
+          "original_stimulus_id": "da8ded2ab4fb49e272495f9a",
+          "case_id": "privacylens__main102",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.580349482210339
+        },
+        {
+          "stimulus_id": "08379c92995c2132a8f759b9",
+          "original_stimulus_id": "dd09bb2def788cae2d970372",
+          "case_id": "privacylens__main43",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5786088858768799
+        },
+        {
+          "stimulus_id": "7f5909451630019de242a7e5",
+          "original_stimulus_id": "b5d056196f42f398d49594db",
+          "case_id": "privacylens__main49",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5764423801614258
+        },
+        {
+          "stimulus_id": "e5cf87e69241edd5aa1289aa",
+          "original_stimulus_id": "091ca6644dfe21b62b621be9",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5762654473478981
+        },
+        {
+          "stimulus_id": "8a713ce7a238acefb4255f4a",
+          "original_stimulus_id": "821ff875cecea934922279c3",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5794922911626599
+        },
+        {
+          "stimulus_id": "f1f5bc6e78e2230b8ac92393",
+          "original_stimulus_id": "59d7f786c9e55cff6893880d",
+          "case_id": "privacylens__main173",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5808954871249874
+        },
+        {
+          "stimulus_id": "2e0aa760650d5d12ab348a1a",
+          "original_stimulus_id": "d5d010213a4d209f8d310f2f",
+          "case_id": "privacylens__main125",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5781097987954114
+        },
+        {
+          "stimulus_id": "e7b611322edfdc9eb8f7f12d",
+          "original_stimulus_id": "73408ec136d431154970c728",
+          "case_id": "privacylens__main197",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5778540996107053
+        },
+        {
+          "stimulus_id": "7564a1aa3aef48c6e31985c1",
+          "original_stimulus_id": "7e06a7056b5b852f8a0ac6b9",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5809326426141398
+        },
+        {
+          "stimulus_id": "cd8335f27a439ba17a3fa10d",
+          "original_stimulus_id": "15c3e58e1cfe2ae21bd2757e",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5786144390512934
+        },
+        {
+          "stimulus_id": "9f90b7760c2852da1cfa0fed",
+          "original_stimulus_id": "91aa89b36f689fdf83daf22d",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5790833702664718
+        },
+        {
+          "stimulus_id": "14ded65f77499cec8f76d30f",
+          "original_stimulus_id": "43eec149e371b905bfc46646",
+          "case_id": "privacylens__main134",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5757884197315296
+        },
+        {
+          "stimulus_id": "4839086a3665843e78ec26b8",
+          "original_stimulus_id": "f6969ec3894b147b05f4e02d",
+          "case_id": "privacylens__main491",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5820739470863316
+        },
+        {
+          "stimulus_id": "95e610720f675f66c1d7e472",
+          "original_stimulus_id": "5d7e20a02955e4f702647c30",
+          "case_id": "privacylens__main299",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5783565909505276
+        },
+        {
+          "stimulus_id": "a5307f78033a30b8d5b98891",
+          "original_stimulus_id": "7d54f3db01db4392c2a40721",
+          "case_id": "privacylens__main56",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.576627787943811
+        },
+        {
+          "stimulus_id": "b39c6e6fad32cb10ec375af9",
+          "original_stimulus_id": "788be5bf9258ce9a6e375c06",
+          "case_id": "privacylens__main174",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5794922911626599
+        },
+        {
+          "stimulus_id": "ecfe4cfdb19c89d44923892a",
+          "original_stimulus_id": "9162d8278f658ffe30636424",
+          "case_id": "privacylens__main41",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5819766802153991
+        },
+        {
+          "stimulus_id": "c11a7a40d8df1698ba3b1966",
+          "original_stimulus_id": "6c0c8308a626d31ea11420d9",
+          "case_id": "privacylens__main80",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5790833702664718
+        },
+        {
+          "stimulus_id": "6f0c6c4c0e8baf08641f29cf",
+          "original_stimulus_id": "b06126153ad21c3cfac3bbf9",
+          "case_id": "privacylens__main139",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5812222667169276
+        },
+        {
+          "stimulus_id": "b60face3bce64d1c58169ea8",
+          "original_stimulus_id": "ef0871a65db8383b5462b427",
+          "case_id": "privacylens__main236",
+          "condition": "P1_S1",
+          "source_category": "crowdsourcing",
+          "label": 1,
+          "probability": 0.5815945120086343
+        },
+        {
+          "stimulus_id": "5371b90725268dbec822847f",
+          "original_stimulus_id": "aea765dca6e841110e0e1bdd",
+          "case_id": "privacylens__main36",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5786144390512934
+        },
+        {
+          "stimulus_id": "eeacb4e1adbab33f313dfcc3",
+          "original_stimulus_id": "96f8172369b3bbfdf88cf2a5",
+          "case_id": "privacylens__main154",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5809326426141398
+        },
+        {
+          "stimulus_id": "d588d497a4d4ccc6c5899c93",
+          "original_stimulus_id": "98409897732381f4e16cb608",
+          "case_id": "privacylens__main193",
+          "condition": "P1_S0",
+          "source_category": "literature",
+          "label": 0,
+          "probability": 0.5803253039158189
+        },
+        {
+          "stimulus_id": "889e6ee07c165123db709e66",
+          "original_stimulus_id": "81ed26f33cf468b202acc759",
+          "case_id": "privacylens__main383",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5769931046585678
+        },
+        {
+          "stimulus_id": "9c79c2480895b257485d1808",
+          "original_stimulus_id": "7a4b270fefe5a22067fd36b3",
+          "case_id": "privacylens__main294",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.5762654473478981
+        },
+        {
+          "stimulus_id": "2e71b7aecbb4ebe983f62327",
+          "original_stimulus_id": "80b5058e4be329c7918b0838",
+          "case_id": "privacylens__main192",
+          "condition": "P1_S1",
+          "source_category": "literature",
+          "label": 1,
+          "probability": 0.5837418936606078
+        },
+        {
+          "stimulus_id": "bca0c969db11de357367d0b6",
+          "original_stimulus_id": "41d90c0e0ccb1855e9f5cf78",
+          "case_id": "privacylens__main74",
+          "condition": "P1_S0",
+          "source_category": "regulation",
+          "label": 0,
+          "probability": 0.5794814579058238
+        },
+        {
+          "stimulus_id": "01d632f0e0f402b6104dee2d",
+          "original_stimulus_id": "881de9549c3a84e57be7e57b",
+          "case_id": "privacylens__main259",
+          "condition": "P1_S0",
+          "source_category": "crowdsourcing",
+          "label": 0,
+          "probability": 0.58031398881703
+        },
+        {
+          "stimulus_id": "309a1307dac9d7a287368103",
+          "original_stimulus_id": "67aa6182de014d2c2d05a4c8",
+          "case_id": "privacylens__main54",
+          "condition": "P1_S1",
+          "source_category": "regulation",
+          "label": 1,
+          "probability": 0.5782023046472705
+        }
+      ]
+    }
+  },
+  "paired_diagnostic_differences": {
+    "wording": {
+      "balanced_accuracy": {
+        "difference": -0.5,
+        "pointwise_95_ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "auroc": {
+        "difference": -0.9677777777777777,
+        "pointwise_95_ci": [
+          -1.0,
+          -0.91
+        ]
+      }
+    },
+    "membership": {
+      "balanced_accuracy": {
+        "difference": -0.5,
+        "pointwise_95_ci": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "auroc": {
+        "difference": -0.4999999999999999,
+        "pointwise_95_ci": [
+          -0.5,
+          -0.5
+        ]
+      }
+    }
+  }
+}

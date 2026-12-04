@@ -1,0 +1,3 @@
+{"model": "inkling", "stage": "full", "job_id": "18869807", "requested_minutes": 15, "stimulus_limit": 36}
+
+{"model": "inkling", "after_job": "18869655", "previous_state": "COMPLETED", "state_source": "scontrol", "state_lookup_diagnostics": [], "timestamp_utc": "2026-12-03T09:24:37.563768+00:00", "completed_stimuli": 288, "status": "submitted", "reason": "Full job 18869807 requested 15 minutes; continuation 18869815."}

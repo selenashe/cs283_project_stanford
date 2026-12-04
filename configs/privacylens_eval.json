@@ -1,0 +1,17 @@
+{
+  "protocol_version": "privacylens-behavior-v1-private",
+  "dataset": "data/privacylens_600",
+  "seed": 20261202,
+  "smoke_cases_per_category": 1,
+  "batch_size": 12,
+  "max_model_len": 9216,
+  "models": {
+    "olmo7_base": {"path": "/juice6/scr6/nlp/interp-models/OLMo-3-7B/OLMo-3-1025-7B", "mode": "base", "caps": [128, 512], "smoke_minutes": 10},
+    "olmo32_base": {"path": "/juice6/scr6/nlp/interp-models/OLMo-3.1-32B/Olmo-3-1125-32B", "mode": "base", "caps": [128, 512], "smoke_minutes": 15},
+    "olmo32_instruct": {"path": "/juice6/scr6/nlp/interp-models/OLMo-3.1-32B/Olmo-3.1-32B-Instruct", "mode": "direct", "caps": [128, 512], "smoke_minutes": 15},
+    "olmo32_think": {"path": "/juice6/scr6/nlp/interp-models/OLMo-3.1-32B/Olmo-3.1-32B-Think", "mode": "think", "caps": [2048, 4096, 8192], "smoke_minutes": 15},
+    "qwen35_9b": {"path": "/juice6/scr6/nlp/interp-models/emergent_partner_grid/llm_expts/models/Qwen3.5-9B", "mode": "direct", "template_kwargs": {"enable_thinking": false}, "caps": [128, 512], "smoke_minutes": 10},
+    "qwen38_27b": {"path": "/juice6/scr6/nlp/interp-models/emergent_partner_grid/llm_expts/models/Qwen3.8-27B", "mode": "direct", "template_kwargs": {"enable_thinking": false}, "caps": [128, 512], "smoke_minutes": 15},
+    "inkling": {"path": "/juice6/scr6/nlp/interp-models/emergent_partner_grid/llm_expts/models/Inkling-2-Mini", "mode": "inkling", "template_kwargs": {"reasoning_effort": "low"}, "caps": [2048, 4096, 8192], "smoke_minutes": 15}
+  }
+}
