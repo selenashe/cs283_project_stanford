@@ -9,6 +9,8 @@ import shutil
 import subprocess
 from xml.sax.saxutils import escape
 
+from build_prompt_appendix import build_prompt_appendix, verify_rendered_prompts
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'reports/paper'
 BUILD = ROOT / 'build/paper'
@@ -17,6 +19,7 @@ OUTPUT = ROOT / 'reports/CS283_empirical_first_draft.pdf'
 
 def build_report():
     """Compile XeLaTeX/Biber into an ignored build directory and check the final PDF."""
+    prompt_appendix = build_prompt_appendix()
     for command in ('texcount', 'latexmk', 'xelatex', 'biber', 'pdfinfo', 'pdftotext'):
         if shutil.which(command) is None:
             raise RuntimeError(f'Missing {command}; install the TeX/PDF tools listed in README.md')
@@ -48,12 +51,14 @@ def build_report():
     text = subprocess.check_output(['pdftotext', '-layout', str(pdf), '-'], text=True)
     if f'Main prose word count: {count}' not in text.split('\f')[0]:
         raise RuntimeError('Rendered cover does not match the recalculated word count')
+    prompt_appendix['all_prompt_text_verified_in_pdf'] = verify_rendered_prompts(text)
     info = subprocess.check_output(['pdfinfo', str(pdf)], text=True)
     pages = int(re.search(r'Pages:\s+(\d+)', info).group(1))
     aux = (BUILD / 'main.aux').read_text()
     main_pages = int(re.search(r'\\newlabel\{main:lastpage\}\{\{[^}]+\}\{(\d+)\}', aux).group(1))
     shutil.copy2(pdf, OUTPUT)
     record = dict(main_prose_words=count, main_pages=main_pages, pdf_pages=pages,
+                  user_prompt_appendix=prompt_appendix,
                   count_convention='Abstract and Sections 1–7 prose; excludes headings, captions, tables, references, and appendices.',
                   pdf=str(OUTPUT.relative_to(ROOT)))
     (ROOT / 'reports/build_summary.json').write_text(json.dumps(record, indent=2) + '\n')

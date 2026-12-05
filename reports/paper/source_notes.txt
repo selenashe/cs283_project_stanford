@@ -77,8 +77,12 @@ Checked paper.tex against references.bib after initial drafting. All citation ke
 
 END-TO-END AUDIT — 2026-12-04
 
-The paper now has Appendices A and B only. Appendix C and its source file were
-removed at the author's request. Methods now describes the 100,000-resample
+The earlier analysis appendix was removed at the author's request. The final
+paper has Appendices A and B plus a new Appendix C containing all 71 human
+prompts from the five project chats, in timestamp order through the final
+appendix request. The frozen user-only transcript and its rendering checks are
+documented in README.md. Historical prompt wording is preserved even when it
+refers to a superseded method or draft. Methods describes the 100,000-resample
 paired probability analysis and its three Bonferroni-adjusted comparisons.
 Repeated membership-diagnostic wording and unreported log-odds, decision-probe,
 and extraction-position detail were removed. The reported randomized-label

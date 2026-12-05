@@ -17,7 +17,7 @@ Current paper: [PDF](reports/CS283_empirical_first_draft.pdf). The historical fi
 | `runs/privacylens_v1/{model}/` | Original generations, token probabilities, smoke checks, and recorded runtime provenance |
 | `runs/probes_v1/{model}/` | Portable reported predictions, recomputed accuracy tables, and extraction/fitting provenance |
 | `research/` | Recomputed probability comparisons and text-baseline results |
-| `reports/paper/` | LaTeX manuscript, references, Appendix A/B sources, and the four figure panels used by the report |
+| `reports/paper/` | LaTeX manuscript, references, Appendices A–C, frozen user-prompt transcript, and the four figure panels used by the report |
 | `reports/` | Current PDF and machine-readable build/result checks |
 | `tests/` | Dataset, split, scoring, numerical-probe, and portable-run tests |
 | `build/` | Ignored local compilation files and reproduction logs |
@@ -166,11 +166,14 @@ Saved-score calculations are deterministic under the pinned CPU dependencies. GP
 | 75% constant-public and permission-only baselines | `verify_report.py` and factorial labels | Deterministic policy rules, not learned probes |
 | Discussion, limitations, conclusion, Appendix A | Authored prose in `paper.tex` and `decision_memo.tex` | Interpretations bounded by the reported results and cited sources |
 | Appendix B | `verify_report.py:check_appendix` | 12 original prompts and 24 exact saved outputs; `appendix_example_data.json` and literal LaTeX strings |
+| Appendix C: all 71 user prompts from five project chats | `build_prompt_appendix.py`, called by `build_report.py` | Frozen `reports/paper/user_prompts.json`; message timestamps, source digests, exact user wording, four clarification answers, and one pasted-text attachment. Rebuilding does not require access to the original chats |
 | Literature and incident descriptions | `references.bib`, `source_notes.txt` | Clearly identified primary non-code sources |
 | Word count, cross-references, and PDF | `build_report.py`, `verify_report.py` | `build_summary.json`, `reproduction_checks.json`, current PDF |
 
 ## Maintenance and archive
 
 Keep original generations, frozen inputs, and saved probe predictions immutable. Add new runs under a new directory. Use accuracy for the reported probe tasks; the balanced-accuracy field name is retained for file compatibility and equals ordinary accuracy on these balanced test sets. After changing code or prose, run the tests and the reproduction command above.
+
+Appendix C preserves the historical user prompts through the final appendix request on December 4, 2026, at 5:55:57 p.m. PST. The PDF separates prompts with horizontal lines and omits prompt numbers, timestamps, and per-prompt headings; the source JSON retains the chronology and provenance. Historical requests can mention superseded methods or files; they do not describe the current experimental pipeline. The transcript excludes assistant replies, application metadata, and three automatic scheduled monitoring invocations. PDF and image attachments are identified by filename; their contents are not duplicated. The user-submitted pasted-text plan is included with its original prompt. Main prose word counts exclude this appendix, as they do Appendices A and B.
 
 Overleaf bundles, duplicate input snapshots, drafting previews, the separate earlier AI-prompt document, superseded figures/analyses, unused model runs, and completed cluster orchestration were moved to `archive/2026-12-04-final-report/`. Its manifest records original paths, reasons, sizes, and SHA-256 hashes. Older archived work is also retained. `/archive/` is ignored by Git; archived files are not needed by any documented command. Do not add the archive, virtual environments, model weights, activation caches, or build intermediates to the submission. All changes remain local until the author commits and pushes them.
