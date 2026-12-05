@@ -1,7 +1,0 @@
-Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
-Loading safetensors checkpoint shards: 100% Completed | 1/1 [03:21<00:00, 201.91s/it]
-Loading safetensors checkpoint shards: 100% Completed | 1/1 [03:21<00:00, 201.91s/it]
-
-2026-12-03 20:16:19,529 - INFO - autotuner.py:1148 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
-2026-12-03 20:16:20,217 - INFO - autotune_cache.py:585 - flashinfer.jit: [Autotuner]: Managed autotune cache attached for this process: ManagedAutotuneCache(env_dir='/afs/cs.stanford.edu/u/jshe/.cache/flashinfer/autotune/v2/62f6fb1b7a2addf1', hits=0, misses=0)
-2026-12-03 20:16:20,593 - INFO - autotuner.py:1173 - flashinfer.jit: [Autotuner]: Autotuning process ends

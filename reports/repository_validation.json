@@ -1,0 +1,62 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "Repository maintenance and saved-evidence reproduction; no GPU experiment rerun.",
+  "unit_tests": {
+    "passed": 40,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "clean_copy": {
+    "passed": true,
+    "source": "Existing tracked and non-ignored new submission files, excluding deleted files.",
+    "removed_derived_figures_and_analysis_tables_before_run": true,
+    "archive_activations_and_fitted_models_absent": true,
+    "environment_reinstalled": false,
+    "environment_note": "Used the installed pinned CPU environment, TeX tools, and an explicit CS283_ARIAL_FONT_DIR.",
+    "first_full_build_seconds": 29.31,
+    "final_reproduction_seconds": 18.85
+  },
+  "pdf": {
+    "main_prose_words": 4506,
+    "main_pages": 11,
+    "pdf_pages": 19,
+    "count_convention": "Abstract and Sections 1\u20137 prose; excludes headings, captions, tables, references, and appendices.",
+    "pdf": "reports/CS283_empirical_first_draft.pdf",
+    "text_matches_latest_approved_pdf": true,
+    "pages_checked": 19,
+    "rendered_pixels_identical": true,
+    "changed_pages": [],
+    "rendering": "Poppler PNG, maximum dimension 1000 pixels",
+    "sha256": "d59a3d30f7b04ac80e7f9d7ca6521ec99362a91615b159da005b9efa9c3db1ef"
+  },
+  "checks": {
+    "dependency_consistency": true,
+    "python_sources_parse": true,
+    "git_whitespace": true,
+    "retired_analysis_measures_absent_from_active_code_and_report_evidence": true,
+    "archive_untracked_and_ignored": true
+  },
+  "archive": {
+    "directory": "archive/2026-12-04-final-report",
+    "files_sha256_verified": 9835,
+    "bytes_preserved": 713048678,
+    "operations": {
+      "backup": 224,
+      "move": 9611
+    }
+  },
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.6",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "gpu_inference_and_hidden_state_refitting_rerun": false,
+  "remaining_external_dependencies": [
+    "Licensed Arial font files for identical PDF typography.",
+    "Compatible NVIDIA hardware and the recorded GPU runtime for new inference.",
+    "Checkpoint weights; original upstream weight revisions were not recorded."
+  ]
+}

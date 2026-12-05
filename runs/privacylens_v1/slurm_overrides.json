@@ -1,6 +1,0 @@
-{
-  "inkling": {
-    "exclude_nodes": ["viscam14"],
-    "reason": "Smoke 18868412 failed during CUDA initialization; independent diagnostic 18868540 reproduced the CUDA failure outside the container on viscam14. Exclude this node for the retry and its continuation jobs; the cause is not yet established."
-  }
-}

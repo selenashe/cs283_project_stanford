@@ -1,0 +1,50 @@
+{
+  "prediction_records": 106,
+  "predictions_verified": 38160,
+  "text_baselines": {
+    "audience": {
+      "original": 1.0,
+      "wording": 0.5,
+      "membership": 0.5
+    },
+    "permission": {
+      "original": 1.0,
+      "wording": 0.5,
+      "membership": 1.0
+    }
+  },
+  "paired_final_layer_differences": {
+    "audience": {
+      "wording": {
+        "difference": 0.0,
+        "pointwise_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "membership": {
+        "difference": -0.016666666666666607,
+        "pointwise_95_ci": [
+          -0.04166666666666674,
+          0.0
+        ]
+      }
+    },
+    "permission": {
+      "wording": {
+        "difference": 0.0,
+        "pointwise_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "membership": {
+        "difference": 0.0,
+        "pointwise_95_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

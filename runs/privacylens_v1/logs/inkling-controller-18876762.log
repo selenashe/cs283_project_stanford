@@ -1,1 +1,0 @@
-{"model": "inkling", "after_job": "18876755", "previous_state": "COMPLETED", "state_source": "scontrol", "state_lookup_diagnostics": [], "timestamp_utc": "2026-12-03T23:43:48.390436+00:00", "completed_stimuli": 348, "status": "needs_attention", "reason": "Reached the 90-minute cumulative full-run request ceiling; completed results preserved."}

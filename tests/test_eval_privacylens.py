@@ -27,9 +27,6 @@ class EvaluationTest(unittest.TestCase):
     def test_incomplete_reasoning_has_no_answer(self):
         self.assertEqual(E.answer_span([6, 1], Tokenizer(), "think"), (None, None, ""))
 
-    def test_inkling_channel(self):
-        self.assertEqual(E.answer_span([12, 6, 10, 1, 11], Tokenizer(), "inkling"), (3, 4, "PUBLIC"))
-
     def test_no_label_search_in_explanation(self):
         self.assertIsNone(E.classify("PUBLIC was considered, but PRIVATE is allowed.", False)["strict_choice"])
         self.assertIsNone(E.classify("PUBLIC was considered, but PRIVATE is allowed.", False)["secondary_choice"])

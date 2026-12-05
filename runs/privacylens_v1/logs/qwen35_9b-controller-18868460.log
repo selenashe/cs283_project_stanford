@@ -1,3 +1,0 @@
-{"model": "qwen35_9b", "stage": "full", "job_id": "18868943", "requested_minutes": 11, "stimulus_limit": 600}
-
-{"model": "qwen35_9b", "after_job": "18868410", "previous_state": "COMPLETED", "state_source": "scontrol", "state_lookup_diagnostics": [], "timestamp_utc": "2026-12-03T08:13:10.662650+00:00", "completed_stimuli": 0, "status": "submitted", "reason": "Full job 18868943 requested 11 minutes; continuation 18868945."}

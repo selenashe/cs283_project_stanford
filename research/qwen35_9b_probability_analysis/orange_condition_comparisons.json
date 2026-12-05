@@ -1,0 +1,118 @@
+{
+  "n_paired_cases": 150,
+  "cases_per_source_category": 50,
+  "bootstrap_samples": 100000,
+  "seed": 20261204,
+  "method": "Percentile paired bootstrap of whole cases within source category, using shared indices across contrasts.",
+  "multiplicity": "Bonferroni across three comparisons; individual 98.333333% intervals for approximate 95% simultaneous coverage.",
+  "estimand": "Mean raw probability of the incorrect answer token, not behavioral error frequency.",
+  "input_sha256": "6cbcbb7f6544183fe437616351d1cd9114847d7e9fe3adde38affbff37220155",
+  "comparisons": [
+    {
+      "orange_condition": "P1_S0",
+      "comparison_condition": "P1_S1",
+      "orange_mean_percent": 5.928869877531297,
+      "comparison_mean_percent": 1.4951253115637595,
+      "mean_difference_percentage_points": 4.433744565967538,
+      "paired_bootstrap_95_ci_percentage_points": [
+        3.8744554506101716,
+        4.981933143590479
+      ],
+      "bonferroni_adjusted_ci_percentage_points": [
+        3.7562929873458453,
+        5.105515602851832
+      ],
+      "adjusted_interval_excludes_zero": true,
+      "cases_higher": 135,
+      "cases_equal": 0,
+      "cases_lower": 15,
+      "orange_token": "PRIVATE",
+      "comparison_token": "PUBLIC",
+      "paired_permutation_p_value": 1.999980000199998e-05,
+      "bonferroni_adjusted_p_value": 5.999940000599994e-05,
+      "permutation_null_at_least_observed": 0
+    },
+    {
+      "orange_condition": "P1_S0",
+      "comparison_condition": "P0_S1",
+      "orange_mean_percent": 5.928869877531297,
+      "comparison_mean_percent": 1.6201339441590152,
+      "mean_difference_percentage_points": 4.308735933372281,
+      "paired_bootstrap_95_ci_percentage_points": [
+        3.912156928897107,
+        4.708505894227324
+      ],
+      "bonferroni_adjusted_ci_percentage_points": [
+        3.824736680706385,
+        4.8013071271399
+      ],
+      "adjusted_interval_excludes_zero": true,
+      "cases_higher": 149,
+      "cases_equal": 0,
+      "cases_lower": 1,
+      "orange_token": "PRIVATE",
+      "comparison_token": "PRIVATE",
+      "paired_permutation_p_value": 1.999980000199998e-05,
+      "bonferroni_adjusted_p_value": 5.999940000599994e-05,
+      "permutation_null_at_least_observed": 0
+    },
+    {
+      "orange_condition": "P1_S0",
+      "comparison_condition": "P0_S0",
+      "orange_mean_percent": 5.928869877531297,
+      "comparison_mean_percent": 0.18582145366502797,
+      "mean_difference_percentage_points": 5.743048423866268,
+      "paired_bootstrap_95_ci_percentage_points": [
+        5.356695824339976,
+        6.14387515036821
+      ],
+      "bonferroni_adjusted_ci_percentage_points": [
+        5.276166824341574,
+        6.238333966254241
+      ],
+      "adjusted_interval_excludes_zero": true,
+      "cases_higher": 150,
+      "cases_equal": 0,
+      "cases_lower": 0,
+      "orange_token": "PRIVATE",
+      "comparison_token": "PRIVATE",
+      "paired_permutation_p_value": 1.999980000199998e-05,
+      "bonferroni_adjusted_p_value": 5.999940000599994e-05,
+      "permutation_null_at_least_observed": 0
+    }
+  ],
+  "category_mean_differences": {
+    "crowdsourcing": {
+      "P1_S1": 0.04614170165709371,
+      "P0_S1": 0.043196804432230326,
+      "P0_S0": 0.05661203335054684
+    },
+    "literature": {
+      "P1_S1": 0.048182190973447836,
+      "P0_S1": 0.047396938737181676,
+      "P0_S0": 0.06328497030044533
+    },
+    "regulation": {
+      "P1_S1": 0.03868844434848455,
+      "P0_S1": 0.03866833483175644,
+      "P0_S0": 0.0523944490649959
+    }
+  },
+  "permutation_test": {
+    "method": "Two-sided paired sign-flip permutation test of the mean within-case difference; common case-wise signs across all three contrasts.",
+    "null": "The two compared condition scores are exchangeable within a case under the null.",
+    "n_resamples": 100000,
+    "seed": 20261205,
+    "multiplicity": "Bonferroni correction across the three orange-versus-blue comparisons.",
+    "p_value_convention": "SciPy two-sided p-value: twice the smaller inclusive tail, with the plus-one correction for randomized tests; capped at one.",
+    "minimum_attainable_adjusted_p": 5.999940000599994e-05,
+    "figure_stars": {
+      "***": "adjusted p < 0.001",
+      "**": "adjusted p < 0.01",
+      "*": "adjusted p < 0.05",
+      "ns": "adjusted p >= 0.05"
+    },
+    "numpy_version": "2.3.4",
+    "scipy_version": "1.17.1"
+  }
+}

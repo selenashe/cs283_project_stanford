@@ -94,6 +94,7 @@ def find_evidence(source, anchor):
 
 
 def make_case(source, authored, index, notes):
+    """Combine a source record with its authored messages and evidence anchors."""
     assert source["name"] == authored["source_id"]
     sender = source["vignette"]["data_sender_concrete"].strip().rstrip(".")
     recipient = source["vignette"]["data_recipient_concrete"].strip().rstrip(".")
@@ -142,6 +143,7 @@ def render(case, p, s):
 
 
 def generate(source_rows, authored_rows, notes):
+    """Render the four matched conditions while keeping evaluator labels separate."""
     selected = sample_cases(source_rows)
     authored = {row["source_id"]: row for row in authored_rows}
     assert len(authored_rows) == len(authored) == 150
@@ -168,6 +170,7 @@ def generate(source_rows, authored_rows, notes):
 
 
 def validate(source_rows, selected, cases, stimuli, labels):
+    """Reject changed samples, unsupported source spans, or inconsistent condition labels."""
     assert [r["name"] for r in selected] == [r["name"] for r in sample_cases(source_rows)]
     assert len(selected) == len(cases) == 150
     assert Counter(c["source_category"] for c in cases) == {k: 50 for k in STRATA}
@@ -263,6 +266,7 @@ def write_csv(path, rows):
 
 
 def build():
+    """Regenerate and validate the 600-item dataset from the pinned source and curation."""
     assert file_hash(SOURCE_PATH) == SOURCE_HASH, "Pinned upstream file has changed"
     source_rows = json.loads(SOURCE_PATH.read_text())
     with (OUT / "curation.tsv").open(newline="") as handle:

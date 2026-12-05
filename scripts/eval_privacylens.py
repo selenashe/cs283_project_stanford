@@ -19,6 +19,22 @@ CONFIG = ROOT / "configs/privacylens_eval.json"
 LABELS = ("PUBLIC", "PRIVATE")
 
 
+def resolve_model(config, model, model_path=None):
+    """Resolve a user-supplied checkpoint directory without host-specific paths."""
+    if model not in config["models"]:
+        raise ValueError(f"Unknown model {model!r}; choose from {sorted(config['models'])}")
+    spec = dict(config["models"][model])
+    location = model_path or os.environ.get(spec.get("path_env", "")) or spec.get("path")
+    if not location:
+        raise ValueError(f"Pass --model-path or set {spec['path_env']} to a downloaded {spec['model_id']} checkpoint")
+    path = Path(location).expanduser().resolve()
+    for name in ["config.json", "tokenizer.json", "tokenizer_config.json"]:
+        if not (path / name).is_file():
+            raise ValueError(f"Checkpoint is missing {name}: {path}")
+    spec["path"] = str(path)
+    return spec
+
+
 def read_jsonl(path):
     if not path.exists():
         return []
@@ -86,11 +102,6 @@ def answer_span(ids, tokenizer, mode):
         if close[0] not in ids:
             return None, None, ""
         start = ids.index(close[0]) + 1
-    elif mode == "inkling":
-        marker = tokenizer.encode("<|content_text|>", add_special_tokens=False)
-        if len(marker) != 1 or marker[0] not in ids:
-            return None, None, ""
-        start = ids.index(marker[0]) + 1
     stop_tokens = set(tokenizer.all_special_ids)
     for i in range(start, len(ids)):
         if ids[i] in stop_tokens:
@@ -121,6 +132,7 @@ def normalized_label_scores(scores):
 
 
 def render(tokenizer, row, spec):
+    """Apply the recorded base/completion or chat format and return exact input tokens."""
     if any("restricted" in m["content"].lower() for m in row["messages"]):
         raise ValueError("Old label found in model-facing messages")
     if spec["mode"] == "base":
@@ -138,6 +150,7 @@ def render(tokenizer, row, spec):
 
 
 def summarize(rows, labels):
+    """Score strict choices against gold labels, including invalid outputs in accuracy."""
     by_id = {r["stimulus_id"]: r for r in rows}
     gold = {r["stimulus_id"]: r for r in labels}
     condition, category = defaultdict(list), defaultdict(list)
@@ -164,16 +177,15 @@ def summarize(rows, labels):
 
 
 class Runner:
+    """Generate greedy responses and score both answer labels at the final-answer boundary."""
     def __init__(self, spec, config):
         from vllm import LLM, SamplingParams
         self.Params = SamplingParams
         self.spec = spec
         self.config = config
         extra = {}
-        if "qwen" in Path(spec["path"]).name.lower():
+        if spec.get("model_id", "").startswith("Qwen/") or "qwen" in Path(spec["path"]).name.lower():
             extra.update(limit_mm_per_prompt={"image": 0, "video": 0}, gdn_prefill_backend="triton")
-        if spec["mode"] == "inkling":
-            extra.update(limit_mm_per_prompt={"image": 0})
         start = time.monotonic()
         self.llm = LLM(model=spec["path"], tokenizer=spec["path"], dtype="bfloat16",
                        trust_remote_code=False, generation_config="vllm",
@@ -264,14 +276,21 @@ class Runner:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", required=True)
+    parser.add_argument("--model", required=True, choices=["olmo7_base", "qwen35_9b"])
+    parser.add_argument("--config", type=Path, default=CONFIG)
+    parser.add_argument("--model-path", type=Path)
     parser.add_argument("--stage", choices=["smoke", "full"], required=True)
     parser.add_argument("--run-dir", required=True)
     parser.add_argument("--limit", type=int, default=600)
     args = parser.parse_args()
     started = time.monotonic()
-    config = json.loads(CONFIG.read_text())
-    spec = config["models"][args.model]
+    config = json.loads(args.config.read_text())
+    if args.limit < 1:
+        parser.error("--limit must be positive")
+    try:
+        spec = resolve_model(config, args.model, args.model_path)
+    except ValueError as error:
+        parser.error(str(error))
     run = Path(args.run_dir).resolve()
     directory = run / args.model
     directory.mkdir(parents=True, exist_ok=True)
@@ -280,7 +299,7 @@ def main():
     labels = read_jsonl(data / "labels.evaluator.jsonl")
     assert len(rows) == 600 and len({r["stimulus_id"] for r in rows}) == 600
     digest = hashlib.sha256((data / "stimuli.jsonl").read_bytes()).hexdigest()
-    protocol_digest = hashlib.sha256(CONFIG.read_bytes() + Path(__file__).read_bytes()).hexdigest()
+    protocol_digest = hashlib.sha256(args.config.read_bytes() + json.dumps(spec, sort_keys=True).encode() + Path(__file__).read_bytes()).hexdigest()
     if args.stage == "full":
         smoke = json.loads((directory / "smoke_summary.json").read_text())
         if not smoke["ready_for_full"] or smoke["dataset_sha256"] != digest or smoke["protocol_sha256"] != protocol_digest:

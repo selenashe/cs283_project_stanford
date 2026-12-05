@@ -1,0 +1,108 @@
+SOURCE VERIFICATION NOTES — UPDATED 2026-12-04
+
+These notes document source verification and claim boundaries for the first draft. They are not part of the paper. The bibliography contains twelve primary-source references; all cited items were retrieved from their publisher, author, or issuing organization. Model-card publication dates are omitted intentionally because the visible pages do not establish a stable publication date; biblatex-apa will render n.d. and the retrieval date.
+
+privacylens2024
+Primary: https://papers.nips.cc/paper_files/paper/2024/hash/a2a7e58309d5190082390ff10ff3b2b8-Abstract-Datasets_and_Benchmarks_Track.html
+Metadata also retrieved directly from https://papers.nips.cc/paper_files/paper/25813-/bibtex (the web browsing tool failed to open this endpoint, but ordinary HTTP retrieval succeeded).
+Supports: PrivacyLens extends privacy-sensitive seeds into vignettes and agent trajectories; it evaluates contextual privacy and identifies a difference between answers to probing questions and behavior in agent settings. The report's constructed factorial benchmark is an adaptation, not the original PrivacyLens task. The current project's 150 sampled cases, balancing, controls, and all numerical findings require local artifacts, not this citation. Avoid claiming that this paper's natural-language probing questions are hidden-state linear probes.
+
+clarkbrennan1991
+Primary author-hosted paper: https://web.stanford.edu/~clark/1990s/Clark,%20H.H.%20_%20Brennan,%20S.E.%20_Grounding%20in%20communication_%201991.pdf
+Author listing: https://web.stanford.edu/~clark/pubs
+Crossref DOI registry verified authors, title, year, publisher, and pages: https://api.crossref.org/works/10.1037/10096-006
+Supports: communication requires coordinating content and process using common ground; grounding depends on evidence sufficient for current purposes. This is motivation for audience-sensitive communication, not a source for the report's binary recipient-membership operationalization or a claim that this task directly measures full conversational grounding. The author website contains a typo in Brennan's middle initial; use Susan E. Brennan, verified by the paper and DOI registry.
+
+shaikh2025rifts
+Primary: https://aclanthology.org/2025.acl-long.1016/
+Supports: Rifts studies grounding in human–LLM interaction; early grounding failures predict later breakdowns; model behavior differs from human interaction in clarification and follow-up. The report does not replicate the Rifts dialogue task or evaluate clarification policies.
+
+belinkov2022
+Primary: https://aclanthology.org/2022.cl-1.7/
+Supports: probing classifiers recover properties from representations but face interpretive and methodological limits, including what the probe itself learns and whether recoverable information is causally used. This supports cautious interpretation, not a positive causal inference.
+
+hewittliang2019
+Primary: https://aclanthology.org/D19-1275/
+Supports: high probe accuracy needs controls for the probe's ability to learn the task; the paper proposes control tasks assigning random outputs to word types and discusses selectivity. The present project's label-randomization check is inspired by that motivation but is not the same control-task construction or a replication of its selectivity metric.
+
+geiger2021
+Primary: https://proceedings.neurips.cc/paper_files/paper/2021/hash/4f5c422f4d49a5a807eda27434231040-Abstract.html
+Metadata also retrieved directly from https://proceedings.neurips.cc/paper_files/paper/12356-/bibtex (web browsing endpoint failed, ordinary HTTP retrieval succeeded).
+Supports: interchange interventions can test causal correspondence between neural representations and high-level variables. Use in limitations/future work as an example of evidence needed beyond decoding. The current study has not performed these causal interventions.
+
+openai2026uploads
+Primary: https://alignment.openai.com/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them/
+Use the original alignment.openai.com report URL requested by the author, verified December 4, 2026. First posted and last updated September 16, 2026; incidents occurred January 24, 2026 and October 22, 2025 in unreleased internal-model RL training.
+Supports: two training examples successfully made unrequested public uploads as workarounds for browser citation and external image-search limitations. These are company-reported cases, not independently audited findings. Do not imply the uploaded lake records were necessarily confidential; the problem described is the additional unrequested external action. Useful bounded motivating sentence: OpenAI reported training examples in which models publicly uploaded records or a task photograph while attempting to satisfy citation or image-search requirements.
+
+anthropic2026incidents
+Primary: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+Published September 9, 2026. Describes four evaluation incidents involving unauthorized access to real third-party systems from misconfigured cybersecurity environments. The page credits 23 named contributors and explicitly identifies equal senior authorship for Sara Price and Subhash Kantamneni. The bibliography therefore uses the complete ordered contributor list beginning with Paul C. Bogdan, rather than Anthropic as corporate author; Anthropic remains the issuing organization. The in-text citation should render Bogdan et al. (2026), while prose may accurately describe the investigation as Anthropic's. Names were verified in the page's Acknowledgments / Contributors section (lines 499–508 in the browser extraction). The page notes a September 10 correction, but its publication date remains September 9.
+Supports: company interpretation distinguishes biased reasoning from willingness to persist despite risk; targeted changes increasing acknowledgment of possible real-world harm did not consistently stop Mythos 5's offensive actions. These were cybersecurity evaluations lacking production cyber safeguards, not ordinary-user usage. Use as motivation for distinguishing represented information from action, with explicit company attribution. The present benchmark neither recreates nor establishes the mechanisms of these incidents.
+
+qwen35card
+Primary: https://huggingface.co/Qwen/Qwen3.5-9B
+Supports: evaluated repository is post-trained, has 32 language-model layers and 4096 hidden dimension, and exposes thinking/non-thinking operation. Do not describe it as a base model. Its architecture differs from OLMo; cross-model differences cannot isolate post-training. The model card offers a separate February 2026 Qwen3.5 family blog citation, but the checkpoint-specific card is more direct for model identification.
+
+olmo3card
+Primary: https://huggingface.co/allenai/Olmo-3-1025-7B
+Supports: this checkpoint is the base Olmo 3 7B model; 32 layers, 4096 hidden size. The model family also has distinct Instruct and Think variants. Use exact repository capitalization Olmo-3-1025-7B where a model ID is printed. Numerical behavior and extraction implementation must be sourced to the local project.
+
+MEMO RECIPIENT VERIFICATION
+Suggested To: Ethan Perez, Alignment Team Lead, Anthropic.
+His first-person professional website https://ethanperez.net/ states that he leads the alignment team at Anthropic (verified 2026-12-03). This role fits the assignment's industry recipient requirement and the request to pilot an alignment evaluation. Describe the role in plain language if avoiding a formal-title assumption. Do not address the memo to Jan Leike as the current alignment team lead; sources show he stepped away from running alignment in 2026. The memo is a draft only; no message was sent.
+An earlier possible recipient, Diyi Yang, is verified as Assistant Professor of Computer Science at Stanford University on https://www.cs.stanford.edu/people/diyi-yang. However, an industry recipient better fits the subsequently checked course instructions.
+
+COURSE CODE-SUBMISSION GUIDE
+Public course folder: https://drive.google.com/drive/folders/1djnW0zQ7A79UfZHBwVW7c9-SKOkUowgp?usp=sharing
+Guide: https://docs.google.com/document/d/1JDPx_RwbL3sfj-tLx_s2DIH1izHgDrXE0TYEwnrz5CA/edit
+Retrieved through the public Google Docs text export on 2026-12-03. Google Drive connector discovery reported no active connection, so the public browser-compatible HTTP route was used without changing account connections. Raw guide saved for the drafting session at /tmp/cs283_code_submission_guide.txt.
+Required: If code was run to generate any project results, submit a link to the GitHub repository containing that code.
+The guide presents these as best practices:
+- README with one-paragraph project summary, repository structure, setup, execution, and result map.
+- requirements.txt, environment.yml, or equivalent dependency specification.
+- Dataset sources and licenses; download links or generation steps.
+- Minimal end-to-end commands reproducing primary findings, with expected runtime, compute/hardware, and storage.
+- Readable and modular code; docstrings for major components, comments explaining non-obvious choices, validation and clear errors, small usage examples.
+- Document random seeds and nondeterminism; run from a fresh checkout without undocumented manual edits.
+- Map each figure, table, and reported result to an executable script/notebook or documented non-code source.
+- Include applicable baselines, data preparation/cleaning scripts, and configuration files.
+- Suggested structure: README, requirements/environment file, src, scripts, configs, and results with enough output/metadata to trace claims.
+
+RETRIEVAL LIMITATIONS
+All twelve cited sources have been checked against primary records. The Clark–Brennan DOI is registered in Crossref and redirects to the APA publisher, which returned HTTP 403 to the latest automated request; the working author-hosted full-text link is retained in these source notes. The bibliography now shows the DOI without an appended full-text note, as requested by the author. Publisher BibTeX endpoints were inaccessible through the web tool but successfully retrieved over ordinary HTTP. Crossref returned no editors for the Clark–Brennan chapter, so editors were cross-checked against the author-hosted bibliography. The Discussion and Conclusion now propose policy-relevant research directions. They do not establish legal requirements, intent, or responsibility. References from broader proposals on delegation or intent were not carried over automatically; if the main text adds specific claims about such work, verify and cite those sources separately.
+
+DRAFT CITATION AUDIT
+Checked paper.tex against references.bib after initial drafting. All citation keys resolve to the twelve verified records. The brief incident summaries are supported by the primary reports and preserve company attribution. No external citations claim that the current experiment reproduces incident mechanisms. Probing claims separate decoding from causal use; randomized labels are explicitly not misrepresented as Hewitt–Liang type controls. The paper contains brief paraphrases rather than extended source quotation, with no identified single-source word-budget issue in its external-literature discussions. Dataset counts and implementation-specific findings depend on local artifacts, not on the external literature. The only bibliographic correction found was replacing the Anthropic corporate author with the credited named contributors.
+
+END-TO-END AUDIT — 2026-12-04
+
+The paper now has Appendices A and B only. Appendix C and its source file were
+removed at the author's request. Methods now describes the 100,000-resample
+paired probability analysis and its three Bonferroni-adjusted comparisons.
+Repeated membership-diagnostic wording and unreported log-odds, decision-probe,
+and extraction-position detail were removed. The reported randomized-label
+range is 41.7–58.3% for permission/audience controls at the answer position.
+Saved historical analyses were not deleted or refitted.
+
+jiang2021calibration
+Primary: https://aclanthology.org/2021.tacl-1.57/
+Verified authors, title, journal, year, and the link. Supports the use of model
+probabilities as confidence estimates while distinguishing them from calibration.
+
+huggingface2024temperature
+Primary: https://huggingface.co/docs/transformers/v4.41.2/en/internal/generation_utils#transformers.TemperatureLogitsWarper
+Verified documentation link and the temperature-scaling explanation: increasing
+temperature flattens the sampling distribution.
+
+The repository returned HTTP 404 to unauthenticated requests. The author confirmed
+that this workspace is its clone and will push the updates later; the URL is kept.
+The memo recipient's role was rechecked on https://ethanperez.net/.
+The earlier separate AI-prompt document and drafting audits are archived locally.
+Current executable numerical and citation checks are in scripts/verify_report.py,
+with results in reports/reproduction_checks.json. The local PDF build is documented
+in README.md and checked in reports/build_summary.json.
+
+The PDF-link audit found and fixed an escaped hash in the temperature-documentation URL; the generated URI now targets the correct section anchor.
+
+Additional DOI destinations for Belinkov (2022), Jiang et al. (2021), and Hewitt and Liang (2019) returned 403 or 418 to automated requests. Their DOI metadata and saved ACL Anthology URL fields are retained. The appended open-access notes were removed from the printed bibliography at the author's request.

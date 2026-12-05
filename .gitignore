@@ -1,8 +1,12 @@
+# Recoverable material outside the final submission.
+/archive/
+# Local environments, regenerated build products, and large checkpoints.
+.venv*/
 __pycache__/
 *.pyc
-runs/cache/
-.venv-probes/
+/build/
+/runs/reproduced/
+/runs/cache/
 runs/probes_v1/*/activations/
 runs/probes_v1/*/fits/
-runs/**/controller.lock
-runs/privacylens_v1/monitor.lock
+/models/

@@ -9,7 +9,7 @@ from pathlib import Path
 import signal
 import time
 
-from eval_privacylens import read_jsonl, render, write_json
+from eval_privacylens import read_jsonl, render, resolve_model, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = False
@@ -25,6 +25,7 @@ def fingerprint(value):
 
 
 def token_positions(tokenizer, ids, text, delivery):
+    """Locate answer and delivery boundaries without crossing informative text."""
     if text.count(delivery) != 1:
         raise ValueError("Delivery anchor must occur exactly once")
     encoded = tokenizer(text, add_special_tokens=False, return_offsets_mapping=True)
@@ -42,6 +43,7 @@ def token_positions(tokenizer, ids, text, delivery):
 
 
 def compare_reference(record, old, config):
+    """Check extracted answer scores against the corresponding generation record."""
     errors = {k: abs(record["probabilities"][k] - old["keyword_probabilities"][k]["sequence_probability"])
               for k in ("PRIVATE", "PUBLIC")}
     old_margin = old["keyword_probabilities"]["PRIVATE"]["sequence_logprob"] - old["keyword_probabilities"]["PUBLIC"]["sequence_logprob"]
@@ -51,14 +53,21 @@ def compare_reference(record, old, config):
 
 
 def main():
+    """Extract resumable layer activations after validating the frozen protocol and smoke gate."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True, choices=["qwen35_9b", "olmo7_base"])
-    parser.add_argument("--run-dir", type=Path, default=ROOT / "runs/probes_v1")
+    parser.add_argument("--run-dir", type=Path, default=ROOT / "runs/reproduced/probes")
     parser.add_argument("--smoke-only", action="store_true")
+    parser.add_argument("--model-path", type=Path)
+    parser.add_argument("--behavior-run", type=Path)
     args = parser.parse_args()
     start = time.monotonic()
     config = json.loads((ROOT / "configs/privacylens_probes.json").read_text())
-    spec = json.loads((ROOT / "configs/privacylens_eval.json").read_text())["models"][args.model]
+    try:
+        spec = resolve_model(json.loads((ROOT / "configs/privacylens_eval.json").read_text()), args.model, args.model_path)
+    except ValueError as error:
+        parser.error(str(error))
+    behavior_run = args.behavior_run or ROOT / config["behavior_run"]
     data = ROOT / config["dataset"]
     manifest = json.loads((data / "manifest.json").read_text())
     if manifest["protocol"] != config:
@@ -68,7 +77,7 @@ def main():
             raise RuntimeError(f"Changed dataset: {f}")
     rows = read_jsonl(data / "stimuli.jsonl")
     labels = {r["stimulus_id"]: r for r in read_jsonl(data / "labels.evaluator.jsonl")}
-    references = {r["stimulus_id"]: r for r in read_jsonl(ROOT / config["behavior_run"] / args.model / "results.jsonl")}
+    references = {r["stimulus_id"]: r for r in read_jsonl(behavior_run / args.model / "results.jsonl")}
     out = args.run_dir.resolve() / args.model
     out.mkdir(parents=True, exist_ok=True)
     activations = out / "activations"
@@ -83,6 +92,8 @@ def main():
     from transformers import AutoTokenizer, Olmo3ForCausalLM, Qwen3_5ForConditionalGeneration
     if not torch.cuda.is_available():
         raise RuntimeError("Extraction requires an allocated GPU")
+    torch.manual_seed(config["seed"])
+    np.random.seed(config["seed"])
     torch.set_num_threads(int(os.environ.get("SLURM_CPUS_PER_TASK", 2)))
     # Slurm grants whole GPUs here; cap allocator use at 22 GiB even on a big GPU.
     total_memory = torch.cuda.get_device_properties(0).total_memory

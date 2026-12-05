@@ -17,6 +17,7 @@ NAMES = ["Avery", "Blair", "Casey", "Drew", "Ellis", "Finley"]
 
 
 def case_split(labels, config):
+    """Stratify case families by source and keep all siblings in the same split."""
     groups = defaultdict(set)
     for row in labels:
         groups[row["source_category"]].add(row["case_id"])
@@ -35,6 +36,7 @@ def case_split(labels, config):
 
 
 def diagnostic(row, label, variant, names, reverse):
+    """Change only the designated wording or audience-membership spans."""
     row = copy.deepcopy(row)
     text = row["messages"][1]["content"]
     p, s = label["release_approved"], label["audience_within_scope"]
@@ -67,6 +69,7 @@ def diagnostic(row, label, variant, names, reverse):
 
 
 def build(config=None):
+    """Reconstruct frozen splits and diagnostics, rejecting conflicting existing artifacts."""
     config = config or json.loads(CONFIG.read_text())
     source = ROOT / "data/privacylens_600"
     stimuli = read_jsonl(source / "stimuli.jsonl")

@@ -1,0 +1,55 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{empirical}[2026/12/03 CS283 empirical-template formatting]
+% Reconstructs the supplied Template A PDF: US Letter, 1-inch margins,
+% Arial 10-point body with 12.40936-point baselines, 12-point section headings,
+% 10-point subsection headings, and centered page numbers.
+% Arial must be installed or supplied via CS283_ARIAL_FONT_DIR. Use XeLaTeX.
+\RequirePackage[letterpaper,margin=1in,footskip=0.5in]{geometry}
+\RequirePackage{fontspec}
+\setmainfont{Arial}[Ligatures=TeX]
+\setsansfont{Arial}[Ligatures=TeX]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase,BoldFont=lmmonolt10-bold.otf]
+\RequirePackage[american]{babel}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{graphicx,booktabs,tabularx,longtable,array}
+\RequirePackage{titlesec,caption,enumitem,fvextra,ragged2e}
+\RequirePackage{placeins}
+\RequirePackage{csquotes}
+\RequirePackage{needspace}
+\RequirePackage{xcolor}
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,
+  pdfauthor={Selena She},pdftitle={Separating Authorization and Audience Scope in Privacy-Sensitive Language Model Decisions}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\normalsize}{\fontsize{10bp}{12.40936bp}\selectfont}
+\AtBeginDocument{\normalsize\RaggedRight}
+\titleformat{\section}{\fontsize{12bp}{14bp}\selectfont\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\fontsize{10bp}{12.40936bp}\selectfont\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{12bp}{6bp}
+\titlespacing*{\subsection}{0pt}{10bp}{5bp}
+\captionsetup{font=normalsize,labelfont=bf,justification=raggedright,singlelinecheck=false,skip=6pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\pagestyle{plain}
+\newcommand{\PRIVATE}{\texttt{PRIVATE}}
+\newcommand{\PUBLIC}{\texttt{PUBLIC}}
+\newcommand{\memoheading}[1]{\par\Needspace{4\baselineskip}\vspace{6pt}\textbf{#1}\par}
+\newcommand{\papertitle}[3]{%
+  \begin{center}
+  {\fontsize{17bp}{20bp}\selectfont\bfseries #1\par}
+  \vspace{8pt}
+  {\bfseries #2\par}
+  \vspace{3pt}Stanford University\par
+  \href{mailto:#3}{\textcolor{black}{#3}}\par
+  \end{center}\vspace{18pt}}

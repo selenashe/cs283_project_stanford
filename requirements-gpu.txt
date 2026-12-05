@@ -1,0 +1,6 @@
+# Recorded inference/extraction environment; separate from the CPU analysis venv.
+# Linux x86_64, compatible NVIDIA driver/CUDA runtime. No weights are bundled.
+torch==2.14.0
+transformers==5.23.0
+numpy==2.3.5
+vllm @ https://wheels.vllm.ai/2f170a0fed20fd84dfcf6da2a3a8188a32f67e4e/vllm-0.34.0rc1.dev1105%2Bg2f170a0fe-cp38-abi3-manylinux_2_28_x86_64.whl#sha256=b956c897da1856f865849de693c6baf2c5191c09cf7a715b060cfc989a5510a6

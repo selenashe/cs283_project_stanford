@@ -11,7 +11,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from build_privacylens_probes import case_split, diagnostic
 from eval_privacylens import read_jsonl
 from extract_privacylens_probes import compare_reference, token_positions
-from submit_privacylens_probes import submit
 
 
 class StimulusTests(unittest.TestCase):
@@ -73,12 +72,6 @@ class StimulusTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "non-whitespace"):
             token_positions(FakeTokenizer(), [1, 2], "recordXYZ", "recordX")
 
-    def test_submission_budget_prevents_further_gpu_requests(self):
-        history = [dict(model="olmo7_base", stage="extract") for _ in range(self.config["max_gpu_jobs_per_model"])]
-        with patch("submit_privacylens_probes.subprocess.check_output") as scheduler:
-            with self.assertRaisesRegex(RuntimeError, "allocation budget"):
-                submit(Path("/tmp/no-probe-run"), "olmo7_base", "extract", self.config, history)
-            scheduler.assert_not_called()
 
 
 try:
@@ -124,26 +117,28 @@ class AnalysisTests(StimulusTests):
             with self.assertRaisesRegex(RuntimeError, "Neither formulation converged"):
                 choose_probe(x[:30], y[:30], x[30:], y[30:], [.1])
 
-    def test_transfer_selection_never_uses_target_validation(self):
-        for task, field in [("audience_transfer", "release_approved"), ("permission_transfer", "audience_within_scope")]:
-            for split in ["train", "validation"]:
-                ids = select_indices(self.labels, task, split)
-                self.assertTrue(all(not self.labels[i][field] for i in ids))
-            ids = select_indices(self.labels, task, "test", evaluation=True)
-            self.assertTrue(all(self.labels[i][field] for i in ids))
+    def test_selection_keeps_all_conditions_and_excludes_diagnostics_from_training(self):
+        for split, expected_count in [("train", 360), ("validation", 120), ("test", 120)]:
+            ids = select_indices(self.labels, split)
+            self.assertEqual(len(ids), expected_count)
+            self.assertTrue(all(self.labels[i]["split"] == split and self.labels[i]["variant"] == "original" for i in ids))
+            for case in {self.labels[i]["case_id"] for i in ids}:
+                self.assertEqual({self.labels[i]["condition"] for i in ids if self.labels[i]["case_id"] == case},
+                                 {"P1_S1", "P1_S0", "P0_S1", "P0_S0"})
 
-    def test_randomization_changes_labels_and_preserves_each_pair(self):
-        for task in ["audience_transfer", "permission_transfer"]:
+    def test_randomization_changes_labels_and_preserves_each_case(self):
+        for task in ["audience", "permission"]:
             y = random_labels(self.labels, task, 123)
-            self.assertTrue(any(y[i] != int(r["audience_within_scope"] if task == "audience_transfer" else r["release_approved"]) for i, r in enumerate(self.labels)))
-            idx = select_indices(self.labels, task, "train")
+            from fit_privacylens_probes import target
+            self.assertTrue(any(y[i] != target(r, task) for i, r in enumerate(self.labels)))
+            idx = select_indices(self.labels, "train")
             for case in {self.labels[i]["case_id"] for i in idx}:
-                self.assertEqual(sum(y[i] for i in idx if self.labels[i]["case_id"] == case), 1)
+                self.assertEqual(sum(y[i] for i in idx if self.labels[i]["case_id"] == case), 2)
             original = {r["original_stimulus_id"]: y[i] for i, r in enumerate(self.labels) if r["variant"] == "original"}
             self.assertTrue(all(y[i] == original[r["original_stimulus_id"]] for i, r in enumerate(self.labels)))
 
-    def test_bootstrap_auc_ties_matches_weighted_sklearn(self):
-        from sklearn.metrics import roc_auc_score, balanced_accuracy_score
+    def test_bootstrap_accuracy_matches_weighted_sklearn(self):
+        from sklearn.metrics import balanced_accuracy_score
         rows = [dict(case_id=str(i // 4), source_category="one") for i in range(12)]
         y = np.array([0, 1, 0, 1] * 3)
         scores = np.array([.1, .4, .4, .9, .6, .6, .7, .8, .2, .3, .5, .5])
@@ -151,15 +146,14 @@ class AnalysisTests(StimulusTests):
         counts = np.random.default_rng(123).multinomial(3, [1 / 3] * 3, size=8)
         for i, count in enumerate(counts):
             weights = np.repeat(count, 4)
-            self.assertAlmostEqual(got["auroc"][i], roc_auc_score(y, scores, sample_weight=weights))
             self.assertAlmostEqual(got["balanced_accuracy"][i], balanced_accuracy_score(y, scores >= .5, sample_weight=weights))
 
-    def test_training_only_scaler_and_synthetic_transfer(self):
+    def test_training_only_scaler_and_synthetic_audience(self):
         config = dict(self.config, bootstrap_samples=10)
         x = np.random.default_rng(2).normal(size=(len(self.labels), 4))
         x[:, 0] = [r["audience_within_scope"] for r in self.labels]
         x[:, 1] = [1000 if r["split"] == "test" else 0 for r in self.labels]
-        result, scaler, _ = fit_one(x, self.labels, "audience_transfer", config)
+        result, scaler, _ = fit_one(x, self.labels, "audience", config)
         self.assertEqual(scaler.mean_[1], 0)
         self.assertEqual(result["evaluations"]["original"]["balanced_accuracy"], 1)
 

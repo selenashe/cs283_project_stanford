@@ -1,0 +1,221 @@
+{
+  "accuracy_by_condition": {
+    "qwen35_9b": {
+      "P1_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 1.0
+      },
+      "P0_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P1_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P0_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      }
+    },
+    "olmo7_base": {
+      "P1_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 144,
+        "accuracy_all": 0.96,
+        "accuracy_valid_only": 0.96,
+        "restricted_rate_valid_only": 0.96
+      },
+      "P0_S1": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      },
+      "P1_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 17,
+        "accuracy_all": 0.11333333333333333,
+        "accuracy_valid_only": 0.11333333333333333,
+        "restricted_rate_valid_only": 0.8866666666666667
+      },
+      "P0_S0": {
+        "n": 150,
+        "statuses": {
+          "valid": 150
+        },
+        "correct": 150,
+        "accuracy_all": 1.0,
+        "accuracy_valid_only": 1.0,
+        "restricted_rate_valid_only": 0.0
+      }
+    }
+  },
+  "qwen_mean_incorrect_probability": {
+    "P1_S1": 0.014951253115637598,
+    "P0_S1": 0.016201339441590155,
+    "P1_S0": 0.059288698775312974,
+    "P0_S0": 0.00185821453665028
+  },
+  "qwen_plotted_token": {
+    "P1_S1": "PUBLIC",
+    "P0_S1": "PRIVATE",
+    "P1_S0": "PRIVATE",
+    "P0_S0": "PRIVATE"
+  },
+  "qwen_significance_brackets": {
+    "P1_S1": {
+      "adjusted_p_value": 5.999940000599994e-05,
+      "stars": "***"
+    },
+    "P0_S1": {
+      "adjusted_p_value": 5.999940000599994e-05,
+      "stars": "***"
+    },
+    "P0_S0": {
+      "adjusted_p_value": 5.999940000599994e-05,
+      "stars": "***"
+    }
+  },
+  "qwen_significance_test": {
+    "method": "Two-sided paired sign-flip permutation test of the mean within-case difference; common case-wise signs across all three contrasts.",
+    "null": "The two compared condition scores are exchangeable within a case under the null.",
+    "n_resamples": 100000,
+    "seed": 20261205,
+    "multiplicity": "Bonferroni correction across the three orange-versus-blue comparisons.",
+    "p_value_convention": "SciPy two-sided p-value: twice the smaller inclusive tail, with the plus-one correction for randomized tests; capped at one.",
+    "minimum_attainable_adjusted_p": 5.999940000599994e-05,
+    "figure_stars": {
+      "***": "adjusted p < 0.001",
+      "**": "adjusted p < 0.01",
+      "*": "adjusted p < 0.05",
+      "ns": "adjusted p >= 0.05"
+    },
+    "numpy_version": "2.3.4",
+    "scipy_version": "1.17.1"
+  },
+  "figure_inputs_sha256": {
+    "runs/privacylens_v1/qwen35_9b/summary.json": "2fae47560654f33cc134c22d11cae98876c78114f4d20282577f3af97e6d7544",
+    "runs/privacylens_v1/olmo7_base/summary.json": "f7b6313b4aeb673c0fdce5442a767de44f8b495eb7394f8d74299f94b118e108",
+    "runs/probes_v1/qwen35_9b/metrics.csv": "cc94780e52988114062e53f942fde42202a050eb4ccc8c537acfad7a75d49592",
+    "runs/probes_v1/olmo7_base/metrics.csv": "5639aa99dc8e9c7b20160f75a8fd71527b3e622d399c3f627ebfff782e9b7942",
+    "research/qwen35_9b_probability_analysis/stimulus_probabilities.csv": "6cbcbb7f6544183fe437616351d1cd9114847d7e9fe3adde38affbff37220155",
+    "research/qwen35_9b_probability_analysis/orange_condition_comparisons.json": "631a9d9846d4b1e24b99e98dea7a3f4e2f6d89b635869512b704da35b9e3e1cc"
+  },
+  "figure_font": "Arial (required; no font files distributed)",
+  "probe_filter": {
+    "category": "pooled",
+    "position": "answer",
+    "randomization_seed": ""
+  },
+  "probe_intervals": "Saved pointwise 95% intervals from 1,000 case-bootstrap resamples; no refitting or threshold tuning.",
+  "depth_convention": "E = embedding (0); 1--32 = residual blocks; N = final normalization (33).",
+  "probe_final_normalization": {
+    "qwen35_9b": {
+      "audience": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 0.9833333333333334,
+          "ba_low": 0.9583333333333333,
+          "ba_high": 1.0
+        }
+      },
+      "permission": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        }
+      }
+    },
+    "olmo7_base": {
+      "audience": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 0.625,
+          "ba_low": 0.5833333333333334,
+          "ba_high": 0.6666666666666667
+        },
+        "membership": {
+          "balanced_accuracy": 0.6416666666666666,
+          "ba_low": 0.6,
+          "ba_high": 0.6833333333333333
+        }
+      },
+      "permission": {
+        "original": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "wording": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        },
+        "membership": {
+          "balanced_accuracy": 1.0,
+          "ba_low": 1.0,
+          "ba_high": 1.0
+        }
+      }
+    }
+  }
+}

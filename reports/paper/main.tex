@@ -1,0 +1,53 @@
+% !TeX program = xelatex
+% Build with: python scripts/build_report.py (from the repository root).
+\documentclass[10pt,letterpaper]{article}
+\usepackage{empirical}
+\usepackage[backend=biber,style=apa,doi=true,url=true,isbn=false]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+\setlength{\bibitemsep}{6pt}
+% Keep this long report URL in two intact path segments, with no added spaces.
+\DeclareFieldFormat{url}{%
+  \iffieldequalstr{entrykey}{openai2026uploads}
+    {\href{#1}{\mbox{https://alignment.openai.com/misalignment-reports/}}%
+     \newline\href{#1}{\mbox{uploading-files-to-the-internet-in-order-to-cite-them/}}}
+    {\url{#1}}\nopunct}
+\newcommand{\ReportTitle}{Separating Authorization and Audience Scope in Privacy-Sensitive Language Model Decisions}
+\newcommand{\AuthorName}{Selena She}
+\newcommand{\StanfordID}{009599299}
+\newcommand{\AuthorEmail}{jshe@stanford.edu}
+\input{wordcount}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{0.7in}
+{\fontsize{17bp}{21bp}\selectfont\bfseries\ReportTitle\par}
+\vspace{0.6in}
+{\bfseries\AuthorName\par}
+\vspace{8pt}
+Stanford University\par
+Department of Computer Science\par
+\vspace{18pt}
+Stanford ID: \StanfordID\par
+\vspace{18pt}
+CS283 Final Empirical Research Project\par
+\vspace{18pt}
+Main prose word count: \MainWordCount\par
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+\papertitle{\ReportTitle}{\AuthorName}{\AuthorEmail}
+\input{paper}
+\label{main:lastpage}
+\clearpage
+\printbibliography[title={References}]
+\clearpage
+\section*{Appendix A. Decision Memo}
+\label{app:memo}
+\input{decision_memo}
+\clearpage
+\section*{Appendix B. Evaluation Items and Model Outputs}
+\label{app:examples}
+\input{appendix_examples}
+\end{document}
