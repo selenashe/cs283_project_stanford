@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Forward-only, one-prompt checkpoints at exact residual-block boundaries."""
+"""Collect reported layer representations at the last input token before the answer."""
 import argparse
 import hashlib
 import importlib.metadata
@@ -24,22 +24,11 @@ def fingerprint(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
-def token_positions(tokenizer, ids, text, delivery):
-    """Locate answer and delivery boundaries without crossing informative text."""
-    if text.count(delivery) != 1:
-        raise ValueError("Delivery anchor must occur exactly once")
-    encoded = tokenizer(text, add_special_tokens=False, return_offsets_mapping=True)
-    if encoded["input_ids"] != ids:
-        raise ValueError("Offset tokenization changed the original rendered token IDs")
-    end = text.index(delivery) + len(delivery)
-    candidates = [i for i, (a, b) in enumerate(encoded["offset_mapping"]) if a < end <= b]
-    if len(candidates) != 1:
-        raise ValueError("Ambiguous delivery-end token")
-    index = candidates[0]
-    token_end = encoded["offset_mapping"][index][1]
-    if text[end:token_end].strip():
-        raise ValueError("Delivery-end token includes subsequent non-whitespace text")
-    return [len(ids) - 1, index]
+def token_positions(ids):
+    """Read the answer boundary from the rendered input, without appending an answer."""
+    if not ids:
+        raise ValueError("Cannot extract an answer boundary from an empty prompt")
+    return [len(ids) - 1]
 
 
 def compare_reference(record, old, config):
@@ -63,6 +52,8 @@ def main():
     args = parser.parse_args()
     start = time.monotonic()
     config = json.loads((ROOT / "configs/privacylens_probes.json").read_text())
+    if config["positions"] != ["answer"]:
+        raise ValueError("The final-report protocol extracts only the answer position")
     try:
         spec = resolve_model(json.loads((ROOT / "configs/privacylens_eval.json").read_text()), args.model, args.model_path)
     except ValueError as error:
@@ -151,7 +142,7 @@ def main():
                 record = json.loads(str(f["record"]))
                 if record["identity_hash"] != identity_hash or record["stimulus_id"] != sid:
                     raise RuntimeError("Incompatible activation checkpoint")
-                if f["states"].shape != (len(layer_names), 2, core.config.hidden_size):
+                if f["states"].shape != (len(layer_names), len(config["positions"]), core.config.hidden_size):
                     raise RuntimeError("Invalid checkpoint dimensions")
                 return record
         ids, text = render(tokenizer, row, spec)
@@ -163,7 +154,7 @@ def main():
                 raise ValueError("Reference uses different input IDs or a post-generation boundary")
             if any(old["keyword_probabilities"][k]["token_ids"] != candidates[k] for k in candidates):
                 raise ValueError("Reference candidate tokenization differs")
-        positions[:] = token_positions(tokenizer, ids, text, lab["delivery_text"])
+        positions[:] = token_positions(ids)
         captured.clear()
         tick = time.monotonic()
         with torch.inference_mode():

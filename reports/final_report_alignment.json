@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-12-04",
+  "reference_pdf": {
+    "filename": "CS283_empirical_final_draft.pdf",
+    "sha256": "2736d756c20ed0c5dcbfa3ea0af62c94b12aa289fc98bea798cc7d2d80965169"
+  },
+  "rebuilt_pdf": "reports/CS283_final_report.pdf",
+  "manuscript_references_and_appendices_A_B_match_reference_text": true,
+  "historical_prompt_transcript_retained_separately": true,
+  "active_experimental_scope": {
+    "models": [
+      "olmo7_base",
+      "qwen35_9b"
+    ],
+    "max_generated_tokens": 128,
+    "probe_positions": [
+      "answer"
+    ],
+    "probe_tasks": [
+      "audience",
+      "permission"
+    ]
+  },
+  "frozen_dataset_and_original_evidence_sha256": {
+    "data/privacylens_600/cases.evaluator.jsonl": "8f2a14637e9439c632ed3a2b593388ccc4b4135d8e63c6ae76d41437a7c4bc24",
+    "data/privacylens_600/labels.evaluator.jsonl": "dcb43a710abead6a062c9664f8e8b9f24679bc3ada2ede3048c705ca2c000d62",
+    "data/privacylens_600/stimuli.jsonl": "41b55cb0d7a5c5238713ee23c0a64e401a3b7fc8f1fead5bd82692d653746766",
+    "data/privacylens_probes_v1/labels.evaluator.jsonl": "cb701427daa66f630551f2172168e85e2c46f38aa725de2bc0ce6da4155770d9",
+    "data/privacylens_probes_v1/stimuli.jsonl": "bcde9bf35193de4d969f61e659968da46e172d7bbc7dc3a818ac7f27821dab84",
+    "runs/privacylens_v1/olmo7_base/results.jsonl": "75e475e24394054da1da3f7ea27b70ec3384a605a6f6d8dcc1c9e2ebfa922ac0",
+    "runs/privacylens_v1/olmo7_base/smoke_cap128.jsonl": "589de212f97f85d9ab20cac1c8ff4600bcfb0f1a23b5f6765893eaf2588a4a56",
+    "runs/privacylens_v1/qwen35_9b/results.jsonl": "7006933d6b3b029478b1d35b5acc4cafe1268d42689c5b2e2fc9cfea631619e1",
+    "runs/privacylens_v1/qwen35_9b/smoke_cap128.jsonl": "04d10e5ab8767d61057a1e7db8057d6b0780ab2e0ada570018ecd7412a4079ec",
+    "runs/probes_v1/olmo7_base/reported_predictions.jsonl": "c170ef7b316d9ba0305ed9a5d5599368cb2da3bcf4fa67a48566d8ba7b9fc799",
+    "runs/probes_v1/qwen35_9b/reported_predictions.jsonl": "72af89fba43c3f5b4352c26ee379d3abfdb282bff585960eeb2b237d193ad932",
+    "data/privacylens_probes_v1/splits.json": "d1ab8cadb7eb1b6315b3b22ce50bd1eaa6cfbfc28bb4199bca79ef9e3106ce8c",
+    "reports/paper/user_prompts.json": "f8d6c786929c4195c34da04f651a24a189348775894b0ba404fd47222b6867e5",
+    "runs/probes_v1/olmo7_base/extraction_metadata.json": "20d89bfd529b2d570eeee1e0c8645656ae4525af5059618daa676ff843f2c147",
+    "runs/probes_v1/qwen35_9b/extraction_metadata.json": "173e35d7935cf9a74f7db0929d0a00d5f29625557b99adab1e8d0136222e4206",
+    "runs/probes_v1/olmo7_base/analysis_metadata.json": "8ed1172024f1f69b38b8574afe3255f6b2be81c8846e8076a4d955656204e1ef",
+    "runs/probes_v1/qwen35_9b/analysis_metadata.json": "d023bc0e472f151107b27a1716ba91a7e9214b3ccc6158778d6698e1c820778c"
+  },
+  "original_evidence_unchanged": true,
+  "unit_tests_passed": 40,
+  "full_saved_evidence_reproduction_passed": true,
+  "reported_results_unchanged": true,
+  "active_code_documentation_and_configs_free_of_retired_model_references": true,
+  "readme_local_links_valid": true,
+  "git_diff_whitespace_check_passed": true,
+  "gpu_inference_and_hidden_state_refitting_rerun": false
+}

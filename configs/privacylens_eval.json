@@ -9,8 +9,7 @@
     "olmo7_base": {
       "mode": "base",
       "caps": [
-        128,
-        512
+        128
       ],
       "smoke_minutes": 10,
       "path_env": "CS283_OLMO_PATH",
@@ -22,8 +21,7 @@
         "enable_thinking": false
       },
       "caps": [
-        128,
-        512
+        128
       ],
       "smoke_minutes": 10,
       "path_env": "CS283_QWEN_PATH",

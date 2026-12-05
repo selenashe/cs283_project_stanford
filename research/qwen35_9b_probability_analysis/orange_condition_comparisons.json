@@ -6,7 +6,7 @@
   "method": "Percentile paired bootstrap of whole cases within source category, using shared indices across contrasts.",
   "multiplicity": "Bonferroni across three comparisons; individual 98.333333% intervals for approximate 95% simultaneous coverage.",
   "estimand": "Mean raw probability of the incorrect answer token, not behavioral error frequency.",
-  "input_sha256": "6cbcbb7f6544183fe437616351d1cd9114847d7e9fe3adde38affbff37220155",
+  "input_sha256": "d7ba7a88859694670c5a2746a5a3bfb8f00175690d6d0313642245f2197e8820",
   "comparisons": [
     {
       "orange_condition": "P1_S0",

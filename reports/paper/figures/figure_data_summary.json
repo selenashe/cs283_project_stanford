@@ -133,8 +133,8 @@
     "runs/privacylens_v1/olmo7_base/summary.json": "f7b6313b4aeb673c0fdce5442a767de44f8b495eb7394f8d74299f94b118e108",
     "runs/probes_v1/qwen35_9b/metrics.csv": "cc94780e52988114062e53f942fde42202a050eb4ccc8c537acfad7a75d49592",
     "runs/probes_v1/olmo7_base/metrics.csv": "5639aa99dc8e9c7b20160f75a8fd71527b3e622d399c3f627ebfff782e9b7942",
-    "research/qwen35_9b_probability_analysis/stimulus_probabilities.csv": "6cbcbb7f6544183fe437616351d1cd9114847d7e9fe3adde38affbff37220155",
-    "research/qwen35_9b_probability_analysis/orange_condition_comparisons.json": "631a9d9846d4b1e24b99e98dea7a3f4e2f6d89b635869512b704da35b9e3e1cc"
+    "research/qwen35_9b_probability_analysis/stimulus_probabilities.csv": "d7ba7a88859694670c5a2746a5a3bfb8f00175690d6d0313642245f2197e8820",
+    "research/qwen35_9b_probability_analysis/orange_condition_comparisons.json": "cfc9db853bc33de957375df0f0eb571bb6db37e71b2db37e7ab429beffbfbae2"
   },
   "figure_font": "Arial (required; no font files distributed)",
   "probe_filter": {

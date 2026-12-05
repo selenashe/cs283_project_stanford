@@ -1,7 +1,7 @@
 {
   "main_prose_words": 4506,
   "main_pages": 11,
-  "pdf_pages": 42,
+  "pdf_pages": 19,
   "user_prompt_appendix": {
     "prompt_count": 71,
     "chat_count": 5,
@@ -10,8 +10,11 @@
     "pasted_text_attachments": 1,
     "cutoff_timestamp_utc": "2026-12-05T01:55:57.750Z",
     "transcript_sha256": "f8d6c786929c4195c34da04f651a24a189348775894b0ba404fd47222b6867e5",
-    "all_prompt_text_verified_in_pdf": true
+    "all_prompt_text_verified_in_pdf": true,
+    "standalone_document": true,
+    "pdf_pages": 23,
+    "pdf": "reports/CS283_AI_prompt_appendix.pdf"
   },
   "count_convention": "Abstract and Sections 1\u20137 prose; excludes headings, captions, tables, references, and appendices.",
-  "pdf": "reports/CS283_empirical_first_draft.pdf"
+  "pdf": "reports/CS283_final_report.pdf"
 }

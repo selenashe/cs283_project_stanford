@@ -170,7 +170,7 @@ def fit_one(features, rows, task, config, random_seed=None, text=False):
     return result, transform, probe
 
 
-def plots(out, layer_names):
+def export_results(out):
     """Export predictions and accuracy tables; report figures use plot_report.py."""
     from probe_results import export_fits, recompute_metrics
     export_fits(out)
@@ -265,7 +265,7 @@ def main():
                         for task in TASKS:
                             name = f"{position_name}_{layer:02d}_{task}_" + ("real" if seed is None else f"random{seed}")
                             run_fit(name, features, task, seed, layer=layer, layer_name=layer_name, position=position_name)
-            plots(out, layer_names)
+            export_results(out)
         write_json(out / "analysis_progress.json", dict(complete=True, fits=sum(
             json.loads(p.read_text())["task"] in TASKS for p in fits.glob("*.json")), elapsed_seconds=time.monotonic() - start))
     except TimeoutError:

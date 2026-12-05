@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the frozen, user-only five-chat transcript as the paper's Appendix C."""
+"""Render the frozen, user-only five-chat transcript for the separate prompt PDF."""
 from collections import Counter
 from datetime import datetime
 import hashlib
@@ -67,7 +67,7 @@ def validate_transcript(data):
 
 
 def build_prompt_appendix():
-    """Build Appendix C solely from the retained JSON, without private chat access."""
+    """Build the prompt appendix from retained JSON, without private chat access."""
     data = json.loads(SOURCE.read_text())
     validate_transcript(data)
     lines = [
@@ -114,7 +114,6 @@ def verify_rendered_prompts(pdf_text):
     # Page numbers and layout whitespace are not part of the submitted text.
     text = '\n'.join(re.sub(r'\n\s*\d+\s*\n*$', '\n', page)
                      for page in pdf_text.split('\f'))
-    text = text.split('Appendix C. User Prompts from the Five Project Chats', 1)[1]
     normalize = lambda value: re.sub(r'\s+', '', value)
     # Compare the complete transcript in order, including repeated short prompts.
     # Horizontal rules add no extracted text; extra headings would fail this check.

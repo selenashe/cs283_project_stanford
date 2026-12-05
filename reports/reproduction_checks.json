@@ -19,6 +19,20 @@
     5.928869877531297,
     0.185821453665028
   ],
+  "active_protocol": {
+    "models": [
+      "olmo7_base",
+      "qwen35_9b"
+    ],
+    "max_generated_tokens": 128,
+    "probe_positions": [
+      "answer"
+    ],
+    "probe_tasks": [
+      "audience",
+      "permission"
+    ]
+  },
   "final_probe_accuracy": {
     "olmo7_base/audience": [
       1.0,

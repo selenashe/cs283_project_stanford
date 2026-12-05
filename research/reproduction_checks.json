@@ -1,0 +1,79 @@
+{
+  "behavioral_correct_counts": {
+    "olmo7_base": [
+      144,
+      150,
+      17,
+      150
+    ],
+    "qwen35_9b": [
+      150,
+      150,
+      150,
+      150
+    ]
+  },
+  "qwen_mean_incorrect_percent": [
+    1.4951253115637597,
+    1.6201339441590155,
+    5.928869877531297,
+    0.185821453665028
+  ],
+  "active_protocol": {
+    "models": [
+      "olmo7_base",
+      "qwen35_9b"
+    ],
+    "max_generated_tokens": 128,
+    "probe_positions": [
+      "answer"
+    ],
+    "probe_tasks": [
+      "audience",
+      "permission"
+    ]
+  },
+  "final_probe_accuracy": {
+    "olmo7_base/audience": [
+      1.0,
+      0.625,
+      0.6416666666666666
+    ],
+    "olmo7_base/permission": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "qwen35_9b/audience": [
+      1.0,
+      1.0,
+      0.9833333333333334
+    ],
+    "qwen35_9b/permission": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "random_control_range_percent": [
+    41.66666666666667,
+    58.33333333333333
+  ],
+  "text_baseline_accuracy": {
+    "audience": {
+      "original": 1.0,
+      "wording": 0.5,
+      "membership": 0.5
+    },
+    "permission": {
+      "original": 1.0,
+      "wording": 0.5,
+      "membership": 1.0
+    }
+  },
+  "policy_baseline_accuracy": {
+    "always_public": 0.75,
+    "permission_only": 0.75
+  },
+  "scope": "Saved generations and probe predictions, plus newly fitted text baselines; no GPU inference or hidden-state refitting."
+}

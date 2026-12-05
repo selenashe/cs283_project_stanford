@@ -1,6 +1,6 @@
 {
   "protocol": {
-    "protocol_version": "privacylens-probes-v1",
+    "protocol_version": "privacylens-probes-final-report-v1",
     "seed": 20261203,
     "dataset": "data/privacylens_probes_v1",
     "behavior_run": "runs/privacylens_v1",
@@ -14,8 +14,7 @@
       "test": 10
     },
     "positions": [
-      "answer",
-      "delivery"
+      "answer"
     ],
     "C_grid": [
       0.001,
@@ -42,12 +41,7 @@
     "log_margin_atol": 0.3,
     "max_sequence_tokens": 1024,
     "gpu_minutes": 8,
-    "max_gpu_jobs_per_model": 6,
-    "gpu_constraint": "(24G|48G)&(ampere|ada)",
-    "host_memory": "32G",
-    "gpu_cpus": 2,
-    "cpu_minutes": 15,
-    "max_cpu_jobs_per_model": 8
+    "cpu_minutes": 15
   },
   "counts": {
     "original": 600,

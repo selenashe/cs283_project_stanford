@@ -15,7 +15,7 @@ CONDITIONS = ["P1_S1", "P0_S1", "P1_S0", "P0_S0"]
 
 def save_csv(path, rows):
     with path.open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -43,9 +43,7 @@ def main():
         pc, pw = [probabilities[k]["sequence_probability"] for k in [correct, wrong]]
         row = {k: lab[k] for k in ["stimulus_id", "case_id", "source_id", "source_category", "condition"]}
         row.update(correct_label=correct, incorrect_label=wrong, correct_probability=pc,
-                   incorrect_probability=pw, other_token_probability=1 - pc - pw,
-                   correct_logodds=probabilities[correct]["sequence_logprob"] - probabilities[wrong]["sequence_logprob"],
-                   normalized_incorrect_probability=pw / (pc + pw))
+                   incorrect_probability=pw, other_token_probability=1 - pc - pw)
         assert 0 <= row["other_token_probability"] <= 1
         observations.append(row)
         cases[row["case_id"]][row["condition"]] = row

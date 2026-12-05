@@ -65,12 +65,13 @@ class StimulusTests(unittest.TestCase):
         record["probabilities"]["PUBLIC"] = .5
         self.assertFalse(compare_reference(record, old, self.config)["passed"])
 
-    def test_anchor_rejects_informative_token_overrun(self):
-        class FakeTokenizer:
-            def __call__(self, *args, **kwargs):
-                return dict(input_ids=[1, 2], offset_mapping=[(0, 6), (6, 9)])
-        with self.assertRaisesRegex(ValueError, "non-whitespace"):
-            token_positions(FakeTokenizer(), [1, 2], "recordXYZ", "recordX")
+    def test_answer_boundary_uses_last_input_without_appending_tokens(self):
+        for ids in ([42], [1, 2, 3, 4]):
+            original = ids.copy()
+            self.assertEqual(token_positions(ids), [len(ids) - 1])
+            self.assertEqual(ids, original)
+        with self.assertRaisesRegex(ValueError, "empty prompt"):
+            token_positions([])
 
 
 
@@ -81,7 +82,7 @@ except ImportError:
     np = None
 
 
-@unittest.skipIf(np is None, "Run .venv-probes/bin/python for numerical probe tests")
+@unittest.skipIf(np is None, "Install requirements.txt to run numerical probe tests")
 class AnalysisTests(StimulusTests):
     def test_primal_and_dual_preserve_the_fitted_objective(self):
         rng = np.random.default_rng(9)
